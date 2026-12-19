@@ -1,4 +1,4 @@
-# US Housing & Demographic Data: United States — Aptologia (1200 pages)
+# US Housing & Demographic Data: United States — Aptologia (1800 pages)
 
 Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4.0). Each page links directly to aptologia.com/us.
 
@@ -24,7 +24,9 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [100 NE 26th Dr, Wilton Manors, FL 33334: Value & Last Sale](us-home-100-ne-26th-dr-wilton-manors-fl-33334.md) — source: <https://www.aptologia.com/us/home/100-ne-26th-dr-wilton-manors-fl-33334>
 - [100 Reservoir Ave, Butler, NJ 07405: Value & Last Sale](us-home-100-reservoir-ave-butler-nj-07405.md) — source: <https://www.aptologia.com/us/home/100-reservoir-ave-butler-nj-07405>
 - [100 Stoughton Ln, Orchard Park, NY 14127: Home Value & Facts](us-home-100-stoughton-ln-orchard-park-ny-14127.md) — source: <https://www.aptologia.com/us/home/100-stoughton-ln-orchard-park-ny-14127>
+- [1000 Bogey Ln, Longboat Key, FL 34228: Home Value & Facts](us-home-1000-bogey-ln-longboat-key-fl-34228.md) — source: <https://www.aptologia.com/us/home/1000-bogey-ln-longboat-key-fl-34228>
 - [1001 Wren Ave, Miami Springs, FL 33166: Value & Last Sale](us-home-1001-wren-ave-miami-springs-fl-33166.md) — source: <https://www.aptologia.com/us/home/1001-wren-ave-miami-springs-fl-33166>
+- [10035 Winding Lake Rd, Sunrise, FL 33351: 8 Condo Units](us-home-10035-winding-lake-rd-sunrise-fl-33351.md) — source: <https://www.aptologia.com/us/home/10035-winding-lake-rd-sunrise-fl-33351>
 - [10036 Beachwalk Dr, Englewood, FL 34223: Home Value & Facts](us-home-10036-beachwalk-dr-englewood-fl-34223.md) — source: <https://www.aptologia.com/us/home/10036-beachwalk-dr-englewood-fl-34223>
 - [101 2-Bedroom Apartments for Rent in Palm Bay, FL Under $1,800](us-rent-palm-bay-fl-2-bedrooms-under-1800.md) — source: <https://www.aptologia.com/us/rent/palm-bay-fl/2-bedrooms-under-1800>
 - [101 3-Bedroom Homes for Rent in ZIP 76137 (Fort Worth area)](us-rent-fort-worth-tx-76137-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/fort-worth-tx/76137/3-bedrooms>
@@ -40,11 +42,13 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [10457 Dunkirk Rd, Spring Hill, FL 34608: Home Value & Facts](us-home-10457-dunkirk-rd-spring-hill-fl-34608.md) — source: <https://www.aptologia.com/us/home/10457-dunkirk-rd-spring-hill-fl-34608>
 - [105 Akron Rd, Lake Worth, FL 33467: Home Value & Facts](us-home-105-akron-rd-lake-worth-fl-33467.md) — source: <https://www.aptologia.com/us/home/105-akron-rd-lake-worth-fl-33467>
 - [105 Dohrcrest Dr, Rochester, NY 14612: Home Value & Facts](us-home-105-dohrcrest-dr-rochester-ny-14612.md) — source: <https://www.aptologia.com/us/home/105-dohrcrest-dr-rochester-ny-14612>
+- [105 Hazelmere Ave, Machias, NY 14101: Home Value & Facts](us-home-105-hazelmere-ave-machias-ny-14101.md) — source: <https://www.aptologia.com/us/home/105-hazelmere-ave-machias-ny-14101>
 - [105 Valley View Cres, Rochester, NY 14617: Home Value & Facts](us-home-105-valley-view-cres-rochester-ny-14617.md) — source: <https://www.aptologia.com/us/home/105-valley-view-cres-rochester-ny-14617>
 - [10529 Vanessa Ave, Englewood, FL 34224: Home Value & Facts](us-home-10529-vanessa-ave-englewood-fl-34224.md) — source: <https://www.aptologia.com/us/home/10529-vanessa-ave-englewood-fl-34224>
 - [1060 Sheldon Ave, Staten Island, NY 10309](us-home-1060-sheldon-ave-staten-island-ny-10309.md) — source: <https://www.aptologia.com/us/home/1060-sheldon-ave-staten-island-ny-10309>
 - [1062 Reed Ter, Port Charlotte, FL 33948: Home Value & Facts](us-home-1062-reed-ter-port-charlotte-fl-33948.md) — source: <https://www.aptologia.com/us/home/1062-reed-ter-port-charlotte-fl-33948>
 - [1065 Lundy Ct, Winter Park, FL 32792: Home Value & Facts](us-home-1065-lundy-ct-winter-park-fl-32792.md) — source: <https://www.aptologia.com/us/home/1065-lundy-ct-winter-park-fl-32792>
+- [1065 NW 124th St, North Miami, FL 33168: Value & Last Sale](us-home-1065-nw-124th-st-north-miami-fl-33168.md) — source: <https://www.aptologia.com/us/home/1065-nw-124th-st-north-miami-fl-33168>
 - [1070 NW 126th St, North Miami, FL 33168: Home Value & Facts](us-home-1070-nw-126th-st-north-miami-fl-33168.md) — source: <https://www.aptologia.com/us/home/1070-nw-126th-st-north-miami-fl-33168>
 - [10751 SW 29th Pl, Davie, FL 33328: Home Value & Facts](us-home-10751-sw-29th-pl-davie-fl-33328.md) — source: <https://www.aptologia.com/us/home/10751-sw-29th-pl-davie-fl-33328>
 - [1078 Walck Rd, North Tonawanda, NY 14120: Home Value & Facts](us-home-1078-walck-rd-north-tonawanda-ny-14120.md) — source: <https://www.aptologia.com/us/home/1078-walck-rd-north-tonawanda-ny-14120>
@@ -72,17 +76,21 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [11320 Center Rd, Silver Creek, NY 14136: Home Value & Facts](us-home-11320-center-rd-silver-creek-ny-14136.md) — source: <https://www.aptologia.com/us/home/11320-center-rd-silver-creek-ny-14136>
 - [114 Buffington Ave, Staten Island, NY 10312](us-home-114-buffington-ave-staten-island-ny-10312.md) — source: <https://www.aptologia.com/us/home/114-buffington-ave-staten-island-ny-10312>
 - [115 Carlyle Green, Staten Island, NY 10312](us-home-115-carlyle-green-staten-island-ny-10312.md) — source: <https://www.aptologia.com/us/home/115-carlyle-green-staten-island-ny-10312>
+- [115 Whitman Ave, Staten Island, NY 10308](us-home-115-whitman-ave-staten-island-ny-10308.md) — source: <https://www.aptologia.com/us/home/115-whitman-ave-staten-island-ny-10308>
 - [1154 Luther Dr, Rockledge, FL 32955: Home Value & Facts](us-home-1154-luther-dr-rockledge-fl-32955.md) — source: <https://www.aptologia.com/us/home/1154-luther-dr-rockledge-fl-32955>
 - [1155 Nova Ter, Titusville, FL 32796: Home Value & Facts](us-home-1155-nova-ter-titusville-fl-32796.md) — source: <https://www.aptologia.com/us/home/1155-nova-ter-titusville-fl-32796>
 - [11560 SW 56th Ct, Cooper City, FL 33330: Home Value & Facts](us-home-11560-sw-56th-ct-cooper-city-fl-33330.md) — source: <https://www.aptologia.com/us/home/11560-sw-56th-ct-cooper-city-fl-33330>
+- [116 Albemarle St, Rochester, NY 14613: Home Value & Facts](us-home-116-albemarle-st-rochester-ny-14613.md) — source: <https://www.aptologia.com/us/home/116-albemarle-st-rochester-ny-14613>
 - [116 Cheap Apartments for Rent in ZIP 77025 (Houston area) Under $1,200](us-rent-houston-tx-77025-cheap.md) — source: <https://www.aptologia.com/us/rent/houston-tx/77025/cheap>
 - [116 Houses for Rent in ZIP 78666 (San Marcos area) (from $1,187)](us-rent-san-marcos-tx-78666-houses.md) — source: <https://www.aptologia.com/us/rent/san-marcos-tx/78666/houses>
 - [1165 Deer Moss Loop, Niceville, FL 32578: Value & Last Sale](us-home-1165-deer-moss-loop-niceville-fl-32578.md) — source: <https://www.aptologia.com/us/home/1165-deer-moss-loop-niceville-fl-32578>
 - [1167 Mallard Marsh Dr, Osprey, FL 34229: Home Value & Facts](us-home-1167-mallard-marsh-dr-osprey-fl-34229.md) — source: <https://www.aptologia.com/us/home/1167-mallard-marsh-dr-osprey-fl-34229>
 - [117 Abercrombie Ave, Englewood, FL 34223: Value & Last Sale](us-home-117-abercrombie-ave-englewood-fl-34223.md) — source: <https://www.aptologia.com/us/home/117-abercrombie-ave-englewood-fl-34223>
 - [117 Club House Blvd, New Smyrna Beach, FL 32168](us-home-117-club-house-blvd-new-smyrna-beach-fl-32168.md) — source: <https://www.aptologia.com/us/home/117-club-house-blvd-new-smyrna-beach-fl-32168>
+- [117-28 141st St, Jamaica, NY 11436](us-home-117-28-141st-st-jamaica-ny-11436.md) — source: <https://www.aptologia.com/us/home/117-28-141st-st-jamaica-ny-11436>
 - [11700 NW 8th Ave, North Miami, FL 33168: Home Value & Facts](us-home-11700-nw-8th-ave-north-miami-fl-33168.md) — source: <https://www.aptologia.com/us/home/11700-nw-8th-ave-north-miami-fl-33168>
 - [1175 NW 74th Ave, Margate, FL 33063: Home Value & Facts](us-home-1175-nw-74th-ave-margate-fl-33063.md) — source: <https://www.aptologia.com/us/home/1175-nw-74th-ave-margate-fl-33063>
+- [1176 Sherwood Ave, North Tonawanda, NY 14120](us-home-1176-sherwood-ave-north-tonawanda-ny-14120.md) — source: <https://www.aptologia.com/us/home/1176-sherwood-ave-north-tonawanda-ny-14120>
 - [118 Goodall St, Staten Island, NY 10308](us-home-118-goodall-st-staten-island-ny-10308.md) — source: <https://www.aptologia.com/us/home/118-goodall-st-staten-island-ny-10308>
 - [118 Mahr Rd, Canajoharie, NY 13317: Home Value & Facts](us-home-118-mahr-rd-canajoharie-ny-13317.md) — source: <https://www.aptologia.com/us/home/118-mahr-rd-canajoharie-ny-13317>
 - [118 Sylvia St, Staten Island, NY 10312](us-home-118-sylvia-st-staten-island-ny-10312.md) — source: <https://www.aptologia.com/us/home/118-sylvia-st-staten-island-ny-10312>
@@ -106,6 +114,7 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [120 South Country Rd, Remsenburg, NY 11960](us-home-120-south-country-rd-remsenburg-ny-11960.md) — source: <https://www.aptologia.com/us/home/120-south-country-rd-remsenburg-ny-11960>
 - [1200 NW 80th Ave #203A, Margate, FL 33063: Home Value & Facts](us-home-1200-nw-80th-ave-unit-203a-margate-fl-33063.md) — source: <https://www.aptologia.com/us/home/1200-nw-80th-ave-unit-203a-margate-fl-33063>
 - [12023 Hunter Ave, Port Charlotte, FL 33953: Home Value & Facts](us-home-12023-hunter-ave-port-charlotte-fl-33953.md) — source: <https://www.aptologia.com/us/home/12023-hunter-ave-port-charlotte-fl-33953>
+- [120th Ave, Jamaica, NY 11436: Homes & Values](us-home-ny-11436-120th-ave.md) — source: <https://www.aptologia.com/us/home/ny/11436/120th-ave>
 - [121 Barclay Ave, Staten Island, NY 10312](us-home-121-barclay-ave-staten-island-ny-10312.md) — source: <https://www.aptologia.com/us/home/121-barclay-ave-staten-island-ny-10312>
 - [121 Ridgeview Dr, Rochester, NY 14617: Home Value & Facts](us-home-121-ridgeview-dr-rochester-ny-14617.md) — source: <https://www.aptologia.com/us/home/121-ridgeview-dr-rochester-ny-14617>
 - [121 Stepping Stone Ln, Orchard Park, NY 14127](us-home-121-stepping-stone-ln-orchard-park-ny-14127.md) — source: <https://www.aptologia.com/us/home/121-stepping-stone-ln-orchard-park-ny-14127>
@@ -118,6 +127,7 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [124 NW 80th Ter, Margate, FL 33063: Home Value & Facts](us-home-124-nw-80th-ter-margate-fl-33063.md) — source: <https://www.aptologia.com/us/home/124-nw-80th-ter-margate-fl-33063>
 - [1241 Hurtig Ave, Port Charlotte, FL 33948: Home Value & Facts](us-home-1241-hurtig-ave-port-charlotte-fl-33948.md) — source: <https://www.aptologia.com/us/home/1241-hurtig-ave-port-charlotte-fl-33948>
 - [12455 Stoneway Ct, Davie, FL 33330: Home Value & Facts](us-home-12455-stoneway-ct-davie-fl-33330.md) — source: <https://www.aptologia.com/us/home/12455-stoneway-ct-davie-fl-33330>
+- [125 Camille Dr, Rochester, NY 14612: Home Value & Facts](us-home-125-camille-dr-rochester-ny-14612.md) — source: <https://www.aptologia.com/us/home/125-camille-dr-rochester-ny-14612>
 - [125 Houses for Rent in San Diego, CA Under $1,800](us-rent-san-diego-ca-houses-under-1800.md) — source: <https://www.aptologia.com/us/rent/san-diego-ca/houses-under-1800>
 - [126 Burnt Tree Ct, Ocoee, FL 34761: Home Value & Facts](us-home-126-burnt-tree-ct-ocoee-fl-34761.md) — source: <https://www.aptologia.com/us/home/126-burnt-tree-ct-ocoee-fl-34761>
 - [1261 NW 204th St, Miami Gardens, FL 33169: Value & Last Sale](us-home-1261-nw-204th-st-miami-gardens-fl-33169.md) — source: <https://www.aptologia.com/us/home/1261-nw-204th-st-miami-gardens-fl-33169>
@@ -140,11 +150,13 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [132 East 54th St, Elmwood Park, NJ 07407: Value & Last Sale](us-home-132-east-54th-st-elmwood-park-nj-07407.md) — source: <https://www.aptologia.com/us/home/132-east-54th-st-elmwood-park-nj-07407>
 - [134 N Bergen Pl, Freeport, NY 11520: Home Value & Facts](us-home-134-n-bergen-pl-freeport-ny-11520.md) — source: <https://www.aptologia.com/us/home/134-n-bergen-pl-freeport-ny-11520>
 - [134 New York Ave, Freeport, NY 11520: Home Value & Facts](us-home-134-new-york-ave-freeport-ny-11520.md) — source: <https://www.aptologia.com/us/home/134-new-york-ave-freeport-ny-11520>
+- [134 Rawlinson Rd, Rochester, NY 14617: Home Value & Facts](us-home-134-rawlinson-rd-rochester-ny-14617.md) — source: <https://www.aptologia.com/us/home/134-rawlinson-rd-rochester-ny-14617>
 - [1346 Heritage Landings Dr, Lakeland, FL 33805](us-home-1346-heritage-landings-dr-lakeland-fl-33805.md) — source: <https://www.aptologia.com/us/home/1346-heritage-landings-dr-lakeland-fl-33805>
 - [136 Glen Ellyn Way, Rochester, NY 14618: Home Value & Facts](us-home-136-glen-ellyn-way-rochester-ny-14618.md) — source: <https://www.aptologia.com/us/home/136-glen-ellyn-way-rochester-ny-14618>
 - [1365 Centaurus Ct, Merritt Island, FL 32953: Home Value & Facts](us-home-1365-centaurus-ct-merritt-island-fl-32953.md) — source: <https://www.aptologia.com/us/home/1365-centaurus-ct-merritt-island-fl-32953>
 - [1374 Damask Ln, Sebastian, FL 32958: Home Value & Facts](us-home-1374-damask-ln-sebastian-fl-32958.md) — source: <https://www.aptologia.com/us/home/1374-damask-ln-sebastian-fl-32958>
 - [138 Cheap Apartments for Rent in Concord, NC Under $1,300](us-rent-concord-nc-cheap.md) — source: <https://www.aptologia.com/us/rent/concord-nc/cheap>
+- [1391 S Ocean Blvd #PH1, Pompano Beach, FL 33062](us-home-1391-s-ocean-blvd-unit-ph1-pompano-beach-fl-33062.md) — source: <https://www.aptologia.com/us/home/1391-s-ocean-blvd-unit-ph1-pompano-beach-fl-33062>
 - [1395 Platte Ct N, Poinciana, FL 34759: Home Value & Facts](us-home-1395-platte-ct-n-poinciana-fl-34759.md) — source: <https://www.aptologia.com/us/home/1395-platte-ct-n-poinciana-fl-34759>
 - [13970 NW 14th Ave, North Miami, FL 33167: Home Value & Facts](us-home-13970-nw-14th-ave-north-miami-fl-33167.md) — source: <https://www.aptologia.com/us/home/13970-nw-14th-ave-north-miami-fl-33167>
 - [14 1-Bedroom Apartments for Rent in Sturgeon, PA (from $615)](us-rent-sturgeon-pa-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/sturgeon-pa/1-bedroom>
@@ -169,6 +181,7 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [148 Meeting House Ln, Southampton, NY 11968](us-home-148-meeting-house-ln-southampton-ny-11968.md) — source: <https://www.aptologia.com/us/home/148-meeting-house-ln-southampton-ny-11968>
 - [1485 NW 193rd Ter, Miami Gardens, FL 33169: Home Value & Facts](us-home-1485-nw-193rd-ter-miami-gardens-fl-33169.md) — source: <https://www.aptologia.com/us/home/1485-nw-193rd-ter-miami-gardens-fl-33169>
 - [14951 Featherstone Way, Davie, FL 33331: Home Value & Facts](us-home-14951-featherstone-way-davie-fl-33331.md) — source: <https://www.aptologia.com/us/home/14951-featherstone-way-davie-fl-33331>
+- [14th Ave N, Milton, FL 32583: Homes & Values](us-home-fl-32583-14th-ave-n.md) — source: <https://www.aptologia.com/us/home/fl/32583/14th-ave-n>
 - [15 1-Bedroom Apartments for Rent in ZIP 48390 (Walled Lake area)](us-rent-walled-lake-mi-48390-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/walled-lake-mi/48390/1-bedroom>
 - [15 2-Bedroom Houses for Rent in ZIP 85382 (Peoria area)](us-rent-peoria-az-85382-2-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/peoria-az/85382/2-bedroom-houses>
 - [15 4+-Bedroom Houses for Rent in ZIP 33496 (Boca Raton area)](us-rent-boca-raton-fl-33496-4-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/boca-raton-fl/33496/4-bedroom-houses>
@@ -193,11 +206,13 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [16 Apartments for Rent in Everett, WA Under $1,000](us-rent-everett-wa-under-1000.md) — source: <https://www.aptologia.com/us/rent/everett-wa/under-1000>
 - [16 Apartments for Rent in ZIP 34116 (Naples area) Under $1,500](us-rent-naples-fl-34116-under-1500.md) — source: <https://www.aptologia.com/us/rent/naples-fl/34116/under-1500>
 - [16 Cheap Apartments for Rent in ZIP 01109 (Springfield area) Under $1,600](us-rent-springfield-ma-01109-cheap.md) — source: <https://www.aptologia.com/us/rent/springfield-ma/01109/cheap>
+- [16 Heather Green Ct, Ocoee, FL 34761: Home Value & Facts](us-home-16-heather-green-ct-ocoee-fl-34761.md) — source: <https://www.aptologia.com/us/home/16-heather-green-ct-ocoee-fl-34761>
 - [16 Linwood Rd S, Port Washington, NY 11050: Home Value & Facts](us-home-16-linwood-rd-s-port-washington-ny-11050.md) — source: <https://www.aptologia.com/us/home/16-linwood-rd-s-port-washington-ny-11050>
 - [16 Luxury Apartments for Rent in ZIP 32254 (Jacksonville area)](us-rent-jacksonville-fl-32254-luxury.md) — source: <https://www.aptologia.com/us/rent/jacksonville-fl/32254/luxury>
 - [16 Studio Apartments for Rent in South Loop, Chicago, IL](us-rent-chicago-il-south-loop-studios.md) — source: <https://www.aptologia.com/us/rent/chicago-il/south-loop/studios>
 - [160 S Laurel Dr #701, Margate, FL 33063: Home Value & Facts](us-home-160-s-laurel-dr-unit-701-margate-fl-33063.md) — source: <https://www.aptologia.com/us/home/160-s-laurel-dr-unit-701-margate-fl-33063>
 - [1608 W Terra Mar Dr, Lauderdale By The Sea, FL 33062](us-home-1608-w-terra-mar-dr-lauderdale-by-the-sea-fl-33062.md) — source: <https://www.aptologia.com/us/home/1608-w-terra-mar-dr-lauderdale-by-the-sea-fl-33062>
+- [1615 Gilmore Ave, Lakeland, FL 33805: Home Value & Facts](us-home-1615-gilmore-ave-lakeland-fl-33805.md) — source: <https://www.aptologia.com/us/home/1615-gilmore-ave-lakeland-fl-33805>
 - [164 1-Bedroom Apartments for Rent in ZIP 78757 (Austin area)](us-rent-austin-tx-78757-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/austin-tx/78757/1-bedroom>
 - [164 Apartments for Rent in Wake Forest, NC Under $2,000](us-rent-wake-forest-nc-under-2000.md) — source: <https://www.aptologia.com/us/rent/wake-forest-nc/under-2000>
 - [164 Catalpa Rd, Rochester, NY 14617: Home Value & Facts](us-home-164-catalpa-rd-rochester-ny-14617.md) — source: <https://www.aptologia.com/us/home/164-catalpa-rd-rochester-ny-14617>
@@ -206,6 +221,7 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [1647 52nd St, Brooklyn, NY 11204](us-home-1647-52nd-st-brooklyn-ny-11204.md) — source: <https://www.aptologia.com/us/home/1647-52nd-st-brooklyn-ny-11204>
 - [1672 51st St, Brooklyn, NY 11204](us-home-1672-51st-st-brooklyn-ny-11204.md) — source: <https://www.aptologia.com/us/home/1672-51st-st-brooklyn-ny-11204>
 - [169 Apartments for Rent in ZIP 22801 (Harrisonburg area) Under $1,000](us-rent-harrisonburg-va-22801-under-1000.md) — source: <https://www.aptologia.com/us/rent/harrisonburg-va/22801/under-1000>
+- [1690 NE 26th Ave, Pompano Beach, FL 33062: Home Value & Facts](us-home-1690-ne-26th-ave-pompano-beach-fl-33062.md) — source: <https://www.aptologia.com/us/home/1690-ne-26th-ave-pompano-beach-fl-33062>
 - [17 3-Bedroom Homes for Rent in Tinley Park, IL (from $2,420)](us-rent-tinley-park-il-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/tinley-park-il/3-bedrooms>
 - [17 4+ Bedroom Homes for Rent in Pasadena, CA (from $4,600)](us-rent-pasadena-ca-4-bedrooms.md) — source: <https://www.aptologia.com/us/rent/pasadena-ca/4-bedrooms>
 - [17 Apartments for Rent in ZIP 27614 (Raleigh area) with a Pool](us-rent-raleigh-nc-27614-with-pool.md) — source: <https://www.aptologia.com/us/rent/raleigh-nc/27614/with-pool>
@@ -216,12 +232,16 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [1717 Athens Ct, Lakeland, FL 33803: Home Value & Facts](us-home-1717-athens-ct-lakeland-fl-33803.md) — source: <https://www.aptologia.com/us/home/1717-athens-ct-lakeland-fl-33803>
 - [1724 Pompano Dr, Poinciana, FL 34759: Home Value & Facts](us-home-1724-pompano-dr-poinciana-fl-34759.md) — source: <https://www.aptologia.com/us/home/1724-pompano-dr-poinciana-fl-34759>
 - [1728 Rachels Ridge Loop, Ocoee, FL 34761: Home Value & Facts](us-home-1728-rachels-ridge-loop-ocoee-fl-34761.md) — source: <https://www.aptologia.com/us/home/1728-rachels-ridge-loop-ocoee-fl-34761>
+- [1749 46th St, Brooklyn, NY 11204](us-home-1749-46th-st-brooklyn-ny-11204.md) — source: <https://www.aptologia.com/us/home/1749-46th-st-brooklyn-ny-11204>
 - [175 Apartments for Rent in ZIP 80231 (Denver area) Under $2,500](us-rent-denver-co-80231-under-2500.md) — source: <https://www.aptologia.com/us/rent/denver-co/80231/under-2500>
+- [176 Park Ave, Freeport, NY 11520: Home Value & Facts](us-home-176-park-ave-freeport-ny-11520.md) — source: <https://www.aptologia.com/us/home/176-park-ave-freeport-ny-11520>
 - [1791 Satinwood Cir, Coconut Creek, FL 33063: Home Value & Facts](us-home-1791-satinwood-cir-coconut-creek-fl-33063.md) — source: <https://www.aptologia.com/us/home/1791-satinwood-cir-coconut-creek-fl-33063>
+- [17th Ave, Ocoee, FL 34761: Homes & Values](us-home-fl-34761-17th-ave.md) — source: <https://www.aptologia.com/us/home/fl/34761/17th-ave>
 - [18 4+ Bedroom Homes for Rent in Avon, IN (from $1,949)](us-rent-avon-in-4-bedrooms.md) — source: <https://www.aptologia.com/us/rent/avon-in/4-bedrooms>
 - [18 Houses for Rent in La Crosse, WI Under $1,500](us-rent-la-crosse-wi-houses-under-1500.md) — source: <https://www.aptologia.com/us/rent/la-crosse-wi/houses-under-1500>
 - [18 Old Stone Ln, Rochester, NY 14615: Home Value & Facts](us-home-18-old-stone-ln-rochester-ny-14615.md) — source: <https://www.aptologia.com/us/home/18-old-stone-ln-rochester-ny-14615>
 - [18 Rockridge Rd, Haskell, NJ 07420: Value & Last Sale](us-home-18-rockridge-rd-haskell-nj-07420.md) — source: <https://www.aptologia.com/us/home/18-rockridge-rd-haskell-nj-07420>
+- [18 Sunnyvale Rd, Port Washington, NY 11050: Home Value & Facts](us-home-18-sunnyvale-rd-port-washington-ny-11050.md) — source: <https://www.aptologia.com/us/home/18-sunnyvale-rd-port-washington-ny-11050>
 - [18 Village Cir, Palm Coast, FL 32164: Home Value & Facts](us-home-18-village-cir-palm-coast-fl-32164.md) — source: <https://www.aptologia.com/us/home/18-village-cir-palm-coast-fl-32164>
 - [18-12 Astoria Blvd, Astoria, NY 11102](us-home-18-12-astoria-blvd-astoria-ny-11102.md) — source: <https://www.aptologia.com/us/home/18-12-astoria-blvd-astoria-ny-11102>
 - [180 Gurley Ave, Staten Island, NY 10308](us-home-180-gurley-ave-staten-island-ny-10308.md) — source: <https://www.aptologia.com/us/home/180-gurley-ave-staten-island-ny-10308>
@@ -229,6 +249,7 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [1823 Slough Ct, Ocoee, FL 34761: Home Value & Facts](us-home-1823-slough-ct-ocoee-fl-34761.md) — source: <https://www.aptologia.com/us/home/1823-slough-ct-ocoee-fl-34761>
 - [18237 SE Fairview Cir, Jupiter, FL 33469: Home Value & Facts](us-home-18237-se-fairview-cir-jupiter-fl-33469.md) — source: <https://www.aptologia.com/us/home/18237-se-fairview-cir-jupiter-fl-33469>
 - [18252 Apartments for Rent, Tamaqua, PA: 14 from $800](us-rent-tamaqua-pa-18252.md) — source: <https://www.aptologia.com/us/rent/tamaqua-pa/18252>
+- [18440 NW 10th Ave, Miami Gardens, FL 33169: Home Value & Facts](us-home-18440-nw-10th-ave-miami-gardens-fl-33169.md) — source: <https://www.aptologia.com/us/home/18440-nw-10th-ave-miami-gardens-fl-33169>
 - [18445 Burkholder Cir, Port Charlotte, FL 33948](us-home-18445-burkholder-cir-port-charlotte-fl-33948.md) — source: <https://www.aptologia.com/us/home/18445-burkholder-cir-port-charlotte-fl-33948>
 - [1846 Maywood Rd, Winter Park, FL 32792: Home Value & Facts](us-home-1846-maywood-rd-winter-park-fl-32792.md) — source: <https://www.aptologia.com/us/home/1846-maywood-rd-winter-park-fl-32792>
 - [185 2-Bedroom Apartments for Rent in Corvallis, OR Under $1,800](us-rent-corvallis-or-2-bedrooms-under-1800.md) — source: <https://www.aptologia.com/us/rent/corvallis-or/2-bedrooms-under-1800>
@@ -253,6 +274,8 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [194 Apartments for Rent in Buford, GA Under $2,000](us-rent-buford-ga-under-2000.md) — source: <https://www.aptologia.com/us/rent/buford-ga/under-2000>
 - [195 NW 135th St, North Miami, FL 33168: Home Value & Facts](us-home-195-nw-135th-st-north-miami-fl-33168.md) — source: <https://www.aptologia.com/us/home/195-nw-135th-st-north-miami-fl-33168>
 - [1965 Biscayne Dr, Winter Park, FL 32789: Home Value & Facts](us-home-1965-biscayne-dr-winter-park-fl-32789.md) — source: <https://www.aptologia.com/us/home/1965-biscayne-dr-winter-park-fl-32789>
+- [197 Latham Rd, Mineola, NY 11501: Home Value & Facts](us-home-197-latham-rd-mineola-ny-11501.md) — source: <https://www.aptologia.com/us/home/197-latham-rd-mineola-ny-11501>
+- [19715 Eagles View Cir, Umatilla, FL 32784: Value & Last Sale](us-home-19715-eagles-view-cir-umatilla-fl-32784.md) — source: <https://www.aptologia.com/us/home/19715-eagles-view-cir-umatilla-fl-32784>
 - [1980 American Beech Pkwy, Ocoee, FL 34761: Home Value & Facts](us-home-1980-american-beech-pkwy-ocoee-fl-34761.md) — source: <https://www.aptologia.com/us/home/1980-american-beech-pkwy-ocoee-fl-34761>
 - [1982 East End Ave, Winter Park, FL 32789: Value & Last Sale](us-home-1982-east-end-ave-winter-park-fl-32789.md) — source: <https://www.aptologia.com/us/home/1982-east-end-ave-winter-park-fl-32789>
 - [1983 Canny Cv, Winter Park, FL 32792: Home Value & Facts](us-home-1983-canny-cv-winter-park-fl-32792.md) — source: <https://www.aptologia.com/us/home/1983-canny-cv-winter-park-fl-32792>
@@ -280,6 +303,7 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [202 Pine Hov Cir #D1, Greenacres, FL 33463: Home Value & Facts](us-home-202-pine-hov-cir-unit-d1-greenacres-fl-33463.md) — source: <https://www.aptologia.com/us/home/202-pine-hov-cir-unit-d1-greenacres-fl-33463>
 - [2020 Cornell Ave, Winter Park, FL 32789: Home Value & Facts](us-home-2020-cornell-ave-winter-park-fl-32789.md) — source: <https://www.aptologia.com/us/home/2020-cornell-ave-winter-park-fl-32789>
 - [2049 Sailfish Pl, Lauderdale By The Sea, FL 33062](us-home-2049-sailfish-pl-lauderdale-by-the-sea-fl-33062.md) — source: <https://www.aptologia.com/us/home/2049-sailfish-pl-lauderdale-by-the-sea-fl-33062>
+- [205 Clinton St, Brooklyn, NY 11201](us-home-205-clinton-st-brooklyn-ny-11201.md) — source: <https://www.aptologia.com/us/home/205-clinton-st-brooklyn-ny-11201>
 - [20604 NW 11th Ave, Miami Gardens, FL 33169: Home Value & Facts](us-home-20604-nw-11th-ave-miami-gardens-fl-33169.md) — source: <https://www.aptologia.com/us/home/20604-nw-11th-ave-miami-gardens-fl-33169>
 - [20855 Apartments for Rent, Rockville, MD: 15 from $2,039](us-rent-rockville-md-20855.md) — source: <https://www.aptologia.com/us/rent/rockville-md/20855>
 - [20th Ave, Apalachicola, FL 32320: Homes & Values](us-home-fl-32320-20th-ave.md) — source: <https://www.aptologia.com/us/home/fl/32320/20th-ave>
@@ -297,11 +321,13 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [22 2-Bedroom Apartments for Rent in Dahlonega, GA Under $1,500](us-rent-dahlonega-ga-2-bedrooms-under-1500.md) — source: <https://www.aptologia.com/us/rent/dahlonega-ga/2-bedrooms-under-1500>
 - [22 3-Bedroom Apartments for Rent in Weinland Park, Columbus, OH](us-rent-columbus-oh-weinland-park-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/columbus-oh/weinland-park/3-bedrooms>
 - [22 3-Bedroom Houses for Rent in ZIP 70592 (Youngsville area)](us-rent-youngsville-la-70592-3-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/youngsville-la/70592/3-bedroom-houses>
+- [22 Hill Top Pl, Albertson, NY 11507: Home Value & Facts](us-home-22-hill-top-pl-albertson-ny-11507.md) — source: <https://www.aptologia.com/us/home/22-hill-top-pl-albertson-ny-11507>
 - [22 Houses for Rent in Leland, NC Under $2,000](us-rent-leland-nc-houses-under-2000.md) — source: <https://www.aptologia.com/us/rent/leland-nc/houses-under-2000>
 - [22 Oswald Pl, Staten Island, NY 10309](us-home-22-oswald-pl-staten-island-ny-10309.md) — source: <https://www.aptologia.com/us/home/22-oswald-pl-staten-island-ny-10309>
 - [22 Yennicock Ave, Port Washington, NY 11050: Home Value & Facts](us-home-22-yennicock-ave-port-washington-ny-11050.md) — source: <https://www.aptologia.com/us/home/22-yennicock-ave-port-washington-ny-11050>
 - [22-33 35th St, Astoria, NY 11105](us-home-22-33-35th-st-astoria-ny-11105.md) — source: <https://www.aptologia.com/us/home/22-33-35th-st-astoria-ny-11105>
 - [22128 Lancaster Ave, Port Charlotte, FL 33952](us-home-22128-lancaster-ave-port-charlotte-fl-33952.md) — source: <https://www.aptologia.com/us/home/22128-lancaster-ave-port-charlotte-fl-33952>
+- [223 Hidden Bay Dr #301, Osprey, FL 34229: Home Value & Facts](us-home-223-hidden-bay-dr-unit-301-osprey-fl-34229.md) — source: <https://www.aptologia.com/us/home/223-hidden-bay-dr-unit-301-osprey-fl-34229>
 - [224 Apartments for Rent in ZIP 75062 (Irving area) Under $2,500](us-rent-irving-tx-75062-under-2500.md) — source: <https://www.aptologia.com/us/rent/irving-tx/75062/under-2500>
 - [2255 Holly Ridge Dr, Ocoee, FL 34761: Home Value & Facts](us-home-2255-holly-ridge-dr-ocoee-fl-34761.md) — source: <https://www.aptologia.com/us/home/2255-holly-ridge-dr-ocoee-fl-34761>
 - [22610 SW 129th Ave, Miami-Dade, FL 33170: Value & Last Sale](us-home-22610-sw-129th-ave-miami-dade-fl-33170.md) — source: <https://www.aptologia.com/us/home/22610-sw-129th-ave-miami-dade-fl-33170>
@@ -311,19 +337,24 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [23 Apartments for Rent in ZIP 74037 (Jenks area) Under $1,500](us-rent-jenks-ok-74037-under-1500.md) — source: <https://www.aptologia.com/us/rent/jenks-ok/74037/under-1500>
 - [23-14 29th St, Astoria, NY 11105](us-home-23-14-29th-st-astoria-ny-11105.md) — source: <https://www.aptologia.com/us/home/23-14-29th-st-astoria-ny-11105>
 - [23-35 29th Ave, Astoria, NY 11102](us-home-23-35-29th-ave-astoria-ny-11102.md) — source: <https://www.aptologia.com/us/home/23-35-29th-ave-astoria-ny-11102>
+- [230 Colebrook Dr, Rochester, NY 14617: Home Value & Facts](us-home-230-colebrook-dr-rochester-ny-14617.md) — source: <https://www.aptologia.com/us/home/230-colebrook-dr-rochester-ny-14617>
+- [232 Nelson Ave, Staten Island, NY 10308](us-home-232-nelson-ave-staten-island-ny-10308.md) — source: <https://www.aptologia.com/us/home/232-nelson-ave-staten-island-ny-10308>
 - [2333 NW 131st Cir, North Miami, FL 33167: Value & Last Sale](us-home-2333-nw-131st-cir-north-miami-fl-33167.md) — source: <https://www.aptologia.com/us/home/2333-nw-131st-cir-north-miami-fl-33167>
 - [2335 Woodcrest Dr, Winter Park, FL 32792: Home Value & Facts](us-home-2335-woodcrest-dr-winter-park-fl-32792.md) — source: <https://www.aptologia.com/us/home/2335-woodcrest-dr-winter-park-fl-32792>
 - [234 Waterman St, Lockport, NY 14094: Home Value & Facts](us-home-234-waterman-st-lockport-ny-14094.md) — source: <https://www.aptologia.com/us/home/234-waterman-st-lockport-ny-14094>
+- [235 Dover Rd, Barneveld, NY 13304: Home Value & Facts](us-home-235-dover-rd-barneveld-ny-13304.md) — source: <https://www.aptologia.com/us/home/235-dover-rd-barneveld-ny-13304>
 - [235 Kensington Rd, Garden City, NY 11530: Home Value & Facts](us-home-235-kensington-rd-garden-city-ny-11530.md) — source: <https://www.aptologia.com/us/home/235-kensington-rd-garden-city-ny-11530>
 - [2350 NE 14th St #511, Pompano Beach, FL 33062](us-home-2350-ne-14th-st-unit-511-pompano-beach-fl-33062.md) — source: <https://www.aptologia.com/us/home/2350-ne-14th-st-unit-511-pompano-beach-fl-33062>
 - [2350 NE 14th St #702, Pompano Beach, FL 33062](us-home-2350-ne-14th-st-unit-702-pompano-beach-fl-33062.md) — source: <https://www.aptologia.com/us/home/2350-ne-14th-st-unit-702-pompano-beach-fl-33062>
 - [237 East 51st St, Brooklyn, NY 11203](us-home-237-east-51st-st-brooklyn-ny-11203.md) — source: <https://www.aptologia.com/us/home/237-east-51st-st-brooklyn-ny-11203>
 - [24 3-Bedroom Apartments for Rent in Tucson Mountains, AZ Under $1,800](us-rent-tucson-mountains-az-3-bedrooms-under-1800.md) — source: <https://www.aptologia.com/us/rent/tucson-mountains-az/3-bedrooms-under-1800>
+- [24 Chamberlain Ave, Elmwood Park, NJ 07407: Home Value & Facts](us-home-24-chamberlain-ave-elmwood-park-nj-07407.md) — source: <https://www.aptologia.com/us/home/24-chamberlain-ave-elmwood-park-nj-07407>
 - [24 Cheap Apartments for Rent in South Overton, Lubbock, TX Under $600](us-rent-lubbock-tx-south-overton-cheap.md) — source: <https://www.aptologia.com/us/rent/lubbock-tx/south-overton/cheap>
 - [24 Houses for Rent in Burbank, CA Under $4,000](us-rent-burbank-ca-houses-under-4000.md) — source: <https://www.aptologia.com/us/rent/burbank-ca/houses-under-4000>
 - [24 Third Ave, North Tonawanda, NY 14120: Home Value & Facts](us-home-24-third-ave-north-tonawanda-ny-14120.md) — source: <https://www.aptologia.com/us/home/24-third-ave-north-tonawanda-ny-14120>
 - [24-02 23rd Ave, Astoria, NY 11105](us-home-24-02-23rd-ave-astoria-ny-11105.md) — source: <https://www.aptologia.com/us/home/24-02-23rd-ave-astoria-ny-11105>
 - [24-19 Crescent St, Astoria, NY 11102](us-home-24-19-crescent-st-astoria-ny-11102.md) — source: <https://www.aptologia.com/us/home/24-19-crescent-st-astoria-ny-11102>
+- [241 E Woodhaven Cir, Ormond Beach, FL 32174: Home Value & Facts](us-home-241-e-woodhaven-cir-ormond-beach-fl-32174.md) — source: <https://www.aptologia.com/us/home/241-e-woodhaven-cir-ormond-beach-fl-32174>
 - [241 Wheatfield St, North Tonawanda, NY 14120](us-home-241-wheatfield-st-north-tonawanda-ny-14120.md) — source: <https://www.aptologia.com/us/home/241-wheatfield-st-north-tonawanda-ny-14120>
 - [243 Wedgewood Cir, Greenacres, FL 33463: Home Value & Facts](us-home-243-wedgewood-cir-greenacres-fl-33463.md) — source: <https://www.aptologia.com/us/home/243-wedgewood-cir-greenacres-fl-33463>
 - [2445 NW 49th Ter #4322, Coconut Creek, FL 33063](us-home-2445-nw-49th-ter-unit-4322-coconut-creek-fl-33063.md) — source: <https://www.aptologia.com/us/home/2445-nw-49th-ter-unit-4322-coconut-creek-fl-33063>
@@ -334,10 +365,12 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [25 North Rhett Ave, Staten Island, NY 10308](us-home-25-north-rhett-ave-staten-island-ny-10308.md) — source: <https://www.aptologia.com/us/home/25-north-rhett-ave-staten-island-ny-10308>
 - [25 Parr Cir, Rochester, NY 14617: Home Value & Facts](us-home-25-parr-cir-rochester-ny-14617.md) — source: <https://www.aptologia.com/us/home/25-parr-cir-rochester-ny-14617>
 - [25 Spring Tree Ln, Rochester, NY 14612: Home Value & Facts](us-home-25-spring-tree-ln-rochester-ny-14612.md) — source: <https://www.aptologia.com/us/home/25-spring-tree-ln-rochester-ny-14612>
+- [25-53 43rd St, Astoria, NY 11103](us-home-25-53-43rd-st-astoria-ny-11103.md) — source: <https://www.aptologia.com/us/home/25-53-43rd-st-astoria-ny-11103>
 - [25-75 33rd St, Astoria, NY 11103](us-home-25-75-33rd-st-astoria-ny-11103.md) — source: <https://www.aptologia.com/us/home/25-75-33rd-st-astoria-ny-11103>
 - [250 Apartments for Rent in Capitol Hill, Denver, CO Under $1,800](us-rent-denver-co-capitol-hill-under-1800.md) — source: <https://www.aptologia.com/us/rent/denver-co/capitol-hill/under-1800>
 - [250 Robinson St, North Tonawanda, NY 14120: Home Value & Facts](us-home-250-robinson-st-north-tonawanda-ny-14120.md) — source: <https://www.aptologia.com/us/home/250-robinson-st-north-tonawanda-ny-14120>
 - [250 S Sykes Creek Pkwy #B-306, Merritt Island, FL 32952](us-home-250-s-sykes-creek-pkwy-unit-b-306-merritt-island-fl-32952.md) — source: <https://www.aptologia.com/us/home/250-s-sykes-creek-pkwy-unit-b-306-merritt-island-fl-32952>
+- [250 Sunset Ter, Orchard Park, NY 14127: Home Value & Facts](us-home-250-sunset-ter-orchard-park-ny-14127.md) — source: <https://www.aptologia.com/us/home/250-sunset-ter-orchard-park-ny-14127>
 - [2501 Great Birch Dr, Ocoee, FL 34761: Home Value & Facts](us-home-2501-great-birch-dr-ocoee-fl-34761.md) — source: <https://www.aptologia.com/us/home/2501-great-birch-dr-ocoee-fl-34761>
 - [25104 Evaline St, Brooksville, FL 34601: Home Value & Facts](us-home-25104-evaline-st-brooksville-fl-34601.md) — source: <https://www.aptologia.com/us/home/25104-evaline-st-brooksville-fl-34601>
 - [2536 NW 63rd Ave, Margate, FL 33063: Home Value & Facts](us-home-2536-nw-63rd-ave-margate-fl-33063.md) — source: <https://www.aptologia.com/us/home/2536-nw-63rd-ave-margate-fl-33063>
@@ -348,16 +381,19 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [26 Apartments for Rent in Byron Center, MI Under $2,500](us-rent-byron-center-mi-under-2500.md) — source: <https://www.aptologia.com/us/rent/byron-center-mi/under-2500>
 - [26 Apartments for Rent in Mark Twain, Springfield, MO](us-rent-springfield-mo-mark-twain.md) — source: <https://www.aptologia.com/us/rent/springfield-mo/mark-twain>
 - [26 Homes for Rent in ZIP 28043 (Forest City area) (from $725)](us-rent-forest-city-nc-28043.md) — source: <https://www.aptologia.com/us/rent/forest-city-nc/28043>
+- [26 Stonecrest Dr, Rochester, NY 14615: Home Value & Facts](us-home-26-stonecrest-dr-rochester-ny-14615.md) — source: <https://www.aptologia.com/us/home/26-stonecrest-dr-rochester-ny-14615>
 - [2607 Canterbury Cir, Rockledge, FL 32955: Home Value & Facts](us-home-2607-canterbury-cir-rockledge-fl-32955.md) — source: <https://www.aptologia.com/us/home/2607-canterbury-cir-rockledge-fl-32955>
 - [261 Bermuda Rd, Tallahassee, FL 32312: Home Value & Facts](us-home-261-bermuda-rd-tallahassee-fl-32312.md) — source: <https://www.aptologia.com/us/home/261-bermuda-rd-tallahassee-fl-32312>
 - [2612 Seminole Palms Dr, Greenacres, FL 33463](us-home-2612-seminole-palms-dr-greenacres-fl-33463.md) — source: <https://www.aptologia.com/us/home/2612-seminole-palms-dr-greenacres-fl-33463>
 - [264 Mallard Rd, Carle Place, NY 11514: Home Value & Facts](us-home-264-mallard-rd-carle-place-ny-11514.md) — source: <https://www.aptologia.com/us/home/264-mallard-rd-carle-place-ny-11514>
+- [2645 SE 11th St, Pompano Beach, FL 33062: Home Value & Facts](us-home-2645-se-11th-st-pompano-beach-fl-33062.md) — source: <https://www.aptologia.com/us/home/2645-se-11th-st-pompano-beach-fl-33062>
 - [265 Arlanie Rd, Brooksville, FL 34604: Home Value & Facts](us-home-265-arlanie-rd-brooksville-fl-34604.md) — source: <https://www.aptologia.com/us/home/265-arlanie-rd-brooksville-fl-34604>
 - [266 Bradley Ave, Staten Island, NY 10314](us-home-266-bradley-ave-staten-island-ny-10314.md) — source: <https://www.aptologia.com/us/home/266-bradley-ave-staten-island-ny-10314>
 - [266 West Pine Valley Ln, Rotonda West, FL 33947](us-home-266-west-pine-valley-ln-rotonda-west-fl-33947.md) — source: <https://www.aptologia.com/us/home/266-west-pine-valley-ln-rotonda-west-fl-33947>
 - [268 Lomond Dr, Port Charlotte, FL 33953: Home Value & Facts](us-home-268-lomond-dr-port-charlotte-fl-33953.md) — source: <https://www.aptologia.com/us/home/268-lomond-dr-port-charlotte-fl-33953>
 - [2689 Meadowood Ct, Weston, FL 33332: Home Value & Facts](us-home-2689-meadowood-ct-weston-fl-33332.md) — source: <https://www.aptologia.com/us/home/2689-meadowood-ct-weston-fl-33332>
 - [2699 Center Ct Dr #2-13, Weston, FL 33332: Home Value & Facts](us-home-2699-center-ct-dr-unit-2-13-weston-fl-33332.md) — source: <https://www.aptologia.com/us/home/2699-center-ct-dr-unit-2-13-weston-fl-33332>
+- [26th Rd, Astoria, NY 11102: Homes & Values](us-home-ny-11102-26th-rd.md) — source: <https://www.aptologia.com/us/home/ny/11102/26th-rd>
 - [27 1-Bedroom Apartments for Rent in ZIP 84070 (Sandy area)](us-rent-sandy-ut-84070-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/sandy-ut/84070/1-bedroom>
 - [27 3-Bedroom Houses for Rent in ZIP 35801 (Huntsville area)](us-rent-huntsville-al-35801-3-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/huntsville-al/35801/3-bedroom-houses>
 - [27 Cheap Apartments for Rent in ZIP 32439 (Freeport area) Under $1,500](us-rent-freeport-fl-32439-cheap.md) — source: <https://www.aptologia.com/us/rent/freeport-fl/32439/cheap>
@@ -372,6 +408,7 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [2815 Hackney Rd, Weston, FL 33331: Home Value & Facts](us-home-2815-hackney-rd-weston-fl-33331.md) — source: <https://www.aptologia.com/us/home/2815-hackney-rd-weston-fl-33331>
 - [2821 SW 87th Ave #803, Davie, FL 33328: Home Value & Facts](us-home-2821-sw-87th-ave-unit-803-davie-fl-33328.md) — source: <https://www.aptologia.com/us/home/2821-sw-87th-ave-unit-803-davie-fl-33328>
 - [2825 Via Paloma Dr, Punta Gorda, FL 33950: Home Value & Facts](us-home-2825-via-paloma-dr-punta-gorda-fl-33950.md) — source: <https://www.aptologia.com/us/home/2825-via-paloma-dr-punta-gorda-fl-33950>
+- [284 Woodvale Ave, Staten Island, NY 10309](us-home-284-woodvale-ave-staten-island-ny-10309.md) — source: <https://www.aptologia.com/us/home/284-woodvale-ave-staten-island-ny-10309>
 - [2873 Jennifer Dr, Lakeland, FL 33810: Home Value & Facts](us-home-2873-jennifer-dr-lakeland-fl-33810.md) — source: <https://www.aptologia.com/us/home/2873-jennifer-dr-lakeland-fl-33810>
 - [29 3-Bedroom Homes for Rent in ZIP 70808 (Baton Rouge area)](us-rent-baton-rouge-la-70808-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/baton-rouge-la/70808/3-bedrooms>
 - [29 Apartments for Rent in ZIP 02726 (Somerset area)](us-rent-somerset-ma-02726.md) — source: <https://www.aptologia.com/us/rent/somerset-ma/02726>
@@ -385,8 +422,10 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [2929 Magdalina Dr, Punta Gorda, FL 33950: Home Value & Facts](us-home-2929-magdalina-dr-punta-gorda-fl-33950.md) — source: <https://www.aptologia.com/us/home/2929-magdalina-dr-punta-gorda-fl-33950>
 - [293 White Rd, Mineola, NY 11501: Home Value & Facts](us-home-293-white-rd-mineola-ny-11501.md) — source: <https://www.aptologia.com/us/home/293-white-rd-mineola-ny-11501>
 - [295 Greaves Ave, Staten Island, NY 10308](us-home-295-greaves-ave-staten-island-ny-10308.md) — source: <https://www.aptologia.com/us/home/295-greaves-ave-staten-island-ny-10308>
+- [2nd St, Ocoee, FL 34761: Homes & Values](us-home-fl-34761-2nd-st.md) — source: <https://www.aptologia.com/us/home/fl/34761/2nd-st>
 - [3 Holly Ave, Shalimar, FL 32579: Home Value & Facts](us-home-3-holly-ave-shalimar-fl-32579.md) — source: <https://www.aptologia.com/us/home/3-holly-ave-shalimar-fl-32579>
 - [3 Waldron Pl, Palm Coast, FL 32164: Home Value & Facts](us-home-3-waldron-pl-palm-coast-fl-32164.md) — source: <https://www.aptologia.com/us/home/3-waldron-pl-palm-coast-fl-32164>
+- [3-02 28th St #1X, Fair Lawn, NJ 07410: Value & Last Sale](us-home-3-02-28th-st-unit-1x-fair-lawn-nj-07410.md) — source: <https://www.aptologia.com/us/home/3-02-28th-st-unit-1x-fair-lawn-nj-07410>
 - [3-Bedroom Apartments for Rent in Fredericksburg, VA Under $2,000](us-rent-fredericksburg-va-3-bedrooms-under-2000.md) — source: <https://www.aptologia.com/us/rent/fredericksburg-va/3-bedrooms-under-2000>
 - [3-Bedroom Apartments for Rent in Johnson City, TN Under $1,800](us-rent-johnson-city-tn-3-bedrooms-under-1800.md) — source: <https://www.aptologia.com/us/rent/johnson-city-tn/3-bedrooms-under-1800>
 - [3-Bedroom Apartments for Rent in Ormond Beach, FL Under $2,000](us-rent-ormond-beach-fl-3-bedrooms-under-2000.md) — source: <https://www.aptologia.com/us/rent/ormond-beach-fl/3-bedrooms-under-2000>
@@ -398,6 +437,7 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [3083 Old Nys Rte 49, Blossvale, NY 13308: Home Value & Facts](us-home-3083-old-nys-rte-49-blossvale-ny-13308.md) — source: <https://www.aptologia.com/us/home/3083-old-nys-rte-49-blossvale-ny-13308>
 - [3086 Krueger Rd, North Tonawanda, NY 14120: Home Value & Facts](us-home-3086-krueger-rd-north-tonawanda-ny-14120.md) — source: <https://www.aptologia.com/us/home/3086-krueger-rd-north-tonawanda-ny-14120>
 - [309 SE 23rd Ave #1-2, Pompano Beach, FL 33062](us-home-309-se-23rd-ave-unit-1-2-pompano-beach-fl-33062.md) — source: <https://www.aptologia.com/us/home/309-se-23rd-ave-unit-1-2-pompano-beach-fl-33062>
+- [30th Dr, Astoria, NY 11102: Homes & Values](us-home-ny-11102-30th-dr.md) — source: <https://www.aptologia.com/us/home/ny/11102/30th-dr>
 - [31 Apartments for Rent in ZIP 94613 (Oakland area) Under $3,000](us-rent-oakland-ca-94613-under-3000.md) — source: <https://www.aptologia.com/us/rent/oakland-ca/94613/under-3000>
 - [31 Coe Ave, Oakfield, NY 14125: Home Value & Facts](us-home-31-coe-ave-oakfield-ny-14125.md) — source: <https://www.aptologia.com/us/home/31-coe-ave-oakfield-ny-14125>
 - [31 Houses for Rent in ZIP 92173 (San Diego area) (from $780)](us-rent-san-diego-ca-92173-houses.md) — source: <https://www.aptologia.com/us/rent/san-diego-ca/92173/houses>
@@ -406,6 +446,8 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [31-16 Steinway St, Astoria, NY 11103](us-home-31-16-steinway-st-astoria-ny-11103.md) — source: <https://www.aptologia.com/us/home/31-16-steinway-st-astoria-ny-11103>
 - [31-44 37th St, Astoria, NY 11103](us-home-31-44-37th-st-astoria-ny-11103.md) — source: <https://www.aptologia.com/us/home/31-44-37th-st-astoria-ny-11103>
 - [3101 10th St W, Lakeland, FL 33810: Home Value & Facts](us-home-3101-10th-st-w-lakeland-fl-33810.md) — source: <https://www.aptologia.com/us/home/3101-10th-st-w-lakeland-fl-33810>
+- [3110 W Woodlawn Ave #1/2, Tampa, FL 33607: Home Value & Facts](us-home-3110-w-woodlawn-ave-unit-1-2-tampa-fl-33607.md) — source: <https://www.aptologia.com/us/home/3110-w-woodlawn-ave-unit-1-2-tampa-fl-33607>
+- [313 W Hanna Ave, Tampa, FL 33604: Home Value & Facts](us-home-313-w-hanna-ave-tampa-fl-33604.md) — source: <https://www.aptologia.com/us/home/313-w-hanna-ave-tampa-fl-33604>
 - [314 White Ave, New Hyde Park, NY 11040: Home Value & Facts](us-home-314-white-ave-new-hyde-park-ny-11040.md) — source: <https://www.aptologia.com/us/home/314-white-ave-new-hyde-park-ny-11040>
 - [3144 Water Edge Pt, Winter Park, FL 32792: Home Value & Facts](us-home-3144-water-edge-pt-winter-park-fl-32792.md) — source: <https://www.aptologia.com/us/home/3144-water-edge-pt-winter-park-fl-32792>
 - [3150 Holiday Springs Blvd #8-302, Margate, FL 33063](us-home-3150-holiday-springs-blvd-unit-8-302-margate-fl-33063.md) — source: <https://www.aptologia.com/us/home/3150-holiday-springs-blvd-unit-8-302-margate-fl-33063>
@@ -415,10 +457,12 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [32 2-Bedroom Apartments for Rent in ZIP 11233 (Brooklyn area)](us-rent-brooklyn-ny-11233-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/brooklyn-ny/11233/2-bedrooms>
 - [32 4+ Bedroom Homes for Rent in ZIP 46239 (Indianapolis area)](us-rent-indianapolis-in-46239-4-bedrooms.md) — source: <https://www.aptologia.com/us/rent/indianapolis-in/46239/4-bedrooms>
 - [320 Lejeune Dr, Merritt Island, FL 32953: Home Value & Facts](us-home-320-lejeune-dr-merritt-island-fl-32953.md) — source: <https://www.aptologia.com/us/home/320-lejeune-dr-merritt-island-fl-32953>
+- [3201 SE 10th St #7B, Pompano Beach, FL 33062](us-home-3201-se-10th-st-unit-7b-pompano-beach-fl-33062.md) — source: <https://www.aptologia.com/us/home/3201-se-10th-st-unit-7b-pompano-beach-fl-33062>
 - [3213 Cocoplum Cir #3357, Coconut Creek, FL 33063](us-home-3213-cocoplum-cir-unit-3357-coconut-creek-fl-33063.md) — source: <https://www.aptologia.com/us/home/3213-cocoplum-cir-unit-3357-coconut-creek-fl-33063>
 - [3250 Rt 94, Franklin, NJ 07416: Value & Last Sale](us-home-3250-rt-94-franklin-nj-07416.md) — source: <https://www.aptologia.com/us/home/3250-rt-94-franklin-nj-07416>
 - [326 Apartments for Rent in Lancaster, PA Under $1,800](us-rent-lancaster-pa-under-1800.md) — source: <https://www.aptologia.com/us/rent/lancaster-pa/under-1800>
 - [3281 E Golf Blvd #19, Pompano Beach, FL 33064](us-home-3281-e-golf-blvd-unit-19-pompano-beach-fl-33064.md) — source: <https://www.aptologia.com/us/home/3281-e-golf-blvd-unit-19-pompano-beach-fl-33064>
+- [329 San Marie Dr, Punta Gorda, FL 33950: Home Value & Facts](us-home-329-san-marie-dr-punta-gorda-fl-33950.md) — source: <https://www.aptologia.com/us/home/329-san-marie-dr-punta-gorda-fl-33950>
 - [33 1-Bedroom Apartments for Rent in SeaTac, WA Under $2,000](us-rent-seatac-wa-1-bedroom-under-2000.md) — source: <https://www.aptologia.com/us/rent/seatac-wa/1-bedroom-under-2000>
 - [33 4+-Bedroom Apartments for Rent in Apache Junction, AZ Under $4,000](us-rent-apache-junction-az-4-bedrooms-under-4000.md) — source: <https://www.aptologia.com/us/rent/apache-junction-az/4-bedrooms-under-4000>
 - [33 55+ Apartments for Rent in Denver, CO (from $875)](us-rent-denver-co-55-plus.md) — source: <https://www.aptologia.com/us/rent/denver-co/55-plus>
@@ -429,10 +473,13 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [3305 Gleneagles Dr, Pace, FL 32571: Home Value & Facts](us-home-3305-gleneagles-dr-pace-fl-32571.md) — source: <https://www.aptologia.com/us/home/3305-gleneagles-dr-pace-fl-32571>
 - [332 North Creek Xing, Rochester, NY 14612: Home Value & Facts](us-home-332-north-creek-xing-rochester-ny-14612.md) — source: <https://www.aptologia.com/us/home/332-north-creek-xing-rochester-ny-14612>
 - [3324 Bonnie Dr, Ellenton, FL 34222: Home Value & Facts](us-home-3324-bonnie-dr-ellenton-fl-34222.md) — source: <https://www.aptologia.com/us/home/3324-bonnie-dr-ellenton-fl-34222>
+- [3324 Cove Rd, Jupiter, FL 33469: Home Value & Facts](us-home-3324-cove-rd-jupiter-fl-33469.md) — source: <https://www.aptologia.com/us/home/3324-cove-rd-jupiter-fl-33469>
 - [3333 W Pine St, Tampa, FL 33607: Home Value & Facts](us-home-3333-w-pine-st-tampa-fl-33607.md) — source: <https://www.aptologia.com/us/home/3333-w-pine-st-tampa-fl-33607>
+- [334 Green Valley Rd, Staten Island, NY 10312](us-home-334-green-valley-rd-staten-island-ny-10312.md) — source: <https://www.aptologia.com/us/home/334-green-valley-rd-staten-island-ny-10312>
 - [335 N Causeway H210, New Smyrna Beach, FL 32169](us-home-335-n-causeway-h210-new-smyrna-beach-fl-32169.md) — source: <https://www.aptologia.com/us/home/335-n-causeway-h210-new-smyrna-beach-fl-32169>
 - [3366 Australian Cir, Winter Park, FL 32792: Home Value & Facts](us-home-3366-australian-cir-winter-park-fl-32792.md) — source: <https://www.aptologia.com/us/home/3366-australian-cir-winter-park-fl-32792>
 - [3370 Beau Rivage Dr #3-R, Pompano Beach, FL 33064](us-home-3370-beau-rivage-dr-unit-3-r-pompano-beach-fl-33064.md) — source: <https://www.aptologia.com/us/home/3370-beau-rivage-dr-unit-3-r-pompano-beach-fl-33064>
+- [3384 Easy St, Port Charlotte, FL 33952: Home Value & Facts](us-home-3384-easy-st-port-charlotte-fl-33952.md) — source: <https://www.aptologia.com/us/home/3384-easy-st-port-charlotte-fl-33952>
 - [3390 Bonito Ln, Margate, FL 33063: Home Value & Facts](us-home-3390-bonito-ln-margate-fl-33063.md) — source: <https://www.aptologia.com/us/home/3390-bonito-ln-margate-fl-33063>
 - [34 2-Bedroom Apartments for Rent in ZIP 93422 (Atascadero area)](us-rent-atascadero-ca-93422-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/atascadero-ca/93422/2-bedrooms>
 - [34 Apartments for Rent in ZIP 90701 (Artesia area) (from $2,190)](us-rent-artesia-ca-90701.md) — source: <https://www.aptologia.com/us/rent/artesia-ca/90701>
@@ -457,6 +504,7 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [35 Apartments for Rent in Livonia, MI Under $1,500](us-rent-livonia-mi-under-1500.md) — source: <https://www.aptologia.com/us/rent/livonia-mi/under-1500>
 - [35 Apartments for Rent in ZIP 01970 (Salem area) Under $2,000](us-rent-salem-ma-01970-under-2000.md) — source: <https://www.aptologia.com/us/rent/salem-ma/01970/under-2000>
 - [35 Beatrice Dr, Shirley, NY 11967: Home Value & Facts](us-home-35-beatrice-dr-shirley-ny-11967.md) — source: <https://www.aptologia.com/us/home/35-beatrice-dr-shirley-ny-11967>
+- [35 Linden St, Staten Island, NY 10310](us-home-35-linden-st-staten-island-ny-10310.md) — source: <https://www.aptologia.com/us/home/35-linden-st-staten-island-ny-10310>
 - [35 Luxury Apartments for Rent in East Village, San Diego, CA](us-rent-san-diego-ca-east-village-luxury.md) — source: <https://www.aptologia.com/us/rent/san-diego-ca/east-village/luxury>
 - [3510 Thurloe Dr, Rockledge, FL 32955: Home Value & Facts](us-home-3510-thurloe-dr-rockledge-fl-32955.md) — source: <https://www.aptologia.com/us/home/3510-thurloe-dr-rockledge-fl-32955>
 - [352 Old Country Rd, Mineola, NY 11501: Home Value & Facts](us-home-352-old-country-rd-mineola-ny-11501.md) — source: <https://www.aptologia.com/us/home/352-old-country-rd-mineola-ny-11501>
@@ -466,6 +514,7 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [36 1-Bedroom Apartments for Rent in Schaumburg, IL Under $2,500](us-rent-schaumburg-il-1-bedroom-under-2500.md) — source: <https://www.aptologia.com/us/rent/schaumburg-il/1-bedroom-under-2500>
 - [36 Beeler Rd, Crawfordville, FL 32327: Home Value & Facts](us-home-36-beeler-rd-crawfordville-fl-32327.md) — source: <https://www.aptologia.com/us/home/36-beeler-rd-crawfordville-fl-32327>
 - [36 Houses for Rent in ZIP 48091 (Warren area) (from $1,029)](us-rent-warren-mi-48091-houses.md) — source: <https://www.aptologia.com/us/rent/warren-mi/48091/houses>
+- [36 Whitcock Ln, Palm Coast, FL 32164: Home Value & Facts](us-home-36-whitcock-ln-palm-coast-fl-32164.md) — source: <https://www.aptologia.com/us/home/36-whitcock-ln-palm-coast-fl-32164>
 - [3611 W Roland St, Tampa, FL 33609: Home Value & Facts](us-home-3611-w-roland-st-tampa-fl-33609.md) — source: <https://www.aptologia.com/us/home/3611-w-roland-st-tampa-fl-33609>
 - [3616 E Fern St, Tampa, FL 33610: Home Value & Facts](us-home-3616-e-fern-st-tampa-fl-33610.md) — source: <https://www.aptologia.com/us/home/3616-e-fern-st-tampa-fl-33610>
 - [362 Vestrella Dr, Poinciana, FL 34759: Home Value & Facts](us-home-362-vestrella-dr-poinciana-fl-34759.md) — source: <https://www.aptologia.com/us/home/362-vestrella-dr-poinciana-fl-34759>
@@ -492,6 +541,7 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [3910 E Powhatan Ave, Tampa, FL 33610: Home Value & Facts](us-home-3910-e-powhatan-ave-tampa-fl-33610.md) — source: <https://www.aptologia.com/us/home/3910-e-powhatan-ave-tampa-fl-33610>
 - [393 Adelberg Ln, Cedarhurst, NY 11516: Home Value & Facts](us-home-393-adelberg-ln-cedarhurst-ny-11516.md) — source: <https://www.aptologia.com/us/home/393-adelberg-ln-cedarhurst-ny-11516>
 - [3952 Pinewood Ln, Weston, FL 33331: Home Value & Facts](us-home-3952-pinewood-ln-weston-fl-33331.md) — source: <https://www.aptologia.com/us/home/3952-pinewood-ln-weston-fl-33331>
+- [39th Dr, Branford, FL 32008: Homes & Values](us-home-fl-32008-39th-dr.md) — source: <https://www.aptologia.com/us/home/fl/32008/39th-dr>
 - [4 Dana Pl, Silver Creek, NY 14136: Home Value & Facts](us-home-4-dana-pl-silver-creek-ny-14136.md) — source: <https://www.aptologia.com/us/home/4-dana-pl-silver-creek-ny-14136>
 - [4 Villa Nova Rd, Rochester, NY 14617: Home Value & Facts](us-home-4-villa-nova-rd-rochester-ny-14617.md) — source: <https://www.aptologia.com/us/home/4-villa-nova-rd-rochester-ny-14617>
 - [4+ Bedroom Apartments for Rent in Cleveland Circle, Boston, MA](us-rent-boston-ma-cleveland-circle-4-bedrooms.md) — source: <https://www.aptologia.com/us/rent/boston-ma/cleveland-circle/4-bedrooms>
@@ -535,6 +585,7 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [44 Bluebird Ln, Ormond Beach, FL 32174: Home Value & Facts](us-home-44-bluebird-ln-ormond-beach-fl-32174.md) — source: <https://www.aptologia.com/us/home/44-bluebird-ln-ormond-beach-fl-32174>
 - [44 S Main St, Lyndonville, NY 14098: Home Value & Facts](us-home-44-s-main-st-lyndonville-ny-14098.md) — source: <https://www.aptologia.com/us/home/44-s-main-st-lyndonville-ny-14098>
 - [4400 NE 17th Ter, Oakland Park, FL 33334: Home Value & Facts](us-home-4400-ne-17th-ter-oakland-park-fl-33334.md) — source: <https://www.aptologia.com/us/home/4400-ne-17th-ter-oakland-park-fl-33334>
+- [4403 N 30th St, Tampa, FL 33610: Home Value & Facts](us-home-4403-n-30th-st-tampa-fl-33610.md) — source: <https://www.aptologia.com/us/home/4403-n-30th-st-tampa-fl-33610>
 - [4404 Atwater Dr, Tampa, FL 33610: Home Value & Facts](us-home-4404-atwater-dr-tampa-fl-33610.md) — source: <https://www.aptologia.com/us/home/4404-atwater-dr-tampa-fl-33610>
 - [4435 Sunset Dr, Syracuse, NY 13215: Home Value & Facts](us-home-4435-sunset-dr-syracuse-ny-13215.md) — source: <https://www.aptologia.com/us/home/4435-sunset-dr-syracuse-ny-13215>
 - [45 1-Bedroom Apartments for Rent in Central Square Historic District, Lynn, MA](us-rent-lynn-ma-central-square-historic-district-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/lynn-ma/central-square-historic-district/1-bedroom>
@@ -548,7 +599,9 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [46 Apartments for Rent in ZIP 64081 (Lee's Summit area) Under $3,000](us-rent-lee-s-summit-mo-64081-under-3000.md) — source: <https://www.aptologia.com/us/rent/lee-s-summit-mo/64081/under-3000>
 - [46 Apartments for Rent in ZIP 74011 (Broken Arrow area) Under $1,800](us-rent-broken-arrow-ok-74011-under-1800.md) — source: <https://www.aptologia.com/us/rent/broken-arrow-ok/74011/under-1800>
 - [46 Fairview Pl, Freeport, NY 11520: Home Value & Facts](us-home-46-fairview-pl-freeport-ny-11520.md) — source: <https://www.aptologia.com/us/home/46-fairview-pl-freeport-ny-11520>
+- [460 Howell Pkwy, Medina, NY 14103: Home Value & Facts](us-home-460-howell-pkwy-medina-ny-14103.md) — source: <https://www.aptologia.com/us/home/460-howell-pkwy-medina-ny-14103>
 - [4621 Gulf Of Mexico Dr #7A, Longboat Key, FL 34228](us-home-4621-gulf-of-mexico-dr-unit-7a-longboat-key-fl-34228.md) — source: <https://www.aptologia.com/us/home/4621-gulf-of-mexico-dr-unit-7a-longboat-key-fl-34228>
+- [463 Lucerne Ave, Tampa, FL 33606: Home Value & Facts](us-home-463-lucerne-ave-tampa-fl-33606.md) — source: <https://www.aptologia.com/us/home/463-lucerne-ave-tampa-fl-33606>
 - [463 Verlander St, The Villages, FL 34762: Home Value & Facts](us-home-463-verlander-st-the-villages-fl-34762.md) — source: <https://www.aptologia.com/us/home/463-verlander-st-the-villages-fl-34762>
 - [468 Nassau Ave, Freeport, NY 11520: Home Value & Facts](us-home-468-nassau-ave-freeport-ny-11520.md) — source: <https://www.aptologia.com/us/home/468-nassau-ave-freeport-ny-11520>
 - [4697 Poseidon Pl, Lake Worth, FL 33463: Home Value & Facts](us-home-4697-poseidon-pl-lake-worth-fl-33463.md) — source: <https://www.aptologia.com/us/home/4697-poseidon-pl-lake-worth-fl-33463>
@@ -560,6 +613,7 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [474 Fern Meadow Loop, Ocoee, FL 34761: Home Value & Facts](us-home-474-fern-meadow-loop-ocoee-fl-34761.md) — source: <https://www.aptologia.com/us/home/474-fern-meadow-loop-ocoee-fl-34761>
 - [474 Wurst Rd, Ocoee, FL 34761: Home Value & Facts](us-home-474-wurst-rd-ocoee-fl-34761.md) — source: <https://www.aptologia.com/us/home/474-wurst-rd-ocoee-fl-34761>
 - [4754 Belvedere Cir, Pace, FL 32571: Home Value & Facts](us-home-4754-belvedere-cir-pace-fl-32571.md) — source: <https://www.aptologia.com/us/home/4754-belvedere-cir-pace-fl-32571>
+- [4759 Poseidon Pl, Lake Worth, FL 33463: Home Value & Facts](us-home-4759-poseidon-pl-lake-worth-fl-33463.md) — source: <https://www.aptologia.com/us/home/4759-poseidon-pl-lake-worth-fl-33463>
 - [4763 Fairoaks Dr, Pace, FL 32571: Value & Last Sale](us-home-4763-fairoaks-dr-pace-fl-32571.md) — source: <https://www.aptologia.com/us/home/4763-fairoaks-dr-pace-fl-32571>
 - [4768 NW 5th Pl, Coconut Creek, FL 33063: Home Value & Facts](us-home-4768-nw-5th-pl-coconut-creek-fl-33063.md) — source: <https://www.aptologia.com/us/home/4768-nw-5th-pl-coconut-creek-fl-33063>
 - [477 Crosby Ln, Rochester, NY 14612: Home Value & Facts](us-home-477-crosby-ln-rochester-ny-14612.md) — source: <https://www.aptologia.com/us/home/477-crosby-ln-rochester-ny-14612>
@@ -573,9 +627,13 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [49 2-Bedroom Apartments for Rent in Glendora, CA Under $4,000](us-rent-glendora-ca-2-bedrooms-under-4000.md) — source: <https://www.aptologia.com/us/rent/glendora-ca/2-bedrooms-under-4000>
 - [49 2-Bedroom Apartments for Rent in ZIP 43065 (Powell area)](us-rent-powell-oh-43065-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/powell-oh/43065/2-bedrooms>
 - [49 Apartments for Rent in Oak Creek Canyon, AZ Under $4,000](us-rent-oak-creek-canyon-az-under-4000.md) — source: <https://www.aptologia.com/us/rent/oak-creek-canyon-az/under-4000>
+- [49 Ave B, Port Washington, NY 11050: Home Value & Facts](us-home-49-ave-b-port-washington-ny-11050.md) — source: <https://www.aptologia.com/us/home/49-ave-b-port-washington-ny-11050>
 - [49 Mt Airy Dr, Rochester, NY 14617: Home Value & Facts](us-home-49-mt-airy-dr-rochester-ny-14617.md) — source: <https://www.aptologia.com/us/home/49-mt-airy-dr-rochester-ny-14617>
+- [490 NW 109th St, North Miami, FL 33168: Home Value & Facts](us-home-490-nw-109th-st-north-miami-fl-33168.md) — source: <https://www.aptologia.com/us/home/490-nw-109th-st-north-miami-fl-33168>
+- [4th St West, Carrabelle, FL 32322: Homes & Values](us-home-fl-32322-4th-st-west.md) — source: <https://www.aptologia.com/us/home/fl/32322/4th-st-west>
 - [5 Kirkwood Rd, Port Washington, NY 11050: Home Value & Facts](us-home-5-kirkwood-rd-port-washington-ny-11050.md) — source: <https://www.aptologia.com/us/home/5-kirkwood-rd-port-washington-ny-11050>
 - [500 Eaglenook Way, Osprey, FL 34229: Home Value & Facts](us-home-500-eaglenook-way-osprey-fl-34229.md) — source: <https://www.aptologia.com/us/home/500-eaglenook-way-osprey-fl-34229>
+- [5015 Fox Cliff Dr, Lakeland, FL 33810: Home Value & Facts](us-home-5015-fox-cliff-dr-lakeland-fl-33810.md) — source: <https://www.aptologia.com/us/home/5015-fox-cliff-dr-lakeland-fl-33810>
 - [5015 N 29th St, Tampa, FL 33610: Home Value & Facts](us-home-5015-n-29th-st-tampa-fl-33610.md) — source: <https://www.aptologia.com/us/home/5015-n-29th-st-tampa-fl-33610>
 - [5017 17th Ave, Brooklyn, NY 11204](us-home-5017-17th-ave-brooklyn-ny-11204.md) — source: <https://www.aptologia.com/us/home/5017-17th-ave-brooklyn-ny-11204>
 - [5024 Blue Latan Ln, Tampa, FL 33610: Home Value & Facts](us-home-5024-blue-latan-ln-tampa-fl-33610.md) — source: <https://www.aptologia.com/us/home/5024-blue-latan-ln-tampa-fl-33610>
@@ -594,6 +652,7 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [53 New York Way, Rockledge, FL 32955: Home Value & Facts](us-home-53-new-york-way-rockledge-fl-32955.md) — source: <https://www.aptologia.com/us/home/53-new-york-way-rockledge-fl-32955>
 - [53020 Homes for Rent, Elkhart Lake, WI: 17 from $1,566](us-rent-elkhart-lake-wi-53020.md) — source: <https://www.aptologia.com/us/rent/elkhart-lake-wi/53020>
 - [535 NW 210th St, Miami Gardens, FL 33169: 8 Condo Units](us-home-535-nw-210th-st-miami-gardens-fl-33169.md) — source: <https://www.aptologia.com/us/home/535-nw-210th-st-miami-gardens-fl-33169>
+- [5381 NW 29th Ct, Margate, FL 33063: Home Value & Facts](us-home-5381-nw-29th-ct-margate-fl-33063.md) — source: <https://www.aptologia.com/us/home/5381-nw-29th-ct-margate-fl-33063>
 - [54 Arpage E Dr, Shirley, NY 11967: Home Value & Facts](us-home-54-arpage-e-dr-shirley-ny-11967.md) — source: <https://www.aptologia.com/us/home/54-arpage-e-dr-shirley-ny-11967>
 - [54 Knollwood Dr, Carle Place, NY 11514: Home Value & Facts](us-home-54-knollwood-dr-carle-place-ny-11514.md) — source: <https://www.aptologia.com/us/home/54-knollwood-dr-carle-place-ny-11514>
 - [5465 White Sands Cv, Lake Worth, FL 33467: Home Value & Facts](us-home-5465-white-sands-cv-lake-worth-fl-33467.md) — source: <https://www.aptologia.com/us/home/5465-white-sands-cv-lake-worth-fl-33467>
@@ -606,26 +665,34 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [5520 Mainship Dr, Greenacres, FL 33463: Home Value & Facts](us-home-5520-mainship-dr-greenacres-fl-33463.md) — source: <https://www.aptologia.com/us/home/5520-mainship-dr-greenacres-fl-33463>
 - [5531 Almar Dr, Punta Gorda, FL 33950: Home Value & Facts](us-home-5531-almar-dr-punta-gorda-fl-33950.md) — source: <https://www.aptologia.com/us/home/5531-almar-dr-punta-gorda-fl-33950>
 - [555 Albatross St, Merritt Island, FL 32952: Home Value & Facts](us-home-555-albatross-st-merritt-island-fl-32952.md) — source: <https://www.aptologia.com/us/home/555-albatross-st-merritt-island-fl-32952>
+- [5590 Lakeside Dr #105, Margate, FL 33063: Home Value & Facts](us-home-5590-lakeside-dr-unit-105-margate-fl-33063.md) — source: <https://www.aptologia.com/us/home/5590-lakeside-dr-unit-105-margate-fl-33063>
 - [56 Elizabeth Ave, Elmwood Park, NJ 07407: Home Value & Facts](us-home-56-elizabeth-ave-elmwood-park-nj-07407.md) — source: <https://www.aptologia.com/us/home/56-elizabeth-ave-elmwood-park-nj-07407>
 - [56 Luxury Apartments for Rent in ZIP 28205 (Charlotte area)](us-rent-charlotte-nc-28205-luxury.md) — source: <https://www.aptologia.com/us/rent/charlotte-nc/28205/luxury>
 - [560 N Cypress Dr, Tequesta, FL 33469: Home Value & Facts](us-home-560-n-cypress-dr-tequesta-fl-33469.md) — source: <https://www.aptologia.com/us/home/560-n-cypress-dr-tequesta-fl-33469>
 - [5600 Countryside Dr, Tallahassee, FL 32317: Home Value & Facts](us-home-5600-countryside-dr-tallahassee-fl-32317.md) — source: <https://www.aptologia.com/us/home/5600-countryside-dr-tallahassee-fl-32317>
 - [5632 Priscilla Ln, Lake Worth, FL 33463: Home Value & Facts](us-home-5632-priscilla-ln-lake-worth-fl-33463.md) — source: <https://www.aptologia.com/us/home/5632-priscilla-ln-lake-worth-fl-33463>
 - [5635 Superior Dr, Lakeland, FL 33805: Home Value & Facts](us-home-5635-superior-dr-lakeland-fl-33805.md) — source: <https://www.aptologia.com/us/home/5635-superior-dr-lakeland-fl-33805>
+- [56th St, Brooklyn, NY 11204: Homes & Values](us-home-ny-11204-56th-st.md) — source: <https://www.aptologia.com/us/home/ny/11204/56th-st>
 - [57 Cheap Apartments for Rent in ZIP 85374 (Surprise area) Under $1,600](us-rent-surprise-az-85374-cheap.md) — source: <https://www.aptologia.com/us/rent/surprise-az/85374/cheap>
+- [571 Fairmont Ave, North Tonawanda, NY 14120: Home Value & Facts](us-home-571-fairmont-ave-north-tonawanda-ny-14120.md) — source: <https://www.aptologia.com/us/home/571-fairmont-ave-north-tonawanda-ny-14120>
 - [5735 Lens Ln, Lakeland, FL 33805: Home Value & Facts](us-home-5735-lens-ln-lakeland-fl-33805.md) — source: <https://www.aptologia.com/us/home/5735-lens-ln-lakeland-fl-33805>
 - [5762 Village Ridge Ln, Tallahassee, FL 32312](us-home-5762-village-ridge-ln-tallahassee-fl-32312.md) — source: <https://www.aptologia.com/us/home/5762-village-ridge-ln-tallahassee-fl-32312>
 - [58 3-Bedroom Apartments for Rent in Mount Dora, FL (from $1,685)](us-rent-mount-dora-fl-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/mount-dora-fl/3-bedrooms>
 - [58 Sheraton Dr, Rochester, NY 14616: Home Value & Facts](us-home-58-sheraton-dr-rochester-ny-14616.md) — source: <https://www.aptologia.com/us/home/58-sheraton-dr-rochester-ny-14616>
 - [5800 Margate Blvd #823-8, Margate, FL 33063: Home Value & Facts](us-home-5800-margate-blvd-unit-823-8-margate-fl-33063.md) — source: <https://www.aptologia.com/us/home/5800-margate-blvd-unit-823-8-margate-fl-33063>
 - [5839 Southridge Rd, Milton, FL 32570: Home Value & Facts](us-home-5839-southridge-rd-milton-fl-32570.md) — source: <https://www.aptologia.com/us/home/5839-southridge-rd-milton-fl-32570>
+- [58th Ave, Sebastian, FL 32958: Homes & Values](us-home-fl-32958-58th-ave.md) — source: <https://www.aptologia.com/us/home/fl/32958/58th-ave>
 - [59 Summit Pl, Staten Island, NY 10312](us-home-59-summit-pl-staten-island-ny-10312.md) — source: <https://www.aptologia.com/us/home/59-summit-pl-staten-island-ny-10312>
 - [590 NW 159th St, Miami Gardens, FL 33169: Value & Last Sale](us-home-590-nw-159th-st-miami-gardens-fl-33169.md) — source: <https://www.aptologia.com/us/home/590-nw-159th-st-miami-gardens-fl-33169>
 - [5901 N 15th St, Tampa, FL 33610: Home Value & Facts](us-home-5901-n-15th-st-tampa-fl-33610.md) — source: <https://www.aptologia.com/us/home/5901-n-15th-st-tampa-fl-33610>
+- [5903 Fairyhouse Ln, Tampa, FL 33610: Home Value & Facts](us-home-5903-fairyhouse-ln-tampa-fl-33610.md) — source: <https://www.aptologia.com/us/home/5903-fairyhouse-ln-tampa-fl-33610>
+- [5915 SW 113th Ave, Cooper City, FL 33330: Home Value & Facts](us-home-5915-sw-113th-ave-cooper-city-fl-33330.md) — source: <https://www.aptologia.com/us/home/5915-sw-113th-ave-cooper-city-fl-33330>
 - [5970 Las Colinas Cir, Lake Worth, FL 33463: Home Value & Facts](us-home-5970-las-colinas-cir-lake-worth-fl-33463.md) — source: <https://www.aptologia.com/us/home/5970-las-colinas-cir-lake-worth-fl-33463>
+- [5th St, Englewood, FL 34223: Homes & Values](us-home-fl-34223-5th-st.md) — source: <https://www.aptologia.com/us/home/fl/34223/5th-st>
 - [6 Arbor Lake Park, Ormond Beach, FL 32174: Home Value & Facts](us-home-6-arbor-lake-park-ormond-beach-fl-32174.md) — source: <https://www.aptologia.com/us/home/6-arbor-lake-park-ormond-beach-fl-32174>
 - [6 Carmen View Dr, Shirley, NY 11967: Home Value & Facts](us-home-6-carmen-view-dr-shirley-ny-11967.md) — source: <https://www.aptologia.com/us/home/6-carmen-view-dr-shirley-ny-11967>
 - [6 Cobblestone Tr, Ormond Beach, FL 32174: Home Value & Facts](us-home-6-cobblestone-tr-ormond-beach-fl-32174.md) — source: <https://www.aptologia.com/us/home/6-cobblestone-tr-ormond-beach-fl-32174>
+- [6 Crestmont Ct, Hamburg, NJ 07419: Value & Last Sale](us-home-6-crestmont-ct-hamburg-nj-07419.md) — source: <https://www.aptologia.com/us/home/6-crestmont-ct-hamburg-nj-07419>
 - [6 Fayette Pl #1X, Fair Lawn, NJ 07410: Value & Last Sale](us-home-6-fayette-pl-unit-1x-fair-lawn-nj-07410.md) — source: <https://www.aptologia.com/us/home/6-fayette-pl-unit-1x-fair-lawn-nj-07410>
 - [6015 Sandra Dr, Weeki Wachee, FL 34607: Home Value & Facts](us-home-6015-sandra-dr-weeki-wachee-fl-34607.md) — source: <https://www.aptologia.com/us/home/6015-sandra-dr-weeki-wachee-fl-34607>
 - [6029 Bonnie Hill Rd, Chattahoochee, FL 32324](us-home-6029-bonnie-hill-rd-chattahoochee-fl-32324.md) — source: <https://www.aptologia.com/us/home/6029-bonnie-hill-rd-chattahoochee-fl-32324>
@@ -660,7 +727,9 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [65 Bel Aire Dr South, Merritt Island, FL 32952](us-home-65-bel-aire-dr-south-merritt-island-fl-32952.md) — source: <https://www.aptologia.com/us/home/65-bel-aire-dr-south-merritt-island-fl-32952>
 - [65 Houses for Rent in Celina, TX Under $3,000](us-rent-celina-tx-houses-under-3000.md) — source: <https://www.aptologia.com/us/rent/celina-tx/houses-under-3000>
 - [65 Houses for Rent in Elgin, TX (from $1,512)](us-rent-elgin-tx-houses.md) — source: <https://www.aptologia.com/us/rent/elgin-tx/houses>
+- [65 West Creek Farms Rd, Port Washington, NY 11050](us-home-65-west-creek-farms-rd-port-washington-ny-11050.md) — source: <https://www.aptologia.com/us/home/65-west-creek-farms-rd-port-washington-ny-11050>
 - [6502 Brookridge Trl, Lakeland, FL 33810: Home Value & Facts](us-home-6502-brookridge-trl-lakeland-fl-33810.md) — source: <https://www.aptologia.com/us/home/6502-brookridge-trl-lakeland-fl-33810>
+- [6505 Magnolia Ln, Lakeland, FL 33810: Home Value & Facts](us-home-6505-magnolia-ln-lakeland-fl-33810.md) — source: <https://www.aptologia.com/us/home/6505-magnolia-ln-lakeland-fl-33810>
 - [6516 Amboy Rd, Staten Island, NY 10309](us-home-6516-amboy-rd-staten-island-ny-10309.md) — source: <https://www.aptologia.com/us/home/6516-amboy-rd-staten-island-ny-10309>
 - [655 Nodding Shade Dr, Brooksville, FL 34604: Home Value & Facts](us-home-655-nodding-shade-dr-brooksville-fl-34604.md) — source: <https://www.aptologia.com/us/home/655-nodding-shade-dr-brooksville-fl-34604>
 - [6552 Newell Loop, The Villages, FL 34762: Home Value & Facts](us-home-6552-newell-loop-the-villages-fl-34762.md) — source: <https://www.aptologia.com/us/home/6552-newell-loop-the-villages-fl-34762>
@@ -684,11 +753,15 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [6804 Cross Cut Ct, Ocoee, FL 34761: Home Value & Facts](us-home-6804-cross-cut-ct-ocoee-fl-34761.md) — source: <https://www.aptologia.com/us/home/6804-cross-cut-ct-ocoee-fl-34761>
 - [6807 E North Bay St, Tampa, FL 33610: Home Value & Facts](us-home-6807-e-north-bay-st-tampa-fl-33610.md) — source: <https://www.aptologia.com/us/home/6807-e-north-bay-st-tampa-fl-33610>
 - [684 NE 43rd St, Oakland Park, FL 33334: Home Value & Facts](us-home-684-ne-43rd-st-oakland-park-fl-33334.md) — source: <https://www.aptologia.com/us/home/684-ne-43rd-st-oakland-park-fl-33334>
+- [6850 Royal Palm Blvd #307G, Margate, FL 33063](us-home-6850-royal-palm-blvd-unit-307g-margate-fl-33063.md) — source: <https://www.aptologia.com/us/home/6850-royal-palm-blvd-unit-307g-margate-fl-33063>
+- [6th St, Elkton, FL 32033: Homes & Values](us-home-fl-32033-6th-st.md) — source: <https://www.aptologia.com/us/home/fl/32033/6th-st>
 - [7 Canton Rd, Lake Worth, FL 33467: Home Value & Facts](us-home-7-canton-rd-lake-worth-fl-33467.md) — source: <https://www.aptologia.com/us/home/7-canton-rd-lake-worth-fl-33467>
+- [7 Chestnut Rd, Inwood, NY 11096: Home Value & Facts](us-home-7-chestnut-rd-inwood-ny-11096.md) — source: <https://www.aptologia.com/us/home/7-chestnut-rd-inwood-ny-11096>
 - [7 Franklin Ave, Clinton, NY 13323: Home Value & Facts](us-home-7-franklin-ave-clinton-ny-13323.md) — source: <https://www.aptologia.com/us/home/7-franklin-ave-clinton-ny-13323>
 - [7 Maple St, Mastic Beach, NY 11951: Home Value & Facts](us-home-7-maple-st-mastic-beach-ny-11951.md) — source: <https://www.aptologia.com/us/home/7-maple-st-mastic-beach-ny-11951>
 - [7 Spruceledge Ct, Orchard Park, NY 14127: Home Value & Facts](us-home-7-spruceledge-ct-orchard-park-ny-14127.md) — source: <https://www.aptologia.com/us/home/7-spruceledge-ct-orchard-park-ny-14127>
 - [7012 Jones Rd, Barneveld, NY 13304: Home Value & Facts](us-home-7012-jones-rd-barneveld-ny-13304.md) — source: <https://www.aptologia.com/us/home/7012-jones-rd-barneveld-ny-13304>
+- [7030 Myrtle Rd, Lakeland, FL 33810: Home Value & Facts](us-home-7030-myrtle-rd-lakeland-fl-33810.md) — source: <https://www.aptologia.com/us/home/7030-myrtle-rd-lakeland-fl-33810>
 - [704 Vandergrift Dr, Ocoee, FL 34761: Home Value & Facts](us-home-704-vandergrift-dr-ocoee-fl-34761.md) — source: <https://www.aptologia.com/us/home/704-vandergrift-dr-ocoee-fl-34761>
 - [7102 Draper Pl, Tampa, FL 33610: Home Value & Facts](us-home-7102-draper-pl-tampa-fl-33610.md) — source: <https://www.aptologia.com/us/home/7102-draper-pl-tampa-fl-33610>
 - [711 S Willow Ave, Tampa, FL 33606: Home Value & Facts](us-home-711-s-willow-ave-tampa-fl-33606.md) — source: <https://www.aptologia.com/us/home/711-s-willow-ave-tampa-fl-33606>
@@ -704,7 +777,11 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [73 Apartments for Rent in ZIP 29045 (Columbia area) Under $2,500](us-rent-columbia-sc-29045-under-2500.md) — source: <https://www.aptologia.com/us/rent/columbia-sc/29045/under-2500>
 - [73 Apartments for Rent in ZIP 29621 (Anderson area) Under $1,800](us-rent-anderson-sc-29621-under-1800.md) — source: <https://www.aptologia.com/us/rent/anderson-sc/29621/under-1800>
 - [7300 Lake Cir Dr #206, Margate, FL 33063: Home Value & Facts](us-home-7300-lake-cir-dr-unit-206-margate-fl-33063.md) — source: <https://www.aptologia.com/us/home/7300-lake-cir-dr-unit-206-margate-fl-33063>
+- [7309 W Antietam Ct, Winter Park, FL 32792: Home Value & Facts](us-home-7309-w-antietam-ct-winter-park-fl-32792.md) — source: <https://www.aptologia.com/us/home/7309-w-antietam-ct-winter-park-fl-32792>
+- [7320 Beacon Pl, Winter Park, FL 32792: Home Value & Facts](us-home-7320-beacon-pl-winter-park-fl-32792.md) — source: <https://www.aptologia.com/us/home/7320-beacon-pl-winter-park-fl-32792>
 - [7360 Tranquil Dr, Spring Hill, FL 34606: Home Value & Facts](us-home-7360-tranquil-dr-spring-hill-fl-34606.md) — source: <https://www.aptologia.com/us/home/7360-tranquil-dr-spring-hill-fl-34606>
+- [7400 NW 5th Pl #208, Margate, FL 33063: Home Value & Facts](us-home-7400-nw-5th-pl-unit-208-margate-fl-33063.md) — source: <https://www.aptologia.com/us/home/7400-nw-5th-pl-unit-208-margate-fl-33063>
+- [7436 Hunters Greene Cir, Lakeland, FL 33810: Home Value & Facts](us-home-7436-hunters-greene-cir-lakeland-fl-33810.md) — source: <https://www.aptologia.com/us/home/7436-hunters-greene-cir-lakeland-fl-33810>
 - [7455 Moonrise Dr, Lake Worth, FL 33467: Home Value & Facts](us-home-7455-moonrise-dr-lake-worth-fl-33467.md) — source: <https://www.aptologia.com/us/home/7455-moonrise-dr-lake-worth-fl-33467>
 - [75 Beacon Hill Rd, Port Washington, NY 11050](us-home-75-beacon-hill-rd-port-washington-ny-11050.md) — source: <https://www.aptologia.com/us/home/75-beacon-hill-rd-port-washington-ny-11050>
 - [75 Duplexes for Rent in ZIP 45220 (Cincinnati area) (from $745)](us-rent-cincinnati-oh-45220-duplexes.md) — source: <https://www.aptologia.com/us/rent/cincinnati-oh/45220/duplexes>
@@ -719,9 +796,11 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [7663 Lakeville Ct #A, Lake Worth, FL 33467: Home Value & Facts](us-home-7663-lakeville-ct-unit-a-lake-worth-fl-33467.md) — source: <https://www.aptologia.com/us/home/7663-lakeville-ct-unit-a-lake-worth-fl-33467>
 - [77 Linnet St, Rochester, NY 14613: Home Value & Facts](us-home-77-linnet-st-rochester-ny-14613.md) — source: <https://www.aptologia.com/us/home/77-linnet-st-rochester-ny-14613>
 - [7703 NW 20th St, Margate, FL 33063: Value & Last Sale](us-home-7703-nw-20th-st-margate-fl-33063.md) — source: <https://www.aptologia.com/us/home/7703-nw-20th-st-margate-fl-33063>
+- [777 S Federal Hwy #203-C, Pompano Beach, FL 33062](us-home-777-s-federal-hwy-unit-203-c-pompano-beach-fl-33062.md) — source: <https://www.aptologia.com/us/home/777-s-federal-hwy-unit-203-c-pompano-beach-fl-33062>
 - [777 S Federal Hwy #306-B, Pompano Beach, FL 33062](us-home-777-s-federal-hwy-unit-306-b-pompano-beach-fl-33062.md) — source: <https://www.aptologia.com/us/home/777-s-federal-hwy-unit-306-b-pompano-beach-fl-33062>
 - [78 Lapham St, Rochester, NY 14615: Home Value & Facts](us-home-78-lapham-st-rochester-ny-14615.md) — source: <https://www.aptologia.com/us/home/78-lapham-st-rochester-ny-14615>
 - [780 Cottage Way, Mattituck, NY 11952: Home Value & Facts](us-home-780-cottage-way-mattituck-ny-11952.md) — source: <https://www.aptologia.com/us/home/780-cottage-way-mattituck-ny-11952>
+- [783 Killarney Ct, Merritt Island, FL 32953: Home Value & Facts](us-home-783-killarney-ct-merritt-island-fl-32953.md) — source: <https://www.aptologia.com/us/home/783-killarney-ct-merritt-island-fl-32953>
 - [7851 SW 105th Ave, Miami-Dade, FL 33173: Value & Last Sale](us-home-7851-sw-105th-ave-miami-dade-fl-33173.md) — source: <https://www.aptologia.com/us/home/7851-sw-105th-ave-miami-dade-fl-33173>
 - [7860 144th St, Sebastian, FL 32958: Home Value & Facts](us-home-7860-144th-st-sebastian-fl-32958.md) — source: <https://www.aptologia.com/us/home/7860-144th-st-sebastian-fl-32958>
 - [79 4+ Bedroom Homes for Rent in Wake Forest, NC (from $2,093)](us-rent-wake-forest-nc-4-bedrooms.md) — source: <https://www.aptologia.com/us/rent/wake-forest-nc/4-bedrooms>
@@ -729,8 +808,10 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [79 Rathbun Ave, Staten Island, NY 10312](us-home-79-rathbun-ave-staten-island-ny-10312.md) — source: <https://www.aptologia.com/us/home/79-rathbun-ave-staten-island-ny-10312>
 - [790 Manderine St, Merritt Island, FL 32953: Home Value & Facts](us-home-790-manderine-st-merritt-island-fl-32953.md) — source: <https://www.aptologia.com/us/home/790-manderine-st-merritt-island-fl-32953>
 - [7900 N Greenwood Ave, Tampa, FL 33604: Home Value & Facts](us-home-7900-n-greenwood-ave-tampa-fl-33604.md) — source: <https://www.aptologia.com/us/home/7900-n-greenwood-ave-tampa-fl-33604>
+- [7911 N Rome Ave, Tampa, FL 33604: Home Value & Facts](us-home-7911-n-rome-ave-tampa-fl-33604.md) — source: <https://www.aptologia.com/us/home/7911-n-rome-ave-tampa-fl-33604>
 - [7929 Audrey Ct, Lake Worth, FL 33467: Home Value & Facts](us-home-7929-audrey-ct-lake-worth-fl-33467.md) — source: <https://www.aptologia.com/us/home/7929-audrey-ct-lake-worth-fl-33467>
 - [796 Choctaw Ln, Shalimar, FL 32579: Home Value & Facts](us-home-796-choctaw-ln-shalimar-fl-32579.md) — source: <https://www.aptologia.com/us/home/796-choctaw-ln-shalimar-fl-32579>
+- [7th St, Shalimar, FL 32579: Homes & Values](us-home-fl-32579-7th-st.md) — source: <https://www.aptologia.com/us/home/fl/32579/7th-st>
 - [8 Ferncrest Dr, Altmar, NY 13302: Home Value & Facts](us-home-8-ferncrest-dr-altmar-ny-13302.md) — source: <https://www.aptologia.com/us/home/8-ferncrest-dr-altmar-ny-13302>
 - [80 2-Bedroom Apartments for Rent in Sheboygan, WI Under $1,500](us-rent-sheboygan-wi-2-bedrooms-under-1500.md) — source: <https://www.aptologia.com/us/rent/sheboygan-wi/2-bedrooms-under-1500>
 - [80 Cheap Apartments for Rent in Tinton Falls, NJ Under $2,300](us-rent-tinton-falls-nj-cheap.md) — source: <https://www.aptologia.com/us/rent/tinton-falls-nj/cheap>
@@ -746,6 +827,7 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [804 Garden St, Lakeland, FL 33805: Home Value & Facts](us-home-804-garden-st-lakeland-fl-33805.md) — source: <https://www.aptologia.com/us/home/804-garden-st-lakeland-fl-33805>
 - [804 Mensh Ter, Port Charlotte, FL 33948: Home Value & Facts](us-home-804-mensh-ter-port-charlotte-fl-33948.md) — source: <https://www.aptologia.com/us/home/804-mensh-ter-port-charlotte-fl-33948>
 - [805 Claudia St, New Smyrna Beach, FL 32168: Home Value & Facts](us-home-805-claudia-st-new-smyrna-beach-fl-32168.md) — source: <https://www.aptologia.com/us/home/805-claudia-st-new-smyrna-beach-fl-32168>
+- [80th Ct, Sebastian, FL 32958: Homes & Values](us-home-fl-32958-80th-ct.md) — source: <https://www.aptologia.com/us/home/fl/32958/80th-ct>
 - [81 Cheap Apartments for Rent in Everett, MA Under $2,400](us-rent-everett-ma-cheap.md) — source: <https://www.aptologia.com/us/rent/everett-ma/cheap>
 - [81 Seascape Dr, Rochester, NY 14612: Home Value & Facts](us-home-81-seascape-dr-rochester-ny-14612.md) — source: <https://www.aptologia.com/us/home/81-seascape-dr-rochester-ny-14612>
 - [8152 Archie St, Englewood, FL 34224: Home Value & Facts](us-home-8152-archie-st-englewood-fl-34224.md) — source: <https://www.aptologia.com/us/home/8152-archie-st-englewood-fl-34224>
@@ -768,17 +850,21 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [8441 SW 28th St, Davie, FL 33328: Home Value & Facts](us-home-8441-sw-28th-st-davie-fl-33328.md) — source: <https://www.aptologia.com/us/home/8441-sw-28th-st-davie-fl-33328>
 - [85 Apartments for Rent in ZIP 76710 (Waco area) Under $1,200](us-rent-waco-tx-76710-under-1200.md) — source: <https://www.aptologia.com/us/rent/waco-tx/76710/under-1200>
 - [85 Loring Ave, Staten Island, NY 10312](us-home-85-loring-ave-staten-island-ny-10312.md) — source: <https://www.aptologia.com/us/home/85-loring-ave-staten-island-ny-10312>
+- [8503 N Packwood Ave, Tampa, FL 33604: Home Value & Facts](us-home-8503-n-packwood-ave-tampa-fl-33604.md) — source: <https://www.aptologia.com/us/home/8503-n-packwood-ave-tampa-fl-33604>
 - [852 Maderia Cir, Tallahassee, FL 32312: Value & Last Sale](us-home-852-maderia-cir-tallahassee-fl-32312.md) — source: <https://www.aptologia.com/us/home/852-maderia-cir-tallahassee-fl-32312>
 - [86 Westrobin Ln, Palm Coast, FL 32164: Home Value & Facts](us-home-86-westrobin-ln-palm-coast-fl-32164.md) — source: <https://www.aptologia.com/us/home/86-westrobin-ln-palm-coast-fl-32164>
 - [861 Mande Ct, Shalimar, FL 32579: Home Value & Facts](us-home-861-mande-ct-shalimar-fl-32579.md) — source: <https://www.aptologia.com/us/home/861-mande-ct-shalimar-fl-32579>
+- [867 East 46th St, Brooklyn, NY 11203](us-home-867-east-46th-st-brooklyn-ny-11203.md) — source: <https://www.aptologia.com/us/home/867-east-46th-st-brooklyn-ny-11203>
 - [867 Sinclair Ave, Staten Island, NY 10309](us-home-867-sinclair-ave-staten-island-ny-10309.md) — source: <https://www.aptologia.com/us/home/867-sinclair-ave-staten-island-ny-10309>
 - [87-89 Rand St, Rochester, NY 14615: Home Value & Facts](us-home-87-89-rand-st-rochester-ny-14615.md) — source: <https://www.aptologia.com/us/home/87-89-rand-st-rochester-ny-14615>
 - [870 Maiden Ln, Rochester, NY 14615: Home Value & Facts](us-home-870-maiden-ln-rochester-ny-14615.md) — source: <https://www.aptologia.com/us/home/870-maiden-ln-rochester-ny-14615>
 - [8711 SW 30th St #101, Davie, FL 33328: Home Value & Facts](us-home-8711-sw-30th-st-unit-101-davie-fl-33328.md) — source: <https://www.aptologia.com/us/home/8711-sw-30th-st-unit-101-davie-fl-33328>
+- [8730 Tierra Lago Cv, Lake Worth, FL 33467: Home Value & Facts](us-home-8730-tierra-lago-cv-lake-worth-fl-33467.md) — source: <https://www.aptologia.com/us/home/8730-tierra-lago-cv-lake-worth-fl-33467>
 - [88 4+ Bedroom Homes for Rent in Forest Park, GA (from $1,731)](us-rent-forest-park-ga-4-bedrooms.md) — source: <https://www.aptologia.com/us/rent/forest-park-ga/4-bedrooms>
 - [88 Apartments for Rent in Brookwood, Atlanta, GA Under $4,000](us-rent-atlanta-ga-brookwood-under-4000.md) — source: <https://www.aptologia.com/us/rent/atlanta-ga/brookwood/under-4000>
 - [88 Kartes Dr, Rochester, NY 14616: Home Value & Facts](us-home-88-kartes-dr-rochester-ny-14616.md) — source: <https://www.aptologia.com/us/home/88-kartes-dr-rochester-ny-14616>
 - [8885 Via Mar Rosso, Lake Worth, FL 33467: Home Value & Facts](us-home-8885-via-mar-rosso-lake-worth-fl-33467.md) — source: <https://www.aptologia.com/us/home/8885-via-mar-rosso-lake-worth-fl-33467>
+- [8897 Fontainebleau Blvd #414, Doral, FL 33172](us-home-8897-fontainebleau-blvd-unit-414-doral-fl-33172.md) — source: <https://www.aptologia.com/us/home/8897-fontainebleau-blvd-unit-414-doral-fl-33172>
 - [89 Oak Ridge Ln, Albertson, NY 11507: Home Value & Facts](us-home-89-oak-ridge-ln-albertson-ny-11507.md) — source: <https://www.aptologia.com/us/home/89-oak-ridge-ln-albertson-ny-11507>
 - [89 Wauwepex Trl, Ridge, NY 11961: Home Value & Facts](us-home-89-wauwepex-trl-ridge-ny-11961.md) — source: <https://www.aptologia.com/us/home/89-wauwepex-trl-ridge-ny-11961>
 - [8907 N Willow Ave, Tampa, FL 33604: Home Value & Facts](us-home-8907-n-willow-ave-tampa-fl-33604.md) — source: <https://www.aptologia.com/us/home/8907-n-willow-ave-tampa-fl-33604>
@@ -790,12 +876,16 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [902 Columbia Ave, Saint Cloud, FL 34769: Value & Last Sale](us-home-902-columbia-ave-saint-cloud-fl-34769.md) — source: <https://www.aptologia.com/us/home/902-columbia-ave-saint-cloud-fl-34769>
 - [9073 Palladium Pl, Lake Worth, FL 33467: Home Value & Facts](us-home-9073-palladium-pl-lake-worth-fl-33467.md) — source: <https://www.aptologia.com/us/home/9073-palladium-pl-lake-worth-fl-33467>
 - [909 Piney Z Plantation Rd, Tallahassee, FL 32311](us-home-909-piney-z-plantation-rd-tallahassee-fl-32311.md) — source: <https://www.aptologia.com/us/home/909-piney-z-plantation-rd-tallahassee-fl-32311>
+- [91 Bluffs Ct, Hamburg, NJ 07419: Home Value & Facts](us-home-91-bluffs-ct-hamburg-nj-07419.md) — source: <https://www.aptologia.com/us/home/91-bluffs-ct-hamburg-nj-07419>
 - [9100 NW 33rd Pl, Sunrise, FL 33351: Home Value & Facts](us-home-9100-nw-33rd-pl-sunrise-fl-33351.md) — source: <https://www.aptologia.com/us/home/9100-nw-33rd-pl-sunrise-fl-33351>
 - [9131 Fontainebleau Blvd #4, Doral, FL 33172: Home Value & Facts](us-home-9131-fontainebleau-blvd-unit-4-doral-fl-33172.md) — source: <https://www.aptologia.com/us/home/9131-fontainebleau-blvd-unit-4-doral-fl-33172>
 - [9140 Cape Honey Bee Ln, Lake Worth, FL 33467](us-home-9140-cape-honey-bee-ln-lake-worth-fl-33467.md) — source: <https://www.aptologia.com/us/home/9140-cape-honey-bee-ln-lake-worth-fl-33467>
 - [9320 NW 39th St, Sunrise, FL 33351: Home Value & Facts](us-home-9320-nw-39th-st-sunrise-fl-33351.md) — source: <https://www.aptologia.com/us/home/9320-nw-39th-st-sunrise-fl-33351>
 - [9320 SW 55th St, Cooper City, FL 33328: Home Value & Facts](us-home-9320-sw-55th-st-cooper-city-fl-33328.md) — source: <https://www.aptologia.com/us/home/9320-sw-55th-st-cooper-city-fl-33328>
 - [936 Canal Cir, Sebastian, FL 32958: Home Value & Facts](us-home-936-canal-cir-sebastian-fl-32958.md) — source: <https://www.aptologia.com/us/home/936-canal-cir-sebastian-fl-32958>
+- [9360 Fontainebleau Blvd #612, Doral, FL 33172](us-home-9360-fontainebleau-blvd-unit-612-doral-fl-33172.md) — source: <https://www.aptologia.com/us/home/9360-fontainebleau-blvd-unit-612-doral-fl-33172>
+- [9360 NW 43rd St, Sunrise, FL 33351: Home Value & Facts](us-home-9360-nw-43rd-st-sunrise-fl-33351.md) — source: <https://www.aptologia.com/us/home/9360-nw-43rd-st-sunrise-fl-33351>
+- [9367 Fontainebleau Blvd #G-105, Doral, FL 33172](us-home-9367-fontainebleau-blvd-unit-g-105-doral-fl-33172.md) — source: <https://www.aptologia.com/us/home/9367-fontainebleau-blvd-unit-g-105-doral-fl-33172>
 - [94 Lac Kine Dr, Rochester, NY 14618: Home Value & Facts](us-home-94-lac-kine-dr-rochester-ny-14618.md) — source: <https://www.aptologia.com/us/home/94-lac-kine-dr-rochester-ny-14618>
 - [9425 Fontainebleau Blvd #109, Doral, FL 33172](us-home-9425-fontainebleau-blvd-unit-109-doral-fl-33172.md) — source: <https://www.aptologia.com/us/home/9425-fontainebleau-blvd-unit-109-doral-fl-33172>
 - [9486 Andora Ln, Spring Hill, FL 34608: Home Value & Facts](us-home-9486-andora-ln-spring-hill-fl-34608.md) — source: <https://www.aptologia.com/us/home/9486-andora-ln-spring-hill-fl-34608>
@@ -818,14 +908,30 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [9865 NW 25th Ter, Doral, FL 33172: Value & Last Sale](us-home-9865-nw-25th-ter-doral-fl-33172.md) — source: <https://www.aptologia.com/us/home/9865-nw-25th-ter-doral-fl-33172>
 - [99 Strathmore Dr, Rochester, NY 14616: Home Value & Facts](us-home-99-strathmore-dr-rochester-ny-14616.md) — source: <https://www.aptologia.com/us/home/99-strathmore-dr-rochester-ny-14616>
 - [9902 NW 29th St, Doral, FL 33172: Value & Last Sale](us-home-9902-nw-29th-st-doral-fl-33172.md) — source: <https://www.aptologia.com/us/home/9902-nw-29th-st-doral-fl-33172>
+- [Abagail Dr, Lakeland, FL 33810: Homes & Values](us-home-fl-33810-abagail-dr.md) — source: <https://www.aptologia.com/us/home/fl/33810/abagail-dr>
+- [Abbe Dr, Syracuse, NY 13219: Homes & Values](us-home-ny-13219-abbe-dr.md) — source: <https://www.aptologia.com/us/home/ny/13219/abbe-dr>
 - [Abbott Ln, Lakeland, FL 33810: Homes & Values](us-home-fl-33810-abbott-ln.md) — source: <https://www.aptologia.com/us/home/fl/33810/abbott-ln>
 - [Abby Ct, Moriches, NY 11955: Homes & Values](us-home-ny-11955-abby-ct.md) — source: <https://www.aptologia.com/us/home/ny/11955/abby-ct>
 - [Acla Vista Dr, Punta Gorda, FL 33950: Homes & Values](us-home-fl-33950-acla-vista-dr.md) — source: <https://www.aptologia.com/us/home/fl/33950/acla-vista-dr>
+- [Adeleide Ct, Ocoee, FL 34761: Homes & Values](us-home-fl-34761-adeleide-ct.md) — source: <https://www.aptologia.com/us/home/fl/34761/adeleide-ct>
+- [Agnes St, Freeport, NY 11520: Homes & Values](us-home-ny-11520-agnes-st.md) — source: <https://www.aptologia.com/us/home/ny/11520/agnes-st>
+- [Akron St, Spring Hill, FL 34608: Homes & Values](us-home-fl-34608-akron-st.md) — source: <https://www.aptologia.com/us/home/fl/34608/akron-st>
 - [Alexander Way, Orchard Park, NY 14127: Homes & Values](us-home-ny-14127-alexander-way.md) — source: <https://www.aptologia.com/us/home/ny/14127/alexander-way>
 - [Algonquin Rd, Franklin Lakes, NJ 07417: Homes & Values](us-home-nj-07417-algonquin-rd.md) — source: <https://www.aptologia.com/us/home/nj/07417/algonquin-rd>
+- [Alhambra Rd, Baldwin, NY 11510: Homes & Values](us-home-ny-11510-alhambra-rd.md) — source: <https://www.aptologia.com/us/home/ny/11510/alhambra-rd>
 - [Allen St, Niceville, FL 32578: Homes & Values](us-home-fl-32578-allen-st.md) — source: <https://www.aptologia.com/us/home/fl/32578/allen-st>
+- [Allen St, North Tonawanda, NY 14120: Homes & Values](us-home-ny-14120-allen-st.md) — source: <https://www.aptologia.com/us/home/ny/14120/allen-st>
+- [Almadyde Ct, Port Charlotte, FL 33948: Homes & Values](us-home-fl-33948-almadyde-ct.md) — source: <https://www.aptologia.com/us/home/fl/33948/almadyde-ct>
 - [Almar Dr, Punta Gorda, FL 33950: Homes & Values](us-home-fl-33950-almar-dr.md) — source: <https://www.aptologia.com/us/home/fl/33950/almar-dr>
+- [Alphonsa Ct, Salisbury Mills, NY 12577: Homes & Values](us-home-ny-12577-alphonsa-ct.md) — source: <https://www.aptologia.com/us/home/ny/12577/alphonsa-ct>
+- [Alysheba Ct, Elkton, FL 32033: Homes & Values](us-home-fl-32033-alysheba-ct.md) — source: <https://www.aptologia.com/us/home/fl/32033/alysheba-ct>
+- [Alyson Dr, Orchard Park, NY 14127: Homes & Values](us-home-ny-14127-alyson-dr.md) — source: <https://www.aptologia.com/us/home/ny/14127/alyson-dr>
+- [Amberjack Dr, Weeki Wachee, FL 34607: Homes & Values](us-home-fl-34607-amberjack-dr.md) — source: <https://www.aptologia.com/us/home/fl/34607/amberjack-dr>
+- [Ambrose Pl, Baldwin, NY 11510: Homes & Values](us-home-ny-11510-ambrose-pl.md) — source: <https://www.aptologia.com/us/home/ny/11510/ambrose-pl>
 - [Amsden Rd, Winter Park, FL 32792: Homes & Values](us-home-fl-32792-amsden-rd.md) — source: <https://www.aptologia.com/us/home/fl/32792/amsden-rd>
+- [Angle St, Chattahoochee, FL 32324: Homes & Values](us-home-fl-32324-angle-st.md) — source: <https://www.aptologia.com/us/home/fl/32324/angle-st>
+- [Ann Cir, Crawfordville, FL 32327: Homes & Values](us-home-fl-32327-ann-cir.md) — source: <https://www.aptologia.com/us/home/fl/32327/ann-cir>
+- [Annison Ter, The Villages, FL 34762: Homes & Values](us-home-fl-34762-annison-ter.md) — source: <https://www.aptologia.com/us/home/fl/34762/annison-ter>
 - [Apartments for Rent Near 116 St Station: 70](us-rent-near-116-st-station-ny.md) — source: <https://www.aptologia.com/us/rent/near/116-st-station-ny>
 - [Apartments for Rent Near Convention Center Metrolink Station: 83](us-rent-near-convention-center-metrolink-station-mo.md) — source: <https://www.aptologia.com/us/rent/near/convention-center-metrolink-station-mo>
 - [Apartments for Rent Near Eaton Station: 35](us-rent-near-eaton-station-oh.md) — source: <https://www.aptologia.com/us/rent/near/eaton-station-oh>
@@ -866,11 +972,21 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [Apartments for Rent in ZIP 95991 (Yuba City area) Under $2,000](us-rent-yuba-city-ca-95991-under-2000.md) — source: <https://www.aptologia.com/us/rent/yuba-city-ca/95991/under-2000>
 - [Apartments for Rent in ZIP 97008 (Beaverton area) Under $1,500](us-rent-beaverton-or-97008-under-1500.md) — source: <https://www.aptologia.com/us/rent/beaverton-or/97008/under-1500>
 - [Appaloosa Rd, Crawfordville, FL 32327: Homes & Values](us-home-fl-32327-appaloosa-rd.md) — source: <https://www.aptologia.com/us/home/fl/32327/appaloosa-rd>
+- [Apple Hill Rd, Patterson, NY 12563: Homes & Values](us-home-ny-12563-apple-hill-rd.md) — source: <https://www.aptologia.com/us/home/ny/12563/apple-hill-rd>
+- [Applewood Way, Tallahassee, FL 32312: Homes & Values](us-home-fl-32312-applewood-way.md) — source: <https://www.aptologia.com/us/home/fl/32312/applewood-way>
+- [Arbor Ct, Winter Park, FL 32792: Homes & Values](us-home-fl-32792-arbor-ct.md) — source: <https://www.aptologia.com/us/home/fl/32792/arbor-ct>
+- [Ardisia Cir, Ormond Beach, FL 32174: Homes & Values](us-home-fl-32174-ardisia-cir.md) — source: <https://www.aptologia.com/us/home/fl/32174/ardisia-cir>
 - [Arnold Dr, North Tonawanda, NY 14120: Homes & Values](us-home-ny-14120-arnold-dr.md) — source: <https://www.aptologia.com/us/home/ny/14120/arnold-dr>
 - [Arrowhead Way, Clark Mills, NY 13321: Homes & Values](us-home-ny-13321-arrowhead-way.md) — source: <https://www.aptologia.com/us/home/ny/13321/arrowhead-way>
 - [Artist Dr, Middle Island, NY 11953: Homes & Values](us-home-ny-11953-artist-dr.md) — source: <https://www.aptologia.com/us/home/ny/11953/artist-dr>
 - [Ashbourne Rd, Rochester, NY 14618: Homes & Values](us-home-ny-14618-ashbourne-rd.md) — source: <https://www.aptologia.com/us/home/ny/14618/ashbourne-rd>
+- [Ashland Dr, Spring Hill, FL 34606: Homes & Values](us-home-fl-34606-ashland-dr.md) — source: <https://www.aptologia.com/us/home/fl/34606/ashland-dr>
 - [Ashmore Ln, Pace, FL 32571: Homes & Values](us-home-fl-32571-ashmore-ln.md) — source: <https://www.aptologia.com/us/home/fl/32571/ashmore-ln>
+- [Atmore Ter, Ocoee, FL 34761: Homes & Values](us-home-fl-34761-atmore-ter.md) — source: <https://www.aptologia.com/us/home/fl/34761/atmore-ter>
+- [Audubon Pkwy, Syracuse, NY 13224: Homes & Values](us-home-ny-13224-audubon-pkwy.md) — source: <https://www.aptologia.com/us/home/ny/13224/audubon-pkwy>
+- [Augustine Ave, Sarasota, FL 34231: Homes & Values](us-home-fl-34231-augustine-ave.md) — source: <https://www.aptologia.com/us/home/fl/34231/augustine-ave>
+- [Augustine Dr, Titusville, FL 32796: Homes & Values](us-home-fl-32796-augustine-dr.md) — source: <https://www.aptologia.com/us/home/fl/32796/augustine-dr>
+- [Avenue A, Inwood, NY 11096: Homes & Values](us-home-ny-11096-avenue-a.md) — source: <https://www.aptologia.com/us/home/ny/11096/avenue-a>
 - [Avenue H, Ormond Beach, FL 32174: Homes & Values](us-home-fl-32174-avenue-h.md) — source: <https://www.aptologia.com/us/home/fl/32174/avenue-h>
 - [Avenue J, Ormond Beach, FL 32174: Homes & Values](us-home-fl-32174-avenue-j.md) — source: <https://www.aptologia.com/us/home/fl/32174/avenue-j>
 - [Average Rent in Beaufort, SC: $1,800/mo (Dec 2026)](us-rent-beaufort-sc-average-rent.md) — source: <https://www.aptologia.com/us/rent/beaufort-sc/average-rent>
@@ -892,309 +1008,791 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [Average Rent in ZIP 90603 (Whittier, CA): $2,400/mo (Dec 2026)](us-rent-whittier-ca-90603-average-rent.md) — source: <https://www.aptologia.com/us/rent/whittier-ca/90603/average-rent>
 - [Average Rent in ZIP 94588 (Pleasanton, CA): $3,116/mo (Dec 2026)](us-rent-pleasanton-ca-94588-average-rent.md) — source: <https://www.aptologia.com/us/rent/pleasanton-ca/94588/average-rent>
 - [Average Rent in ZIP 95682 (Cameron Park, CA): $1,837/mo (Dec 2026)](us-rent-cameron-park-ca-95682-average-rent.md) — source: <https://www.aptologia.com/us/rent/cameron-park-ca/95682/average-rent>
+- [Avi Ct, Titusville, FL 32796: Homes & Values](us-home-fl-32796-avi-ct.md) — source: <https://www.aptologia.com/us/home/fl/32796/avi-ct>
+- [Ayrshire Cir, Port Charlotte, FL 33948: Homes & Values](us-home-fl-33948-ayrshire-cir.md) — source: <https://www.aptologia.com/us/home/fl/33948/ayrshire-cir>
 - [Bachman Way, Winter Park, FL 32792: Homes & Values](us-home-fl-32792-bachman-way.md) — source: <https://www.aptologia.com/us/home/fl/32792/bachman-way>
 - [Balsam Pl, Staten Island, NY 10309: Homes & Values](us-home-ny-10309-balsam-pl.md) — source: <https://www.aptologia.com/us/home/ny/10309/balsam-pl>
+- [Bank St, Elmwood Park, NJ 07407: Homes & Values](us-home-nj-07407-bank-st.md) — source: <https://www.aptologia.com/us/home/nj/07407/bank-st>
 - [Barker Rd, Clinton, NY 13323: Homes & Values](us-home-ny-13323-barker-rd.md) — source: <https://www.aptologia.com/us/home/ny/13323/barker-rd>
 - [Barnes Ln, Garden City, NY 11530: Homes & Values](us-home-ny-11530-barnes-ln.md) — source: <https://www.aptologia.com/us/home/ny/11530/barnes-ln>
 - [Barry Pl, Fair Lawn, NJ 07410: Homes & Values](us-home-nj-07410-barry-pl.md) — source: <https://www.aptologia.com/us/home/nj/07410/barry-pl>
+- [Basel Rd, Pine Bush, NY 12566: Homes & Values](us-home-ny-12566-basel-rd.md) — source: <https://www.aptologia.com/us/home/ny/12566/basel-rd>
 - [Bayles Ave, Port Washington, NY 11050: Homes & Values](us-home-ny-11050-bayles-ave.md) — source: <https://www.aptologia.com/us/home/ny/11050/bayles-ave>
+- [Bayou Ln, Niceville, FL 32578: Homes & Values](us-home-fl-32578-bayou-ln.md) — source: <https://www.aptologia.com/us/home/fl/32578/bayou-ln>
 - [Bayshore Pkwy, Milton, FL 32583: Homes & Values](us-home-fl-32583-bayshore-pkwy.md) — source: <https://www.aptologia.com/us/home/fl/32583/bayshore-pkwy>
 - [Beach Plum Rd, Montauk, NY 11954: Homes & Values](us-home-ny-11954-beach-plum-rd.md) — source: <https://www.aptologia.com/us/home/ny/11954/beach-plum-rd>
 - [Beau Rivage Dr, Pompano Beach, FL 33064: Homes & Values](us-home-fl-33064-beau-rivage-dr.md) — source: <https://www.aptologia.com/us/home/fl/33064/beau-rivage-dr>
+- [Beaver Dam Rd, Brantingham, NY 13312: Homes & Values](us-home-ny-13312-beaver-dam-rd.md) — source: <https://www.aptologia.com/us/home/ny/13312/beaver-dam-rd>
 - [Beaver Meadows Rd, Machias, NY 14101: Homes & Values](us-home-ny-14101-beaver-meadows-rd.md) — source: <https://www.aptologia.com/us/home/ny/14101/beaver-meadows-rd>
 - [Beech St, Butler, NJ 07405: Homes & Values](us-home-nj-07405-beech-st.md) — source: <https://www.aptologia.com/us/home/nj/07405/beech-st>
+- [Belford Dr, Rochester, NY 14616: Homes & Values](us-home-ny-14616-belford-dr.md) — source: <https://www.aptologia.com/us/home/ny/14616/belford-dr>
 - [Belmont Dr, Shirley, NY 11967: Homes & Values](us-home-ny-11967-belmont-dr.md) — source: <https://www.aptologia.com/us/home/ny/11967/belmont-dr>
+- [Benjamin Dr, Lakeland, FL 33810: Homes & Values](us-home-fl-33810-benjamin-dr.md) — source: <https://www.aptologia.com/us/home/fl/33810/benjamin-dr>
 - [Bent Bow Trl, Winter Park, FL 32792: Homes & Values](us-home-fl-32792-bent-bow-trl.md) — source: <https://www.aptologia.com/us/home/fl/32792/bent-bow-trl>
 - [Bernice Rd, Rockledge, FL 32955: Homes & Values](us-home-fl-32955-bernice-rd.md) — source: <https://www.aptologia.com/us/home/fl/32955/bernice-rd>
+- [Berrywood Dr, Lake Worth, FL 33467: Homes & Values](us-home-fl-33467-berrywood-dr.md) — source: <https://www.aptologia.com/us/home/fl/33467/berrywood-dr>
+- [Berwyn Pl, Fair Lawn, NJ 07410: Homes & Values](us-home-nj-07410-berwyn-pl.md) — source: <https://www.aptologia.com/us/home/nj/07410/berwyn-pl>
+- [Birch Ln, Mine Hill, NJ 07803: Homes & Values](us-home-nj-07803-birch-ln.md) — source: <https://www.aptologia.com/us/home/nj/07803/birch-ln>
+- [Bismark Ct, Ocoee, FL 34761: Homes & Values](us-home-fl-34761-bismark-ct.md) — source: <https://www.aptologia.com/us/home/fl/34761/bismark-ct>
+- [Blackberry Rd, Pawling, NY 12564: Homes & Values](us-home-ny-12564-blackberry-rd.md) — source: <https://www.aptologia.com/us/home/ny/12564/blackberry-rd>
 - [Blacksmith Way, Lake Worth, FL 33467: Homes & Values](us-home-fl-33467-blacksmith-way.md) — source: <https://www.aptologia.com/us/home/fl/33467/blacksmith-way>
+- [Blanding Rd, Silver Creek, NY 14136: Homes & Values](us-home-ny-14136-blanding-rd.md) — source: <https://www.aptologia.com/us/home/ny/14136/blanding-rd>
+- [Blaney Ln, Pace, FL 32571: Homes & Values](us-home-fl-32571-blaney-ln.md) — source: <https://www.aptologia.com/us/home/fl/32571/blaney-ln>
+- [Blossom Ln, Callahan, FL 32011: Homes & Values](us-home-fl-32011-blossom-ln.md) — source: <https://www.aptologia.com/us/home/fl/32011/blossom-ln>
 - [Blue Horizon Ct, Merritt Island, FL 32952: Homes & Values](us-home-fl-32952-blue-horizon-ct.md) — source: <https://www.aptologia.com/us/home/fl/32952/blue-horizon-ct>
+- [Blue Jay Dr, Punta Gorda, FL 33950: Homes & Values](us-home-fl-33950-blue-jay-dr.md) — source: <https://www.aptologia.com/us/home/fl/33950/blue-jay-dr>
+- [Blueberry Ln, Stormville, NY 12582: Homes & Values](us-home-ny-12582-blueberry-ln.md) — source: <https://www.aptologia.com/us/home/ny/12582/blueberry-ln>
+- [Bluebird St, Milton, FL 32583: Homes & Values](us-home-fl-32583-bluebird-st.md) — source: <https://www.aptologia.com/us/home/fl/32583/bluebird-st>
+- [Bogusville Hill Rd, Deansboro, NY 13328: Homes & Values](us-home-ny-13328-bogusville-hill-rd.md) — source: <https://www.aptologia.com/us/home/ny/13328/bogusville-hill-rd>
 - [Bonita Dr, Merritt Island, FL 32952: Homes & Values](us-home-fl-32952-bonita-dr.md) — source: <https://www.aptologia.com/us/home/fl/32952/bonita-dr>
 - [Bonsell Ln, Port Charlotte, FL 33953: Homes & Values](us-home-fl-33953-bonsell-ln.md) — source: <https://www.aptologia.com/us/home/fl/33953/bonsell-ln>
+- [Bowler Rd, East Rockaway, NY 11518: Homes & Values](us-home-ny-11518-bowler-rd.md) — source: <https://www.aptologia.com/us/home/ny/11518/bowler-rd>
+- [Box St, Port Charlotte, FL 33948: Homes & Values](us-home-fl-33948-box-st.md) — source: <https://www.aptologia.com/us/home/fl/33948/box-st>
 - [Boyesen Rd, Southampton, NY 11968: Homes & Values](us-home-ny-11968-boyesen-rd.md) — source: <https://www.aptologia.com/us/home/ny/11968/boyesen-rd>
+- [Branch Blvd, Cedarhurst, NY 11516: Homes & Values](us-home-ny-11516-branch-blvd.md) — source: <https://www.aptologia.com/us/home/ny/11516/branch-blvd>
 - [Branch St, Chattahoochee, FL 32324: Homes & Values](us-home-fl-32324-branch-st.md) — source: <https://www.aptologia.com/us/home/fl/32324/branch-st>
+- [Brechin Dr, Winter Park, FL 32792: Homes & Values](us-home-fl-32792-brechin-dr.md) — source: <https://www.aptologia.com/us/home/fl/32792/brechin-dr>
+- [Breckenridge Run, Syracuse, NY 13215: Homes & Values](us-home-ny-13215-breckenridge-run.md) — source: <https://www.aptologia.com/us/home/ny/13215/breckenridge-run>
 - [Breezy Oaks Ct, Fleming Island, FL 32003: Homes & Values](us-home-fl-32003-breezy-oaks-ct.md) — source: <https://www.aptologia.com/us/home/fl/32003/breezy-oaks-ct>
+- [Briarcreek Rd N, Tallahassee, FL 32312: Homes & Values](us-home-fl-32312-briarcreek-rd-n.md) — source: <https://www.aptologia.com/us/home/fl/32312/briarcreek-rd-n>
 - [Briarwood Ln, Lakeland, FL 33803: Homes & Values](us-home-fl-33803-briarwood-ln.md) — source: <https://www.aptologia.com/us/home/fl/33803/briarwood-ln>
 - [Bridge St, Englewood, FL 34223: Homes & Values](us-home-fl-34223-bridge-st.md) — source: <https://www.aptologia.com/us/home/fl/34223/bridge-st>
+- [Bridle Ridge St, Port Charlotte, FL 33953: Homes & Values](us-home-fl-33953-bridle-ridge-st.md) — source: <https://www.aptologia.com/us/home/fl/33953/bridle-ridge-st>
+- [Brinkley St, Callahan, FL 32011: Homes & Values](us-home-fl-32011-brinkley-st.md) — source: <https://www.aptologia.com/us/home/fl/32011/brinkley-st>
 - [Britton Rd, Rochester, NY 14616: Homes & Values](us-home-ny-14616-britton-rd.md) — source: <https://www.aptologia.com/us/home/ny/14616/britton-rd>
+- [Broadriver Rd, Ormond Beach, FL 32174: Homes & Values](us-home-fl-32174-broadriver-rd.md) — source: <https://www.aptologia.com/us/home/fl/32174/broadriver-rd>
+- [Buck Vernon Rd, Crawfordville, FL 32327: Homes & Values](us-home-fl-32327-buck-vernon-rd.md) — source: <https://www.aptologia.com/us/home/fl/32327/buck-vernon-rd>
+- [Buddys Ln, Pace, FL 32571: Homes & Values](us-home-fl-32571-buddys-ln.md) — source: <https://www.aptologia.com/us/home/fl/32571/buddys-ln>
 - [Buffalo Ave, Port Charlotte, FL 33952: Homes & Values](us-home-fl-33952-buffalo-ave.md) — source: <https://www.aptologia.com/us/home/fl/33952/buffalo-ave>
 - [Buhl Ln, Milton, FL 32583: Homes & Values](us-home-fl-32583-buhl-ln.md) — source: <https://www.aptologia.com/us/home/fl/32583/buhl-ln>
+- [Bullhead Ave, New Smyrna Beach, FL 32169: Homes & Values](us-home-fl-32169-bullhead-ave.md) — source: <https://www.aptologia.com/us/home/fl/32169/bullhead-ave>
+- [Burtis Pl, Peconic, NY 11958: Homes & Values](us-home-ny-11958-burtis-pl.md) — source: <https://www.aptologia.com/us/home/ny/11958/burtis-pl>
+- [Buttermilk Hill Rd, Cherry Valley, NY 13320: Homes & Values](us-home-ny-13320-buttermilk-hill-rd.md) — source: <https://www.aptologia.com/us/home/ny/13320/buttermilk-hill-rd>
 - [Cameo Dr, Lakeland, FL 33803: Homes & Values](us-home-fl-33803-cameo-dr.md) — source: <https://www.aptologia.com/us/home/fl/33803/cameo-dr>
+- [Cammerer Ave, East Rockaway, NY 11518: Homes & Values](us-home-ny-11518-cammerer-ave.md) — source: <https://www.aptologia.com/us/home/ny/11518/cammerer-ave>
 - [Canada Goose Dr, Hackettstown, NJ 07840: Homes & Values](us-home-nj-07840-canada-goose-dr.md) — source: <https://www.aptologia.com/us/home/nj/07840/canada-goose-dr>
 - [Canal Rd, Elkton, FL 32033: Homes & Values](us-home-fl-32033-canal-rd.md) — source: <https://www.aptologia.com/us/home/fl/32033/canal-rd>
 - [Canal St, Philmont, NY 12565: Homes & Values](us-home-ny-12565-canal-st.md) — source: <https://www.aptologia.com/us/home/ny/12565/canal-st>
+- [Canopy Garden Dr, Port Charlotte, FL 33953: Homes & Values](us-home-fl-33953-canopy-garden-dr.md) — source: <https://www.aptologia.com/us/home/fl/33953/canopy-garden-dr>
+- [Canyon Creek Dr, New Smyrna Beach, FL 32168: Homes & Values](us-home-fl-32168-canyon-creek-dr.md) — source: <https://www.aptologia.com/us/home/fl/32168/canyon-creek-dr>
 - [Carioca Ct, Tampa, FL 33605: Homes & Values](us-home-fl-33605-carioca-ct.md) — source: <https://www.aptologia.com/us/home/fl/33605/carioca-ct>
+- [Carmel Ter, Ormond Beach, FL 32174: Homes & Values](us-home-fl-32174-carmel-ter.md) — source: <https://www.aptologia.com/us/home/fl/32174/carmel-ter>
 - [Caro Ct, New Smyrna Beach, FL 32168: Homes & Values](us-home-fl-32168-caro-ct.md) — source: <https://www.aptologia.com/us/home/fl/32168/caro-ct>
+- [Carol Ct, Staten Island, NY 10309: Homes & Values](us-home-ny-10309-carol-ct.md) — source: <https://www.aptologia.com/us/home/ny/10309/carol-ct>
 - [Caroline Dr W, Wappingers Falls, NY 12590: Homes & Values](us-home-ny-12590-caroline-dr-w.md) — source: <https://www.aptologia.com/us/home/ny/12590/caroline-dr-w>
 - [Caroll Cir, Englewood, FL 34223: Homes & Values](us-home-fl-34223-caroll-cir.md) — source: <https://www.aptologia.com/us/home/fl/34223/caroll-cir>
 - [Carter Ave NW, Branford, FL 32008: Homes & Values](us-home-fl-32008-carter-ave-nw.md) — source: <https://www.aptologia.com/us/home/fl/32008/carter-ave-nw>
 - [Catalina Way, Lake Worth, FL 33467: Homes & Values](us-home-fl-33467-catalina-way.md) — source: <https://www.aptologia.com/us/home/fl/33467/catalina-way>
+- [Cayuga Ave, Atlantic Beach, NY 11509: Homes & Values](us-home-ny-11509-cayuga-ave.md) — source: <https://www.aptologia.com/us/home/ny/11509/cayuga-ave>
+- [Cayuse Dr, Crawfordville, FL 32327: Homes & Values](us-home-fl-32327-cayuse-dr.md) — source: <https://www.aptologia.com/us/home/fl/32327/cayuse-dr>
+- [Cecil Rd, Pace, FL 32571: Homes & Values](us-home-fl-32571-cecil-rd.md) — source: <https://www.aptologia.com/us/home/fl/32571/cecil-rd>
 - [Cedar Bay Ln, Sarasota, FL 34231: Homes & Values](us-home-fl-34231-cedar-bay-ln.md) — source: <https://www.aptologia.com/us/home/fl/34231/cedar-bay-ln>
+- [Cedar Knls, Pine Plains, NY 12567: Homes & Values](us-home-ny-12567-cedar-knls.md) — source: <https://www.aptologia.com/us/home/ny/12567/cedar-knls>
+- [Cedar St, North Tonawanda, NY 14120: Homes & Values](us-home-ny-14120-cedar-st.md) — source: <https://www.aptologia.com/us/home/ny/14120/cedar-st>
+- [Cedar View Rd, Pleasant Valley, NY 12569: Homes & Values](us-home-ny-12569-cedar-view-rd.md) — source: <https://www.aptologia.com/us/home/ny/12569/cedar-view-rd>
+- [Center St, Apalachicola, FL 32320: Homes & Values](us-home-fl-32320-center-st.md) — source: <https://www.aptologia.com/us/home/fl/32320/center-st>
 - [Centerview Trl, Ridge, NY 11961: Homes & Values](us-home-ny-11961-centerview-trl.md) — source: <https://www.aptologia.com/us/home/ny/11961/centerview-trl>
 - [Century Dr, Spring Hill, FL 34606: Homes & Values](us-home-fl-34606-century-dr.md) — source: <https://www.aptologia.com/us/home/fl/34606/century-dr>
 - [Chads Cir, Pace, FL 32571: Homes & Values](us-home-fl-32571-chads-cir.md) — source: <https://www.aptologia.com/us/home/fl/32571/chads-cir>
+- [Chamber St, Port Charlotte, FL 33948: Homes & Values](us-home-fl-33948-chamber-st.md) — source: <https://www.aptologia.com/us/home/fl/33948/chamber-st>
+- [Chancellorsville Dr, Tallahassee, FL 32312: Homes & Values](us-home-fl-32312-chancellorsville-dr.md) — source: <https://www.aptologia.com/us/home/fl/32312/chancellorsville-dr>
 - [Chantilly Way, Pace, FL 32571: Homes & Values](us-home-fl-32571-chantilly-way.md) — source: <https://www.aptologia.com/us/home/fl/32571/chantilly-way>
 - [Chase Rd, Lakeland, FL 33810: Homes & Values](us-home-fl-33810-chase-rd.md) — source: <https://www.aptologia.com/us/home/fl/33810/chase-rd>
 - [Cheap Apartments for Rent in ZIP 84058 (Orem area) Under $1,200](us-rent-orem-ut-84058-cheap.md) — source: <https://www.aptologia.com/us/rent/orem-ut/84058/cheap>
+- [Chimayo Rd, Rochester, NY 14617: Homes & Values](us-home-ny-14617-chimayo-rd.md) — source: <https://www.aptologia.com/us/home/ny/14617/chimayo-rd>
+- [Chivas Ct, Southampton, NY 11968: Homes & Values](us-home-ny-11968-chivas-ct.md) — source: <https://www.aptologia.com/us/home/ny/11968/chivas-ct>
+- [Christy Rd, Silver Creek, NY 14136: Homes & Values](us-home-ny-14136-christy-rd.md) — source: <https://www.aptologia.com/us/home/ny/14136/christy-rd>
 - [Cindy Dr, Brooksville, FL 34601: Homes & Values](us-home-fl-34601-cindy-dr.md) — source: <https://www.aptologia.com/us/home/fl/34601/cindy-dr>
+- [Claiborne Ct, Tallahassee, FL 32312: Homes & Values](us-home-fl-32312-claiborne-ct.md) — source: <https://www.aptologia.com/us/home/fl/32312/claiborne-ct>
+- [Clearview Rd, Syracuse, NY 13214: Homes & Values](us-home-ny-13214-clearview-rd.md) — source: <https://www.aptologia.com/us/home/ny/13214/clearview-rd>
 - [Cliffside Dr, Ormond Beach, FL 32174: Homes & Values](us-home-fl-32174-cliffside-dr.md) — source: <https://www.aptologia.com/us/home/fl/32174/cliffside-dr>
 - [Clubhouse Dr, Rockledge, FL 32955: Homes & Values](us-home-fl-32955-clubhouse-dr.md) — source: <https://www.aptologia.com/us/home/fl/32955/clubhouse-dr>
+- [Cody Allen Ct, Saint Cloud, FL 34769: Homes & Values](us-home-fl-34769-cody-allen-ct.md) — source: <https://www.aptologia.com/us/home/fl/34769/cody-allen-ct>
 - [Cody Pl, Staten Island, NY 10312: Homes & Values](us-home-ny-10312-cody-pl.md) — source: <https://www.aptologia.com/us/home/ny/10312/cody-pl>
+- [Colonial Dr, Wappingers Falls, NY 12590: Homes & Values](us-home-ny-12590-colonial-dr.md) — source: <https://www.aptologia.com/us/home/ny/12590/colonial-dr>
+- [Confetti Ln, Margate, FL 33063: Homes & Values](us-home-fl-33063-confetti-ln.md) — source: <https://www.aptologia.com/us/home/fl/33063/confetti-ln>
+- [Conquistador Dr, Rockledge, FL 32955: Homes & Values](us-home-fl-32955-conquistador-dr.md) — source: <https://www.aptologia.com/us/home/fl/32955/conquistador-dr>
+- [Conrad Dr, Rochester, NY 14616: Homes & Values](us-home-ny-14616-conrad-dr.md) — source: <https://www.aptologia.com/us/home/ny/14616/conrad-dr>
 - [Convent St, Croghan, NY 13327: Homes & Values](us-home-ny-13327-convent-st.md) — source: <https://www.aptologia.com/us/home/ny/13327/convent-st>
 - [Cook Ln, Winter Park, FL 32792: Homes & Values](us-home-fl-32792-cook-ln.md) — source: <https://www.aptologia.com/us/home/fl/32792/cook-ln>
+- [Coral Way, Punta Gorda, FL 33950: Homes & Values](us-home-fl-33950-coral-way.md) — source: <https://www.aptologia.com/us/home/fl/33950/coral-way>
+- [Coronado Dr, Rochester, NY 14617: Homes & Values](us-home-ny-14617-coronado-dr.md) — source: <https://www.aptologia.com/us/home/ny/14617/coronado-dr>
 - [Coronet Dr, Baldwin, NY 11510: Homes & Values](us-home-ny-11510-coronet-dr.md) — source: <https://www.aptologia.com/us/home/ny/11510/coronet-dr>
+- [Corsica Cv, Niceville, FL 32578: Homes & Values](us-home-fl-32578-corsica-cv.md) — source: <https://www.aptologia.com/us/home/fl/32578/corsica-cv>
 - [Cosmos Dr, Rochester, NY 14616: Homes & Values](us-home-ny-14616-cosmos-dr.md) — source: <https://www.aptologia.com/us/home/ny/14616/cosmos-dr>
+- [Coss Right Of Way, Montague, NJ 07827: Homes & Values](us-home-nj-07827-coss-right-of-way.md) — source: <https://www.aptologia.com/us/home/nj/07827/coss-right-of-way>
+- [Costine Meadows Dr, Lakeland, FL 33809: Homes & Values](us-home-fl-33809-costine-meadows-dr.md) — source: <https://www.aptologia.com/us/home/fl/33809/costine-meadows-dr>
 - [Cottonwood Ct, Spring Hill, FL 34606: Homes & Values](us-home-fl-34606-cottonwood-ct.md) — source: <https://www.aptologia.com/us/home/fl/34606/cottonwood-ct>
 - [Couey Rd, Milton, FL 32583: Homes & Values](us-home-fl-32583-couey-rd.md) — source: <https://www.aptologia.com/us/home/fl/32583/couey-rd>
+- [Countree Life Way, Callahan, FL 32011: Homes & Values](us-home-fl-32011-countree-life-way.md) — source: <https://www.aptologia.com/us/home/fl/32011/countree-life-way>
 - [Country Club Dr, Port Washington, NY 11050: Homes & Values](us-home-ny-11050-country-club-dr.md) — source: <https://www.aptologia.com/us/home/ny/11050/country-club-dr>
 - [Country Ln, Branchville, NJ 07826: Homes & Values](us-home-nj-07826-country-ln.md) — source: <https://www.aptologia.com/us/home/nj/07826/country-ln>
 - [County Route 565, Augusta, NJ 07822: Homes & Values](us-home-nj-07822-county-route-565.md) — source: <https://www.aptologia.com/us/home/nj/07822/county-route-565>
+- [Covington Dr, Tallahassee, FL 32312: Homes & Values](us-home-fl-32312-covington-dr.md) — source: <https://www.aptologia.com/us/home/fl/32312/covington-dr>
 - [Creekwood Ln, Fleming Island, FL 32003: Homes & Values](us-home-fl-32003-creekwood-ln.md) — source: <https://www.aptologia.com/us/home/fl/32003/creekwood-ln>
+- [Creole Dr, Merritt Island, FL 32953: Homes & Values](us-home-fl-32953-creole-dr.md) — source: <https://www.aptologia.com/us/home/fl/32953/creole-dr>
+- [Cross Bow Ln, Weeki Wachee, FL 34607: Homes & Values](us-home-fl-34607-cross-bow-ln.md) — source: <https://www.aptologia.com/us/home/fl/34607/cross-bow-ln>
+- [Crystal Ct, Niceville, FL 32578: Homes & Values](us-home-fl-32578-crystal-ct.md) — source: <https://www.aptologia.com/us/home/fl/32578/crystal-ct>
 - [Crystal Lake Dr, Spring Hill, FL 34606: Homes & Values](us-home-fl-34606-crystal-lake-dr.md) — source: <https://www.aptologia.com/us/home/fl/34606/crystal-lake-dr>
 - [Curlew Cir, New Smyrna Beach, FL 32168: Homes & Values](us-home-fl-32168-curlew-cir.md) — source: <https://www.aptologia.com/us/home/fl/32168/curlew-cir>
 - [Damson St, Garden City, NY 11530: Homes & Values](us-home-ny-11530-damson-st.md) — source: <https://www.aptologia.com/us/home/ny/11530/damson-st>
 - [Dancer Dr, Budd Lake, NJ 07828: Homes & Values](us-home-nj-07828-dancer-dr.md) — source: <https://www.aptologia.com/us/home/nj/07828/dancer-dr>
 - [Danny Dr, The Villages, FL 34762: Homes & Values](us-home-fl-34762-danny-dr.md) — source: <https://www.aptologia.com/us/home/fl/34762/danny-dr>
 - [Daren Ln, Mine Hill, NJ 07803: Homes & Values](us-home-nj-07803-daren-ln.md) — source: <https://www.aptologia.com/us/home/nj/07803/daren-ln>
+- [Daroca Ave, Spring Hill, FL 34606: Homes & Values](us-home-fl-34606-daroca-ave.md) — source: <https://www.aptologia.com/us/home/fl/34606/daroca-ave>
+- [David Pl, Englewood, FL 34223: Homes & Values](us-home-fl-34223-david-pl.md) — source: <https://www.aptologia.com/us/home/fl/34223/david-pl>
+- [Davida Ln, Poughquag, NY 12570: Homes & Values](us-home-ny-12570-davida-ln.md) — source: <https://www.aptologia.com/us/home/ny/12570/davida-ln>
+- [Davis Ct, Shalimar, FL 32579: Homes & Values](us-home-fl-32579-davis-ct.md) — source: <https://www.aptologia.com/us/home/fl/32579/davis-ct>
 - [Dawn St, Sarasota, FL 34231: Homes & Values](us-home-fl-34231-dawn-st.md) — source: <https://www.aptologia.com/us/home/fl/34231/dawn-st>
 - [Decker Ave, Butler, NJ 07405: Homes & Values](us-home-nj-07405-decker-ave.md) — source: <https://www.aptologia.com/us/home/nj/07405/decker-ave>
 - [Deppe Pl, Staten Island, NY 10314: Homes & Values](us-home-ny-10314-deppe-pl.md) — source: <https://www.aptologia.com/us/home/ny/10314/deppe-pl>
+- [Devon Pl, Montauk, NY 11954: Homes & Values](us-home-ny-11954-devon-pl.md) — source: <https://www.aptologia.com/us/home/ny/11954/devon-pl>
+- [Diamond Head Dr, Merritt Island, FL 32953: Homes & Values](us-home-fl-32953-diamond-head-dr.md) — source: <https://www.aptologia.com/us/home/fl/32953/diamond-head-dr>
+- [Disosway Pl, Staten Island, NY 10310: Homes & Values](us-home-ny-10310-disosway-pl.md) — source: <https://www.aptologia.com/us/home/ny/10310/disosway-pl>
+- [Dockside Dr, Fleming Island, FL 32003: Homes & Values](us-home-fl-32003-dockside-dr.md) — source: <https://www.aptologia.com/us/home/fl/32003/dockside-dr>
+- [Dogwood Dr, Andover, NJ 07821: Homes & Values](us-home-nj-07821-dogwood-dr.md) — source: <https://www.aptologia.com/us/home/nj/07821/dogwood-dr>
 - [Domingo Dr, Brooksville, FL 34601: Homes & Values](us-home-fl-34601-domingo-dr.md) — source: <https://www.aptologia.com/us/home/fl/34601/domingo-dr>
 - [Dongan Ave, Staten Island, NY 10314: Homes & Values](us-home-ny-10314-dongan-ave.md) — source: <https://www.aptologia.com/us/home/ny/10314/dongan-ave>
+- [Donna Ln East, Wallkill, NY 12589: Homes & Values](us-home-ny-12589-donna-ln-east.md) — source: <https://www.aptologia.com/us/home/ny/12589/donna-ln-east>
+- [Donovan Rd, Englewood, FL 34223: Homes & Values](us-home-fl-34223-donovan-rd.md) — source: <https://www.aptologia.com/us/home/fl/34223/donovan-rd>
+- [Douglas St, Carle Place, NY 11514: Homes & Values](us-home-ny-11514-douglas-st.md) — source: <https://www.aptologia.com/us/home/ny/11514/douglas-st>
+- [Draper Ave, The Villages, FL 34762: Homes & Values](us-home-fl-34762-draper-ave.md) — source: <https://www.aptologia.com/us/home/fl/34762/draper-ave>
 - [Drayton Hill Way, Pace, FL 32571: Homes & Values](us-home-fl-32571-drayton-hill-way.md) — source: <https://www.aptologia.com/us/home/fl/32571/drayton-hill-way>
+- [Drysdale St, Staten Island, NY 10314: Homes & Values](us-home-ny-10314-drysdale-st.md) — source: <https://www.aptologia.com/us/home/ny/10314/drysdale-st>
 - [Duffield St, Brooklyn, NY 11201: Homes & Values](us-home-ny-11201-duffield-st.md) — source: <https://www.aptologia.com/us/home/ny/11201/duffield-st>
+- [Duke St, Englewood, FL 34224: Homes & Values](us-home-fl-34224-duke-st.md) — source: <https://www.aptologia.com/us/home/fl/34224/duke-st>
+- [Dulzura St, Englewood, FL 34224: Homes & Values](us-home-fl-34224-dulzura-st.md) — source: <https://www.aptologia.com/us/home/fl/34224/dulzura-st>
+- [Duval Dr, Margate, FL 33063: Homes & Values](us-home-fl-33063-duval-dr.md) — source: <https://www.aptologia.com/us/home/fl/33063/duval-dr>
+- [E Giddens Ave, Tampa, FL 33610: Homes & Values](us-home-fl-33610-e-giddens-ave.md) — source: <https://www.aptologia.com/us/home/fl/33610/e-giddens-ave>
 - [E Gulley Ave, Oakland, FL 34760: Homes & Values](us-home-fl-34760-e-gulley-ave.md) — source: <https://www.aptologia.com/us/home/fl/34760/e-gulley-ave>
+- [E Palm Dr, Lakeland, FL 33803: Homes & Values](us-home-fl-33803-e-palm-dr.md) — source: <https://www.aptologia.com/us/home/fl/33803/e-palm-dr>
+- [E Royal Hill Dr, Orchard Park, NY 14127: Homes & Values](us-home-ny-14127-e-royal-hill-dr.md) — source: <https://www.aptologia.com/us/home/ny/14127/e-royal-hill-dr>
+- [E Sable Cir, Margate, FL 33063: Homes & Values](us-home-fl-33063-e-sable-cir.md) — source: <https://www.aptologia.com/us/home/fl/33063/e-sable-cir>
 - [E Saw Mill Run, Poughquag, NY 12570: Homes & Values](us-home-ny-12570-e-saw-mill-run.md) — source: <https://www.aptologia.com/us/home/ny/12570/e-saw-mill-run>
+- [E Wentworth Cir, Englewood, FL 34223: Homes & Values](us-home-fl-34223-e-wentworth-cir.md) — source: <https://www.aptologia.com/us/home/fl/34223/e-wentworth-cir>
+- [Eagle Vista Ct, Fleming Island, FL 32003: Homes & Values](us-home-fl-32003-eagle-vista-ct.md) — source: <https://www.aptologia.com/us/home/fl/32003/eagle-vista-ct>
+- [East 53rd St, Brooklyn, NY 11203: Homes & Values](us-home-ny-11203-east-53rd-st.md) — source: <https://www.aptologia.com/us/home/ny/11203/east-53rd-st>
+- [East Crisman Rd, Blairstown, NJ 07825: Homes & Values](us-home-nj-07825-east-crisman-rd.md) — source: <https://www.aptologia.com/us/home/nj/07825/east-crisman-rd>
+- [East Rd, Lakeland, FL 33809: Homes & Values](us-home-fl-33809-east-rd.md) — source: <https://www.aptologia.com/us/home/fl/33809/east-rd>
+- [Edgewater Dr, Lakeland, FL 33805: Homes & Values](us-home-fl-33805-edgewater-dr.md) — source: <https://www.aptologia.com/us/home/fl/33805/edgewater-dr>
 - [Edgewood Ct, Ormond Beach, FL 32174: Homes & Values](us-home-fl-32174-edgewood-ct.md) — source: <https://www.aptologia.com/us/home/fl/32174/edgewood-ct>
 - [Edison Dr, Montauk, NY 11954: Homes & Values](us-home-ny-11954-edison-dr.md) — source: <https://www.aptologia.com/us/home/ny/11954/edison-dr>
 - [Edmond Ct, New Smyrna Beach, FL 32169: Homes & Values](us-home-fl-32169-edmond-ct.md) — source: <https://www.aptologia.com/us/home/fl/32169/edmond-ct>
+- [Eland Ave, Winter Park, FL 32789: Homes & Values](us-home-fl-32789-eland-ave.md) — source: <https://www.aptologia.com/us/home/fl/32789/eland-ave>
+- [Elizabeth St, Inwood, NY 11096: Homes & Values](us-home-ny-11096-elizabeth-st.md) — source: <https://www.aptologia.com/us/home/ny/11096/elizabeth-st>
+- [Elizabeths Walk, Winter Park, FL 32789: Homes & Values](us-home-fl-32789-elizabeths-walk.md) — source: <https://www.aptologia.com/us/home/fl/32789/elizabeths-walk>
 - [Elm St, Denville, NJ 07834: Homes & Values](us-home-nj-07834-elm-st.md) — source: <https://www.aptologia.com/us/home/nj/07834/elm-st>
 - [Elmwood Rd, Callahan, FL 32011: Homes & Values](us-home-fl-32011-elmwood-rd.md) — source: <https://www.aptologia.com/us/home/fl/32011/elmwood-rd>
 - [Elsie Ln, Milton, FL 32583: Homes & Values](us-home-fl-32583-elsie-ln.md) — source: <https://www.aptologia.com/us/home/fl/32583/elsie-ln>
 - [Elson St, Staten Island, NY 10314: Homes & Values](us-home-ny-10314-elson-st.md) — source: <https://www.aptologia.com/us/home/ny/10314/elson-st>
 - [Elwood Rd, Spring Hill, FL 34608: Homes & Values](us-home-fl-34608-elwood-rd.md) — source: <https://www.aptologia.com/us/home/fl/34608/elwood-rd>
 - [Emerald Ave, Port Charlotte, FL 33952: Homes & Values](us-home-fl-33952-emerald-ave.md) — source: <https://www.aptologia.com/us/home/fl/33952/emerald-ave>
+- [Empire Dr, Wallkill, NY 12589: Homes & Values](us-home-ny-12589-empire-dr.md) — source: <https://www.aptologia.com/us/home/ny/12589/empire-dr>
+- [Empress Way, Lakeland, FL 33803: Homes & Values](us-home-fl-33803-empress-way.md) — source: <https://www.aptologia.com/us/home/fl/33803/empress-way>
+- [Enclave Dr, Lakeland, FL 33803: Homes & Values](us-home-fl-33803-enclave-dr.md) — source: <https://www.aptologia.com/us/home/fl/33803/enclave-dr>
+- [Endora St, Ormond Beach, FL 32174: Homes & Values](us-home-fl-32174-endora-st.md) — source: <https://www.aptologia.com/us/home/fl/32174/endora-st>
 - [Endview Pass, Brooksville, FL 34601: Homes & Values](us-home-fl-34601-endview-pass.md) — source: <https://www.aptologia.com/us/home/fl/34601/endview-pass>
+- [Erli Rd, Fair Lawn, NJ 07410: Homes & Values](us-home-nj-07410-erli-rd.md) — source: <https://www.aptologia.com/us/home/nj/07410/erli-rd>
 - [Evening Star Dr, Crawfordville, FL 32327: Homes & Values](us-home-fl-32327-evening-star-dr.md) — source: <https://www.aptologia.com/us/home/fl/32327/evening-star-dr>
 - [Evergreen Dr, Wappingers Falls, NY 12590: Homes & Values](us-home-ny-12590-evergreen-dr.md) — source: <https://www.aptologia.com/us/home/ny/12590/evergreen-dr>
 - [Fairfax Ln, Cooper City, FL 33330: Homes & Values](us-home-fl-33330-fairfax-ln.md) — source: <https://www.aptologia.com/us/home/fl/33330/fairfax-ln>
+- [Fairmount Pl, Fair Lawn, NJ 07410: Homes & Values](us-home-nj-07410-fairmount-pl.md) — source: <https://www.aptologia.com/us/home/nj/07410/fairmount-pl>
 - [Fairview Ave, Port Washington, NY 11050: Homes & Values](us-home-ny-11050-fairview-ave.md) — source: <https://www.aptologia.com/us/home/ny/11050/fairview-ave>
+- [Fairway Dr, Franklin, NJ 07416: Homes & Values](us-home-nj-07416-fairway-dr.md) — source: <https://www.aptologia.com/us/home/nj/07416/fairway-dr>
 - [Faust Dr, Englewood, FL 34224: Homes & Values](us-home-fl-34224-faust-dr.md) — source: <https://www.aptologia.com/us/home/fl/34224/faust-dr>
 - [Fern Rd, Syracuse, NY 13219: Homes & Values](us-home-ny-13219-fern-rd.md) — source: <https://www.aptologia.com/us/home/ny/13219/fern-rd>
+- [Fieldcrest Dr, Hackettstown, NJ 07840: Homes & Values](us-home-nj-07840-fieldcrest-dr.md) — source: <https://www.aptologia.com/us/home/nj/07840/fieldcrest-dr>
+- [Flamingo Dr, Englewood, FL 34224: Homes & Values](us-home-fl-34224-flamingo-dr.md) — source: <https://www.aptologia.com/us/home/fl/34224/flamingo-dr>
+- [Florence Ave N, Lakeland, FL 33805: Homes & Values](us-home-fl-33805-florence-ave-n.md) — source: <https://www.aptologia.com/us/home/fl/33805/florence-ave-n>
 - [Florentine Ct, Spring Hill, FL 34608: Homes & Values](us-home-fl-34608-florentine-ct.md) — source: <https://www.aptologia.com/us/home/fl/34608/florentine-ct>
+- [Flower Ave, Staten Island, NY 10309: Homes & Values](us-home-ny-10309-flower-ave.md) — source: <https://www.aptologia.com/us/home/ny/10309/flower-ave>
+- [Forest Ct, Pace, FL 32571: Homes & Values](us-home-fl-32571-forest-ct.md) — source: <https://www.aptologia.com/us/home/fl/32571/forest-ct>
 - [Forest Trl, Denville, NJ 07834: Homes & Values](us-home-nj-07834-forest-trl.md) — source: <https://www.aptologia.com/us/home/nj/07834/forest-trl>
+- [Foss Rd, Lyndonville, NY 14098: Homes & Values](us-home-ny-14098-foss-rd.md) — source: <https://www.aptologia.com/us/home/ny/14098/foss-rd>
+- [Fox Ledge Dr, Glenwood, NJ 07418: Homes & Values](us-home-nj-07418-fox-ledge-dr.md) — source: <https://www.aptologia.com/us/home/nj/07418/fox-ledge-dr>
 - [Fox Rd - Upper, Machias, NY 14101: Homes & Values](us-home-ny-14101-fox-rd-upper.md) — source: <https://www.aptologia.com/us/home/ny/14101/fox-rd-upper>
+- [Foxboro Cir, Pace, FL 32571: Homes & Values](us-home-fl-32571-foxboro-cir.md) — source: <https://www.aptologia.com/us/home/fl/32571/foxboro-cir>
+- [Frear Dr, Rochester, NY 14616: Homes & Values](us-home-ny-14616-frear-dr.md) — source: <https://www.aptologia.com/us/home/ny/14616/frear-dr>
+- [French Rd, Clinton, NY 13323: Homes & Values](us-home-ny-13323-french-rd.md) — source: <https://www.aptologia.com/us/home/ny/13323/french-rd>
+- [Front Porch Cir, Niceville, FL 32578: Homes & Values](us-home-fl-32578-front-porch-cir.md) — source: <https://www.aptologia.com/us/home/fl/32578/front-porch-cir>
 - [Fruitwood Dr, Lakeland, FL 33805: Homes & Values](us-home-fl-33805-fruitwood-dr.md) — source: <https://www.aptologia.com/us/home/fl/33805/fruitwood-dr>
+- [Gantner Ave, Elmwood Park, NJ 07407: Homes & Values](us-home-nj-07407-gantner-ave.md) — source: <https://www.aptologia.com/us/home/nj/07407/gantner-ave>
+- [Garden Ct, Franklin Lakes, NJ 07417: Homes & Values](us-home-nj-07417-garden-ct.md) — source: <https://www.aptologia.com/us/home/nj/07417/garden-ct>
 - [Garganey Rd, Pace, FL 32571: Homes & Values](us-home-fl-32571-garganey-rd.md) — source: <https://www.aptologia.com/us/home/fl/32571/garganey-rd>
+- [Genessee Blvd, Atlantic Beach, NY 11509: Homes & Values](us-home-ny-11509-genessee-blvd.md) — source: <https://www.aptologia.com/us/home/ny/11509/genessee-blvd>
+- [Gertrude Ave -Bldg I, Port Charlotte, FL 33952: Homes & Values](us-home-fl-33952-gertrude-ave-bldg-i.md) — source: <https://www.aptologia.com/us/home/fl/33952/gertrude-ave-bldg-i>
+- [Gieger Pl, Fair Lawn, NJ 07410: Homes & Values](us-home-nj-07410-gieger-pl.md) — source: <https://www.aptologia.com/us/home/nj/07410/gieger-pl>
 - [Ginsing Ln, Englewood, FL 34224: Homes & Values](us-home-fl-34224-ginsing-ln.md) — source: <https://www.aptologia.com/us/home/fl/34224/ginsing-ln>
+- [Gladstone Ave, Walden, NY 12586: Homes & Values](us-home-ny-12586-gladstone-ave.md) — source: <https://www.aptologia.com/us/home/ny/12586/gladstone-ave>
+- [Glen Oak Dr N, Lakeland, FL 33810: Homes & Values](us-home-fl-33810-glen-oak-dr-n.md) — source: <https://www.aptologia.com/us/home/fl/33810/glen-oak-dr-n>
+- [Glencove St, Sebastian, FL 32958: Homes & Values](us-home-fl-32958-glencove-st.md) — source: <https://www.aptologia.com/us/home/fl/32958/glencove-st>
+- [Glenhouse Dr, Sarasota, FL 34231: Homes & Values](us-home-fl-34231-glenhouse-dr.md) — source: <https://www.aptologia.com/us/home/fl/34231/glenhouse-dr>
 - [Glenwood Pl, Denville, NJ 07834: Homes & Values](us-home-nj-07834-glenwood-pl.md) — source: <https://www.aptologia.com/us/home/nj/07834/glenwood-pl>
 - [Golden Eagle Dr W, Tallahassee, FL 32312: Homes & Values](us-home-fl-32312-golden-eagle-dr-w.md) — source: <https://www.aptologia.com/us/home/fl/32312/golden-eagle-dr-w>
 - [Golf Ave, Ormond Beach, FL 32174: Homes & Values](us-home-fl-32174-golf-ave.md) — source: <https://www.aptologia.com/us/home/fl/32174/golf-ave>
 - [Golfwood Ct, Inwood, NY 11096: Homes & Values](us-home-ny-11096-golfwood-ct.md) — source: <https://www.aptologia.com/us/home/ny/11096/golfwood-ct>
 - [Gotham Ave, Port Charlotte, FL 33953: Homes & Values](us-home-fl-33953-gotham-ave.md) — source: <https://www.aptologia.com/us/home/fl/33953/gotham-ave>
+- [Grafton St, Sarasota, FL 34231: Homes & Values](us-home-fl-34231-grafton-st.md) — source: <https://www.aptologia.com/us/home/fl/34231/grafton-st>
+- [Graham Ave, Staten Island, NY 10314: Homes & Values](us-home-ny-10314-graham-ave.md) — source: <https://www.aptologia.com/us/home/ny/10314/graham-ave>
+- [Granada St, Lakeland, FL 33805: Homes & Values](us-home-fl-33805-granada-st.md) — source: <https://www.aptologia.com/us/home/fl/33805/granada-st>
 - [Grand Ave, Freeport, NY 11520: Homes & Values](us-home-ny-11520-grand-ave.md) — source: <https://www.aptologia.com/us/home/ny/11520/grand-ave>
+- [Grande Oaks Ln, Fernandina Beach, FL 32034: Homes & Values](us-home-fl-32034-grande-oaks-ln.md) — source: <https://www.aptologia.com/us/home/fl/32034/grande-oaks-ln>
+- [Grasslands Ct, Spring Hill, FL 34606: Homes & Values](us-home-fl-34606-grasslands-ct.md) — source: <https://www.aptologia.com/us/home/fl/34606/grasslands-ct>
+- [Green Hill Rd, Butler, NJ 07405: Homes & Values](us-home-nj-07405-green-hill-rd.md) — source: <https://www.aptologia.com/us/home/nj/07405/green-hill-rd>
+- [Greenleaf Dr, Pace, FL 32571: Homes & Values](us-home-fl-32571-greenleaf-dr.md) — source: <https://www.aptologia.com/us/home/fl/32571/greenleaf-dr>
+- [Greenwood Ave, Butler, NJ 07405: Homes & Values](us-home-nj-07405-greenwood-ave.md) — source: <https://www.aptologia.com/us/home/nj/07405/greenwood-ave>
+- [Greenwood Dr, Orchard Park, NY 14127: Homes & Values](us-home-ny-14127-greenwood-dr.md) — source: <https://www.aptologia.com/us/home/ny/14127/greenwood-dr>
+- [Greenwood Oak Dr, Ocoee, FL 34761: Homes & Values](us-home-fl-34761-greenwood-oak-dr.md) — source: <https://www.aptologia.com/us/home/fl/34761/greenwood-oak-dr>
 - [Greydanus Pl, Fair Lawn, NJ 07410: Homes & Values](us-home-nj-07410-greydanus-pl.md) — source: <https://www.aptologia.com/us/home/nj/07410/greydanus-pl>
+- [Grove Rd, Orchard Park, NY 14127: Homes & Values](us-home-ny-14127-grove-rd.md) — source: <https://www.aptologia.com/us/home/ny/14127/grove-rd>
 - [Grove Ter, Winter Park, FL 32789: Homes & Values](us-home-fl-32789-grove-ter.md) — source: <https://www.aptologia.com/us/home/fl/32789/grove-ter>
+- [Groveview Dr, Lakeland, FL 33810: Homes & Values](us-home-fl-33810-groveview-dr.md) — source: <https://www.aptologia.com/us/home/fl/33810/groveview-dr>
 - [Gulf Winds Cir, Weeki Wachee, FL 34607: Homes & Values](us-home-fl-34607-gulf-winds-cir.md) — source: <https://www.aptologia.com/us/home/fl/34607/gulf-winds-cir>
+- [Haddonfield Pl, Syracuse, NY 13214: Homes & Values](us-home-ny-13214-haddonfield-pl.md) — source: <https://www.aptologia.com/us/home/ny/13214/haddonfield-pl>
+- [Haiti Dr, Weeki Wachee, FL 34607: Homes & Values](us-home-fl-34607-haiti-dr.md) — source: <https://www.aptologia.com/us/home/fl/34607/haiti-dr>
 - [Haleybury St, Port Charlotte, FL 33948: Homes & Values](us-home-fl-33948-haleybury-st.md) — source: <https://www.aptologia.com/us/home/fl/33948/haleybury-st>
+- [Halsey St, Freeport, NY 11520: Homes & Values](us-home-ny-11520-halsey-st.md) — source: <https://www.aptologia.com/us/home/ny/11520/halsey-st>
+- [Hamilton Rd, Mastic Beach, NY 11951: Homes & Values](us-home-ny-11951-hamilton-rd.md) — source: <https://www.aptologia.com/us/home/ny/11951/hamilton-rd>
+- [Hamlin Dr, Ocoee, FL 34761: Homes & Values](us-home-fl-34761-hamlin-dr.md) — source: <https://www.aptologia.com/us/home/fl/34761/hamlin-dr>
 - [Hammock Shade Dr, Lakeland, FL 33809: Homes & Values](us-home-fl-33809-hammock-shade-dr.md) — source: <https://www.aptologia.com/us/home/fl/33809/hammock-shade-dr>
 - [Hamp Hicks Rd, Bryceville, FL 32009: Homes & Values](us-home-fl-32009-hamp-hicks-rd.md) — source: <https://www.aptologia.com/us/home/fl/32009/hamp-hicks-rd>
 - [Hampton Hills Dr, Lakeland, FL 33803: Homes & Values](us-home-fl-33803-hampton-hills-dr.md) — source: <https://www.aptologia.com/us/home/fl/33803/hampton-hills-dr>
 - [Hancock Rd, Lakeland, FL 33810: Homes & Values](us-home-fl-33810-hancock-rd.md) — source: <https://www.aptologia.com/us/home/fl/33810/hancock-rd>
 - [Harding Rd, Niceville, FL 32578: Homes & Values](us-home-fl-32578-harding-rd.md) — source: <https://www.aptologia.com/us/home/fl/32578/harding-rd>
 - [Harriman Ave, Denville, NJ 07834: Homes & Values](us-home-nj-07834-harriman-ave.md) — source: <https://www.aptologia.com/us/home/nj/07834/harriman-ave>
+- [Harvard St W, Lakeland, FL 33810: Homes & Values](us-home-fl-33810-harvard-st-w.md) — source: <https://www.aptologia.com/us/home/fl/33810/harvard-st-w>
+- [Hastings Ct, Staten Island, NY 10309: Homes & Values](us-home-ny-10309-hastings-ct.md) — source: <https://www.aptologia.com/us/home/ny/10309/hastings-ct>
+- [Haverhill Ave, Sebastian, FL 32958: Homes & Values](us-home-fl-32958-haverhill-ave.md) — source: <https://www.aptologia.com/us/home/fl/32958/haverhill-ave>
 - [Hawthorne Ct, Orchard Park, NY 14127: Homes & Values](us-home-ny-14127-hawthorne-ct.md) — source: <https://www.aptologia.com/us/home/ny/14127/hawthorne-ct>
 - [Hayman Rd, Brooksville, FL 34602: Homes & Values](us-home-fl-34602-hayman-rd.md) — source: <https://www.aptologia.com/us/home/fl/34602/hayman-rd>
+- [Hearthstone Ct, Montague, NJ 07827: Homes & Values](us-home-nj-07827-hearthstone-ct.md) — source: <https://www.aptologia.com/us/home/nj/07827/hearthstone-ct>
+- [Heartland Cir, Tallahassee, FL 32312: Homes & Values](us-home-fl-32312-heartland-cir.md) — source: <https://www.aptologia.com/us/home/fl/32312/heartland-cir>
+- [Heathercreek Ct, Englewood, FL 34223: Homes & Values](us-home-fl-34223-heathercreek-ct.md) — source: <https://www.aptologia.com/us/home/fl/34223/heathercreek-ct>
+- [Hedgewood Ct, Winter Park, FL 32792: Homes & Values](us-home-fl-32792-hedgewood-ct.md) — source: <https://www.aptologia.com/us/home/fl/32792/hedgewood-ct>
+- [Heritage Ridge Rd, Tallahassee, FL 32312: Homes & Values](us-home-fl-32312-heritage-ridge-rd.md) — source: <https://www.aptologia.com/us/home/fl/32312/heritage-ridge-rd>
 - [Herman St, Elmwood Park, NJ 07407: Homes & Values](us-home-nj-07407-herman-st.md) — source: <https://www.aptologia.com/us/home/nj/07407/herman-st>
+- [Hibiscus Dr, Lakeland, FL 33803: Homes & Values](us-home-fl-33803-hibiscus-dr.md) — source: <https://www.aptologia.com/us/home/fl/33803/hibiscus-dr>
+- [Hiburn St, Brooksville, FL 34604: Homes & Values](us-home-fl-34604-hiburn-st.md) — source: <https://www.aptologia.com/us/home/fl/34604/hiburn-st>
+- [Hidden Tr, New Smyrna Beach, FL 32168: Homes & Values](us-home-fl-32168-hidden-tr.md) — source: <https://www.aptologia.com/us/home/fl/32168/hidden-tr>
+- [High Crest Dr, Hamburg, NJ 07419: Homes & Values](us-home-nj-07419-high-crest-dr.md) — source: <https://www.aptologia.com/us/home/nj/07419/high-crest-dr>
+- [High Falls Rd, Croghan, NY 13327: Homes & Values](us-home-ny-13327-high-falls-rd.md) — source: <https://www.aptologia.com/us/home/ny/13327/high-falls-rd>
+- [High Ridge Dr, New Smyrna Beach, FL 32168: Homes & Values](us-home-fl-32168-high-ridge-dr.md) — source: <https://www.aptologia.com/us/home/fl/32168/high-ridge-dr>
+- [Highland Rd, Bloomingdale, NJ 07403: Homes & Values](us-home-nj-07403-highland-rd.md) — source: <https://www.aptologia.com/us/home/nj/07403/highland-rd>
+- [Hileman Dr E, Lakeland, FL 33810: Homes & Values](us-home-fl-33810-hileman-dr-e.md) — source: <https://www.aptologia.com/us/home/fl/33810/hileman-dr-e>
+- [Hill Crest Trl, Andover, NJ 07821: Homes & Values](us-home-nj-07821-hill-crest-trl.md) — source: <https://www.aptologia.com/us/home/nj/07821/hill-crest-trl>
 - [Hillside Dr, Hamburg, NJ 07419: Homes & Values](us-home-nj-07419-hillside-dr.md) — source: <https://www.aptologia.com/us/home/nj/07419/hillside-dr>
+- [Hoffman Woods Rd, Red Hook, NY 12571: Homes & Values](us-home-ny-12571-hoffman-woods-rd.md) — source: <https://www.aptologia.com/us/home/ny/12571/hoffman-woods-rd>
+- [Hollow Rd, Staatsburg, NY 12580: Homes & Values](us-home-ny-12580-hollow-rd.md) — source: <https://www.aptologia.com/us/home/ny/12580/hollow-rd>
+- [Holly Rd, Columbia, NJ 07832: Homes & Values](us-home-nj-07832-holly-rd.md) — source: <https://www.aptologia.com/us/home/nj/07832/holly-rd>
+- [Hollystone Ln, Tallahassee, FL 32312: Homes & Values](us-home-fl-32312-hollystone-ln.md) — source: <https://www.aptologia.com/us/home/fl/32312/hollystone-ln>
+- [Holtz Ter, The Villages, FL 34762: Homes & Values](us-home-fl-34762-holtz-ter.md) — source: <https://www.aptologia.com/us/home/fl/34762/holtz-ter>
+- [Homes in 07417: Streets and Assessed Values](us-home-nj-07417.md) — source: <https://www.aptologia.com/us/home/nj/07417>
+- [Homes in 07821: Streets and Assessed Values](us-home-nj-07821.md) — source: <https://www.aptologia.com/us/home/nj/07821>
+- [Homes in 11507: Streets and Assessed Values](us-home-ny-11507.md) — source: <https://www.aptologia.com/us/home/ny/11507>
+- [Homes in 12563: Streets and Assessed Values](us-home-ny-12563.md) — source: <https://www.aptologia.com/us/home/ny/12563>
 - [Homes in 14132: Streets and Assessed Values](us-home-ny-14132.md) — source: <https://www.aptologia.com/us/home/ny/14132>
+- [Homes in 33810: Streets and Assessed Values](us-home-fl-33810.md) — source: <https://www.aptologia.com/us/home/fl/33810>
+- [Homes in 34761: Streets and Assessed Values](us-home-fl-34761.md) — source: <https://www.aptologia.com/us/home/fl/34761>
+- [Hoss Pl, Bryceville, FL 32009: Homes & Values](us-home-fl-32009-hoss-pl.md) — source: <https://www.aptologia.com/us/home/fl/32009/hoss-pl>
 - [Howard Ct, Carle Place, NY 11514: Homes & Values](us-home-ny-11514-howard-ct.md) — source: <https://www.aptologia.com/us/home/ny/11514/howard-ct>
 - [Hoy Lake Ct, Rockledge, FL 32955: Homes & Values](us-home-fl-32955-hoy-lake-ct.md) — source: <https://www.aptologia.com/us/home/fl/32955/hoy-lake-ct>
 - [Hudson St, Englewood, FL 34223: Homes & Values](us-home-fl-34223-hudson-st.md) — source: <https://www.aptologia.com/us/home/fl/34223/hudson-st>
 - [Hunters Trl, Lakeland, FL 33809: Homes & Values](us-home-fl-33809-hunters-trl.md) — source: <https://www.aptologia.com/us/home/fl/33809/hunters-trl>
+- [Hutchins St, Port Charlotte, FL 33953: Homes & Values](us-home-fl-33953-hutchins-st.md) — source: <https://www.aptologia.com/us/home/fl/33953/hutchins-st>
+- [Hutton Rd, Oakfield, NY 14125: Homes & Values](us-home-ny-14125-hutton-rd.md) — source: <https://www.aptologia.com/us/home/ny/14125/hutton-rd>
+- [Hyannis Ct, East Rockaway, NY 11518: Homes & Values](us-home-ny-11518-hyannis-ct.md) — source: <https://www.aptologia.com/us/home/ny/11518/hyannis-ct>
+- [Indian Oaks Ct, Titusville, FL 32796: Homes & Values](us-home-fl-32796-indian-oaks-ct.md) — source: <https://www.aptologia.com/us/home/fl/32796/indian-oaks-ct>
 - [Iowa Pl, Staten Island, NY 10314: Homes & Values](us-home-ny-10314-iowa-pl.md) — source: <https://www.aptologia.com/us/home/ny/10314/iowa-pl>
 - [Ipswich Rd, Patterson, NY 12563: Homes & Values](us-home-ny-12563-ipswich-rd.md) — source: <https://www.aptologia.com/us/home/ny/12563/ipswich-rd>
+- [James Ave, Bloomingdale, NJ 07403: Homes & Values](us-home-nj-07403-james-ave.md) — source: <https://www.aptologia.com/us/home/nj/07403/james-ave>
 - [James Ave, Orlando, FL 32801: Homes & Values](us-home-fl-32801-james-ave.md) — source: <https://www.aptologia.com/us/home/fl/32801/james-ave>
+- [Jamie Ln, Staten Island, NY 10312: Homes & Values](us-home-ny-10312-jamie-ln.md) — source: <https://www.aptologia.com/us/home/ny/10312/jamie-ln>
 - [Jamison Way, Port Charlotte, FL 33953: Homes & Values](us-home-fl-33953-jamison-way.md) — source: <https://www.aptologia.com/us/home/fl/33953/jamison-way>
 - [Jeannie Rd, Callahan, FL 32011: Homes & Values](us-home-fl-32011-jeannie-rd.md) — source: <https://www.aptologia.com/us/home/fl/32011/jeannie-rd>
 - [Jennifer Ct, Staten Island, NY 10314: Homes & Values](us-home-ny-10314-jennifer-ct.md) — source: <https://www.aptologia.com/us/home/ny/10314/jennifer-ct>
 - [Jenny Jump Rd, Blairstown, NJ 07825: Homes & Values](us-home-nj-07825-jenny-jump-rd.md) — source: <https://www.aptologia.com/us/home/nj/07825/jenny-jump-rd>
+- [Jose Gaspar Dr, Englewood, FL 34223: Homes & Values](us-home-fl-34223-jose-gaspar-dr.md) — source: <https://www.aptologia.com/us/home/fl/34223/jose-gaspar-dr>
+- [Judith Ave, Merritt Island, FL 32953: Homes & Values](us-home-fl-32953-judith-ave.md) — source: <https://www.aptologia.com/us/home/fl/32953/judith-ave>
+- [Judith Ave, Niceville, FL 32578: Homes & Values](us-home-fl-32578-judith-ave.md) — source: <https://www.aptologia.com/us/home/fl/32578/judith-ave>
 - [Judith Ter, Rockledge, FL 32955: Homes & Values](us-home-fl-32955-judith-ter.md) — source: <https://www.aptologia.com/us/home/fl/32955/judith-ter>
 - [June Ave, Brooksville, FL 34601: Homes & Values](us-home-fl-34601-june-ave.md) — source: <https://www.aptologia.com/us/home/fl/34601/june-ave>
 - [Kathy Ct, Staten Island, NY 10312: Homes & Values](us-home-ny-10312-kathy-ct.md) — source: <https://www.aptologia.com/us/home/ny/10312/kathy-ct>
 - [Katie Wood Trl, Brooksville, FL 34602: Homes & Values](us-home-fl-34602-katie-wood-trl.md) — source: <https://www.aptologia.com/us/home/fl/34602/katie-wood-trl>
+- [Keating St, Staten Island, NY 10309: Homes & Values](us-home-ny-10309-keating-st.md) — source: <https://www.aptologia.com/us/home/ny/10309/keating-st>
 - [Kellogg St, Clark Mills, NY 13321: Homes & Values](us-home-ny-13321-kellogg-st.md) — source: <https://www.aptologia.com/us/home/ny/13321/kellogg-st>
+- [Kennebec St, Merritt Island, FL 32952: Homes & Values](us-home-fl-32952-kennebec-st.md) — source: <https://www.aptologia.com/us/home/fl/32952/kennebec-st>
+- [Kim Porter Way, The Villages, FL 34762: Homes & Values](us-home-fl-34762-kim-porter-way.md) — source: <https://www.aptologia.com/us/home/fl/34762/kim-porter-way>
+- [Kimberly Ln, Glenwood, NJ 07418: Homes & Values](us-home-nj-07418-kimberly-ln.md) — source: <https://www.aptologia.com/us/home/nj/07418/kimberly-ln>
+- [Kingsland Rd, Hewitt, NJ 07421: Homes & Values](us-home-nj-07421-kingsland-rd.md) — source: <https://www.aptologia.com/us/home/nj/07421/kingsland-rd>
+- [Kipp Rd, Rhinebeck, NY 12572: Homes & Values](us-home-ny-12572-kipp-rd.md) — source: <https://www.aptologia.com/us/home/ny/12572/kipp-rd>
+- [Klemer Rd, North Tonawanda, NY 14120: Homes & Values](us-home-ny-14120-klemer-rd.md) — source: <https://www.aptologia.com/us/home/ny/14120/klemer-rd>
+- [Knickerbocker Ave, Rochester, NY 14615: Homes & Values](us-home-ny-14615-knickerbocker-ave.md) — source: <https://www.aptologia.com/us/home/ny/14615/knickerbocker-ave>
+- [Knowlton St, Belvidere, NJ 07823: Homes & Values](us-home-nj-07823-knowlton-st.md) — source: <https://www.aptologia.com/us/home/nj/07823/knowlton-st>
+- [La Guardia Ave, Port Charlotte, FL 33952: Homes & Values](us-home-fl-33952-la-guardia-ave.md) — source: <https://www.aptologia.com/us/home/fl/33952/la-guardia-ave>
+- [Lacanto St, Brooksville, FL 34604: Homes & Values](us-home-fl-34604-lacanto-st.md) — source: <https://www.aptologia.com/us/home/fl/34604/lacanto-st>
 - [Laconia St, Sebastian, FL 32958: Homes & Values](us-home-fl-32958-laconia-st.md) — source: <https://www.aptologia.com/us/home/fl/32958/laconia-st>
+- [Lafayette St, Ocoee, FL 34761: Homes & Values](us-home-fl-34761-lafayette-st.md) — source: <https://www.aptologia.com/us/home/fl/34761/lafayette-st>
 - [Lake Breeze Ave, Lakeland, FL 33809: Homes & Values](us-home-fl-33809-lake-breeze-ave.md) — source: <https://www.aptologia.com/us/home/fl/33809/lake-breeze-ave>
 - [Lake Preserve Cir, New Smyrna Beach, FL 32168: Homes & Values](us-home-fl-32168-lake-preserve-cir.md) — source: <https://www.aptologia.com/us/home/fl/32168/lake-preserve-cir>
+- [Lake Shore Dr, Orlando, FL 32803: Homes & Values](us-home-fl-32803-lake-shore-dr.md) — source: <https://www.aptologia.com/us/home/fl/32803/lake-shore-dr>
 - [Lake Spier Dr, Winter Park, FL 32789: Homes & Values](us-home-fl-32789-lake-spier-dr.md) — source: <https://www.aptologia.com/us/home/fl/32789/lake-spier-dr>
+- [Lake Village Ln, Brooksville, FL 34601: Homes & Values](us-home-fl-34601-lake-village-ln.md) — source: <https://www.aptologia.com/us/home/fl/34601/lake-village-ln>
 - [Lakeside Ct, Milton, FL 32583: Homes & Values](us-home-fl-32583-lakeside-ct.md) — source: <https://www.aptologia.com/us/home/fl/32583/lakeside-ct>
+- [Lakewood Rd, Pine Bush, NY 12566: Homes & Values](us-home-ny-12566-lakewood-rd.md) — source: <https://www.aptologia.com/us/home/ny/12566/lakewood-rd>
+- [Lancelot Ct, Weston, FL 33331: Homes & Values](us-home-fl-33331-lancelot-ct.md) — source: <https://www.aptologia.com/us/home/fl/33331/lancelot-ct>
 - [Lancelot Ln, Weston, FL 33331: Homes & Values](us-home-fl-33331-lancelot-ln.md) — source: <https://www.aptologia.com/us/home/fl/33331/lancelot-ln>
+- [Landings Lake Dr, Sarasota, FL 34231: Homes & Values](us-home-fl-34231-landings-lake-dr.md) — source: <https://www.aptologia.com/us/home/fl/34231/landings-lake-dr>
+- [Lansing Pl, Boonville, NY 13309: Homes & Values](us-home-ny-13309-lansing-pl.md) — source: <https://www.aptologia.com/us/home/ny/13309/lansing-pl>
 - [Lapaz Ct, Spring Hill, FL 34608: Homes & Values](us-home-fl-34608-lapaz-ct.md) — source: <https://www.aptologia.com/us/home/fl/34608/lapaz-ct>
+- [Laura Ln, Niceville, FL 32578: Homes & Values](us-home-fl-32578-laura-ln.md) — source: <https://www.aptologia.com/us/home/fl/32578/laura-ln>
 - [Laurelton Hall Ln, Winter Park, FL 32789: Homes & Values](us-home-fl-32789-laurelton-hall-ln.md) — source: <https://www.aptologia.com/us/home/fl/32789/laurelton-hall-ln>
+- [Lavoletta St, Wallkill, NY 12589: Homes & Values](us-home-ny-12589-lavoletta-st.md) — source: <https://www.aptologia.com/us/home/ny/12589/lavoletta-st>
 - [Lawndale Dr, Syracuse, NY 13215: Homes & Values](us-home-ny-13215-lawndale-dr.md) — source: <https://www.aptologia.com/us/home/ny/13215/lawndale-dr>
+- [Lee Miller Rd, Crawfordville, FL 32327: Homes & Values](us-home-fl-32327-lee-miller-rd.md) — source: <https://www.aptologia.com/us/home/fl/32327/lee-miller-rd>
 - [Leonard Dr, East Rockaway, NY 11518: Homes & Values](us-home-ny-11518-leonard-dr.md) — source: <https://www.aptologia.com/us/home/ny/11518/leonard-dr>
 - [Leslie Ct, Fernandina Beach, FL 32034: Homes & Values](us-home-fl-32034-leslie-ct.md) — source: <https://www.aptologia.com/us/home/fl/32034/leslie-ct>
+- [Letha St, New Smyrna Beach, FL 32168: Homes & Values](us-home-fl-32168-letha-st.md) — source: <https://www.aptologia.com/us/home/fl/32168/letha-st>
+- [Levali St, Port Charlotte, FL 33948: Homes & Values](us-home-fl-33948-levali-st.md) — source: <https://www.aptologia.com/us/home/fl/33948/levali-st>
 - [Lewis Ln, Belvidere, NJ 07823: Homes & Values](us-home-nj-07823-lewis-ln.md) — source: <https://www.aptologia.com/us/home/nj/07823/lewis-ln>
+- [Limerock Ln, Crawfordville, FL 32327: Homes & Values](us-home-fl-32327-limerock-ln.md) — source: <https://www.aptologia.com/us/home/fl/32327/limerock-ln>
+- [Lincoln Ave, Mineola, NY 11501: Homes & Values](us-home-ny-11501-lincoln-ave.md) — source: <https://www.aptologia.com/us/home/ny/11501/lincoln-ave>
+- [Lincoln St, Baldwin, NY 11510: Homes & Values](us-home-ny-11510-lincoln-st.md) — source: <https://www.aptologia.com/us/home/ny/11510/lincoln-st>
+- [Livingston Ct, Staten Island, NY 10310: Homes & Values](us-home-ny-10310-livingston-ct.md) — source: <https://www.aptologia.com/us/home/ny/10310/livingston-ct>
 - [Lockport Ave, Port Charlotte, FL 33952: Homes & Values](us-home-fl-33952-lockport-ave.md) — source: <https://www.aptologia.com/us/home/fl/33952/lockport-ave>
 - [Lockwood St, Olcott, NY 14126: Homes & Values](us-home-ny-14126-lockwood-st.md) — source: <https://www.aptologia.com/us/home/ny/14126/lockwood-st>
+- [Long Bridge Rd, Andover, NJ 07821: Homes & Values](us-home-nj-07821-long-bridge-rd.md) — source: <https://www.aptologia.com/us/home/nj/07821/long-bridge-rd>
 - [Lost Horse Ln, Brooksville, FL 34601: Homes & Values](us-home-fl-34601-lost-horse-ln.md) — source: <https://www.aptologia.com/us/home/fl/34601/lost-horse-ln>
 - [Lovering Ct, Niceville, FL 32578: Homes & Values](us-home-fl-32578-lovering-ct.md) — source: <https://www.aptologia.com/us/home/fl/32578/lovering-ct>
+- [Lumina Ct, Fernandina Beach, FL 32034: Homes & Values](us-home-fl-32034-lumina-ct.md) — source: <https://www.aptologia.com/us/home/fl/32034/lumina-ct>
 - [Luxury Apartments for Rent in ZIP 89032 (North Las Vegas area)](us-rent-north-las-vegas-nv-89032-luxury.md) — source: <https://www.aptologia.com/us/rent/north-las-vegas-nv/89032/luxury>
 - [Lynwood Ave, Titusville, FL 32796: Homes & Values](us-home-fl-32796-lynwood-ave.md) — source: <https://www.aptologia.com/us/home/fl/32796/lynwood-ave>
 - [Lynwood Pl, Merritt Island, FL 32953: Homes & Values](us-home-fl-32953-lynwood-pl.md) — source: <https://www.aptologia.com/us/home/fl/32953/lynwood-pl>
+- [Mackenzie Ln N, Denville, NJ 07834: Homes & Values](us-home-nj-07834-mackenzie-ln-n.md) — source: <https://www.aptologia.com/us/home/nj/07834/mackenzie-ln-n>
 - [Madelines Way, Pace, FL 32571: Homes & Values](us-home-fl-32571-madelines-way.md) — source: <https://www.aptologia.com/us/home/fl/32571/madelines-way>
 - [Magnolia Dr, Wappingers Falls, NY 12590: Homes & Values](us-home-ny-12590-magnolia-dr.md) — source: <https://www.aptologia.com/us/home/ny/12590/magnolia-dr>
+- [Main St, Olcott, NY 14126: Homes & Values](us-home-ny-14126-main-st.md) — source: <https://www.aptologia.com/us/home/ny/14126/main-st>
+- [Maizeland Rd, Red Hook, NY 12571: Homes & Values](us-home-ny-12571-maizeland-rd.md) — source: <https://www.aptologia.com/us/home/ny/12571/maizeland-rd>
+- [Malcolm Ave, Spring Hill, FL 34606: Homes & Values](us-home-fl-34606-malcolm-ave.md) — source: <https://www.aptologia.com/us/home/fl/34606/malcolm-ave>
+- [Malmsey Ct, Titusville, FL 32796: Homes & Values](us-home-fl-32796-malmsey-ct.md) — source: <https://www.aptologia.com/us/home/fl/32796/malmsey-ct>
+- [Malone Rd, Salt Point, NY 12578: Homes & Values](us-home-ny-12578-malone-rd.md) — source: <https://www.aptologia.com/us/home/ny/12578/malone-rd>
+- [Maple Dr, Margate, FL 33063: Homes & Values](us-home-fl-33063-maple-dr.md) — source: <https://www.aptologia.com/us/home/fl/33063/maple-dr>
+- [Maple St, Mastic Beach, NY 11951: Homes & Values](us-home-ny-11951-maple-st.md) — source: <https://www.aptologia.com/us/home/ny/11951/maple-st>
+- [Marcella Path, The Villages, FL 34762: Homes & Values](us-home-fl-34762-marcella-path.md) — source: <https://www.aptologia.com/us/home/fl/34762/marcella-path>
 - [Marcus Cir, Pace, FL 32571: Homes & Values](us-home-fl-32571-marcus-cir.md) — source: <https://www.aptologia.com/us/home/fl/32571/marcus-cir>
+- [Margaret St, Merritt Island, FL 32953: Homes & Values](us-home-fl-32953-margaret-st.md) — source: <https://www.aptologia.com/us/home/fl/32953/margaret-st>
+- [Maria Ct, Punta Gorda, FL 33950: Homes & Values](us-home-fl-33950-maria-ct.md) — source: <https://www.aptologia.com/us/home/fl/33950/maria-ct>
 - [Maria Del Carmen Ln, Crawfordville, FL 32327: Homes & Values](us-home-fl-32327-maria-del-carmen-ln.md) — source: <https://www.aptologia.com/us/home/fl/32327/maria-del-carmen-ln>
+- [Maria Isabel Ave, Ocoee, FL 34761: Homes & Values](us-home-fl-34761-maria-isabel-ave.md) — source: <https://www.aptologia.com/us/home/fl/34761/maria-isabel-ave>
+- [Marigold Rd, Glenwood, NJ 07418: Homes & Values](us-home-nj-07418-marigold-rd.md) — source: <https://www.aptologia.com/us/home/nj/07418/marigold-rd>
 - [Marissa Cir, Lake Worth, FL 33467: Homes & Values](us-home-fl-33467-marissa-cir.md) — source: <https://www.aptologia.com/us/home/fl/33467/marissa-cir>
 - [Marsh Sedge Ln, Winter Park, FL 32792: Homes & Values](us-home-fl-32792-marsh-sedge-ln.md) — source: <https://www.aptologia.com/us/home/fl/32792/marsh-sedge-ln>
+- [Maxson Ave, Freeport, NY 11520: Homes & Values](us-home-ny-11520-maxson-ave.md) — source: <https://www.aptologia.com/us/home/ny/11520/maxson-ave>
 - [Mayon Dr, Rochester, NY 14616: Homes & Values](us-home-ny-14616-mayon-dr.md) — source: <https://www.aptologia.com/us/home/ny/14616/mayon-dr>
 - [McGeeville Ct, Poughquag, NY 12570: Homes & Values](us-home-ny-12570-mcgeeville-ct.md) — source: <https://www.aptologia.com/us/home/ny/12570/mcgeeville-ct>
+- [Meadowmere Pl, Southampton, NY 11968: Homes & Values](us-home-ny-11968-meadowmere-pl.md) — source: <https://www.aptologia.com/us/home/ny/11968/meadowmere-pl>
 - [Melody Ln, Lakeland, FL 33805: Homes & Values](us-home-fl-33805-melody-ln.md) — source: <https://www.aptologia.com/us/home/fl/33805/melody-ln>
 - [Meyer Rd, Constableville, NY 13325: Homes & Values](us-home-ny-13325-meyer-rd.md) — source: <https://www.aptologia.com/us/home/ny/13325/meyer-rd>
 - [Middleton Dr, The Villages, FL 34762: Homes & Values](us-home-fl-34762-middleton-dr.md) — source: <https://www.aptologia.com/us/home/fl/34762/middleton-dr>
 - [Middleton Rd, Garden City, NY 11530: Homes & Values](us-home-ny-11530-middleton-rd.md) — source: <https://www.aptologia.com/us/home/ny/11530/middleton-rd>
+- [Midland Ct, Niceville, FL 32578: Homes & Values](us-home-fl-32578-midland-ct.md) — source: <https://www.aptologia.com/us/home/fl/32578/midland-ct>
+- [Midland Rd, Sarasota, FL 34231: Homes & Values](us-home-fl-34231-midland-rd.md) — source: <https://www.aptologia.com/us/home/fl/34231/midland-rd>
 - [Miller Ave, Elmwood Park, NJ 07407: Homes & Values](us-home-nj-07407-miller-ave.md) — source: <https://www.aptologia.com/us/home/nj/07407/miller-ave>
 - [Mills Green Canyon Rd, Crawfordville, FL 32327: Homes & Values](us-home-fl-32327-mills-green-canyon-rd.md) — source: <https://www.aptologia.com/us/home/fl/32327/mills-green-canyon-rd>
 - [Millwood Rd, Spring Hill, FL 34608: Homes & Values](us-home-fl-34608-millwood-rd.md) — source: <https://www.aptologia.com/us/home/fl/34608/millwood-rd>
+- [Mineola Dr, Syracuse, NY 13224: Homes & Values](us-home-ny-13224-mineola-dr.md) — source: <https://www.aptologia.com/us/home/ny/13224/mineola-dr>
 - [Minnesota St, Orlando, FL 32803: Homes & Values](us-home-fl-32803-minnesota-st.md) — source: <https://www.aptologia.com/us/home/fl/32803/minnesota-st>
+- [Missouri Ave, Saint Cloud, FL 34769: Homes & Values](us-home-fl-34769-missouri-ave.md) — source: <https://www.aptologia.com/us/home/fl/34769/missouri-ave>
+- [Misty Dawn Ln, Merritt Island, FL 32952: Homes & Values](us-home-fl-32952-misty-dawn-ln.md) — source: <https://www.aptologia.com/us/home/fl/32952/misty-dawn-ln>
+- [Mitchell Ln, Red Hook, NY 12571: Homes & Values](us-home-ny-12571-mitchell-ln.md) — source: <https://www.aptologia.com/us/home/ny/12571/mitchell-ln>
+- [Mocking Bird St, Port Charlotte, FL 33948: Homes & Values](us-home-fl-33948-mocking-bird-st.md) — source: <https://www.aptologia.com/us/home/fl/33948/mocking-bird-st>
+- [Molino Meadows Ct, Molino, FL 32577: Homes & Values](us-home-fl-32577-molino-meadows-ct.md) — source: <https://www.aptologia.com/us/home/fl/32577/molino-meadows-ct>
 - [Molnar Dr, Elmwood Park, NJ 07407: Homes & Values](us-home-nj-07407-molnar-dr.md) — source: <https://www.aptologia.com/us/home/nj/07407/molnar-dr>
+- [Monroe St, Hackettstown, NJ 07840: Homes & Values](us-home-nj-07840-monroe-st.md) — source: <https://www.aptologia.com/us/home/nj/07840/monroe-st>
 - [Monroe, Lakeland, FL 33809: Homes & Values](us-home-fl-33809-monroe.md) — source: <https://www.aptologia.com/us/home/fl/33809/monroe>
+- [Montague Dr, Saint Cloud, FL 34769: Homes & Values](us-home-fl-34769-montague-dr.md) — source: <https://www.aptologia.com/us/home/fl/34769/montague-dr>
+- [Montego Bay Ct N, Winter Park, FL 32792: Homes & Values](us-home-fl-32792-montego-bay-ct-n.md) — source: <https://www.aptologia.com/us/home/fl/32792/montego-bay-ct-n>
+- [Montserrat Ct, Tallahassee, FL 32317: Homes & Values](us-home-fl-32317-montserrat-ct.md) — source: <https://www.aptologia.com/us/home/fl/32317/montserrat-ct>
+- [Moran Post Rd, Camden, NY 13316: Homes & Values](us-home-ny-13316-moran-post-rd.md) — source: <https://www.aptologia.com/us/home/ny/13316/moran-post-rd>
 - [Morgan La, Belvidere, NJ 07823: Homes & Values](us-home-nj-07823-morgan-la.md) — source: <https://www.aptologia.com/us/home/nj/07823/morgan-la>
+- [Morgan Pl, Port Washington, NY 11050: Homes & Values](us-home-ny-11050-morgan-pl.md) — source: <https://www.aptologia.com/us/home/ny/11050/morgan-pl>
+- [Morley Ave, The Villages, FL 34762: Homes & Values](us-home-fl-34762-morley-ave.md) — source: <https://www.aptologia.com/us/home/fl/34762/morley-ave>
 - [Mt Pleasant Tpke, Denville, NJ 07834: Homes & Values](us-home-nj-07834-mt-pleasant-tpke.md) — source: <https://www.aptologia.com/us/home/nj/07834/mt-pleasant-tpke>
+- [Murry St, Elkton, FL 32033: Homes & Values](us-home-fl-32033-murry-st.md) — source: <https://www.aptologia.com/us/home/fl/32033/murry-st>
 - [Musky Ridge Dr, Hackettstown, NJ 07840: Homes & Values](us-home-nj-07840-musky-ridge-dr.md) — source: <https://www.aptologia.com/us/home/nj/07840/musky-ridge-dr>
+- [Myrtle Ave, Punta Gorda, FL 33950: Homes & Values](us-home-fl-33950-myrtle-ave.md) — source: <https://www.aptologia.com/us/home/fl/33950/myrtle-ave>
 - [Myrtle Ave, Staten Island, NY 10310: Homes & Values](us-home-ny-10310-myrtle-ave.md) — source: <https://www.aptologia.com/us/home/ny/10310/myrtle-ave>
 - [N 23rd St, Tampa, FL 33610: Homes & Values](us-home-fl-33610-n-23rd-st.md) — source: <https://www.aptologia.com/us/home/fl/33610/n-23rd-st>
+- [N 34th St, Tampa, FL 33605: Homes & Values](us-home-fl-33605-n-34th-st.md) — source: <https://www.aptologia.com/us/home/fl/33605/n-34th-st>
+- [N 43rd St, Tampa, FL 33605: Homes & Values](us-home-fl-33605-n-43rd-st.md) — source: <https://www.aptologia.com/us/home/fl/33605/n-43rd-st>
+- [N Cir Key Dr, Ocoee, FL 34761: Homes & Values](us-home-fl-34761-n-cir-key-dr.md) — source: <https://www.aptologia.com/us/home/fl/34761/n-cir-key-dr>
+- [N Gilmore Blvd, Wappingers Falls, NY 12590: Homes & Values](us-home-ny-12590-n-gilmore-blvd.md) — source: <https://www.aptologia.com/us/home/ny/12590/n-gilmore-blvd>
+- [N Janice Ln, Ormond Beach, FL 32174: Homes & Values](us-home-fl-32174-n-janice-ln.md) — source: <https://www.aptologia.com/us/home/fl/32174/n-janice-ln>
+- [N John Sims Pkwy, Valparaiso, FL 32580: Homes & Values](us-home-fl-32580-n-john-sims-pkwy.md) — source: <https://www.aptologia.com/us/home/fl/32580/n-john-sims-pkwy>
+- [N Lake Formosa Dr, Orlando, FL 32803: Homes & Values](us-home-fl-32803-n-lake-formosa-dr.md) — source: <https://www.aptologia.com/us/home/fl/32803/n-lake-formosa-dr>
+- [N Lake Parker Ave, Lakeland, FL 33805: Homes & Values](us-home-fl-33805-n-lake-parker-ave.md) — source: <https://www.aptologia.com/us/home/fl/33805/n-lake-parker-ave>
 - [N Lemon Ave, Brooksville, FL 34601: Homes & Values](us-home-fl-34601-n-lemon-ave.md) — source: <https://www.aptologia.com/us/home/fl/34601/n-lemon-ave>
+- [N Montego Bay Dr, Merritt Island, FL 32953: Homes & Values](us-home-fl-32953-n-montego-bay-dr.md) — source: <https://www.aptologia.com/us/home/fl/32953/n-montego-bay-dr>
 - [N Peninsula Ave, New Smyrna Beach, FL 32169: Homes & Values](us-home-fl-32169-n-peninsula-ave.md) — source: <https://www.aptologia.com/us/home/fl/32169/n-peninsula-ave>
 - [N Potter St, Tampa, FL 33605: Homes & Values](us-home-fl-33605-n-potter-st.md) — source: <https://www.aptologia.com/us/home/fl/33605/n-potter-st>
 - [NE 12th Ter, Pompano Beach, FL 33064: Homes & Values](us-home-fl-33064-ne-12th-ter.md) — source: <https://www.aptologia.com/us/home/fl/33064/ne-12th-ter>
+- [NE 1st Ave, Pompano Beach, FL 33064: Homes & Values](us-home-fl-33064-ne-1st-ave.md) — source: <https://www.aptologia.com/us/home/fl/33064/ne-1st-ave>
+- [NE 1st Ter, Pompano Beach, FL 33064: Homes & Values](us-home-fl-33064-ne-1st-ter.md) — source: <https://www.aptologia.com/us/home/fl/33064/ne-1st-ter>
 - [NE 41st St, Pompano Beach, FL 33064: Homes & Values](us-home-fl-33064-ne-41st-st.md) — source: <https://www.aptologia.com/us/home/fl/33064/ne-41st-st>
+- [NE 42nd St, Oakland Park, FL 33334: Homes & Values](us-home-fl-33334-ne-42nd-st.md) — source: <https://www.aptologia.com/us/home/fl/33334/ne-42nd-st>
+- [NE 51st St, Oakland Park, FL 33334: Homes & Values](us-home-fl-33334-ne-51st-st.md) — source: <https://www.aptologia.com/us/home/fl/33334/ne-51st-st>
+- [NW 103rd Pl, Branford, FL 32008: Homes & Values](us-home-fl-32008-nw-103rd-pl.md) — source: <https://www.aptologia.com/us/home/fl/32008/nw-103rd-pl>
+- [NW 11th Rd, Miami Gardens, FL 33169: Homes & Values](us-home-fl-33169-nw-11th-rd.md) — source: <https://www.aptologia.com/us/home/fl/33169/nw-11th-rd>
 - [NW 139th St, North Miami, FL 33167: Homes & Values](us-home-fl-33167-nw-139th-st.md) — source: <https://www.aptologia.com/us/home/fl/33167/nw-139th-st>
 - [NW 145th St, North Miami, FL 33168: Homes & Values](us-home-fl-33168-nw-145th-st.md) — source: <https://www.aptologia.com/us/home/fl/33168/nw-145th-st>
+- [NW 150th St, North Miami, FL 33168: Homes & Values](us-home-fl-33168-nw-150th-st.md) — source: <https://www.aptologia.com/us/home/fl/33168/nw-150th-st>
+- [NW 15th Dr, North Miami, FL 33167: Homes & Values](us-home-fl-33167-nw-15th-dr.md) — source: <https://www.aptologia.com/us/home/fl/33167/nw-15th-dr>
+- [NW 18th Pl, Margate, FL 33063: Homes & Values](us-home-fl-33063-nw-18th-pl.md) — source: <https://www.aptologia.com/us/home/fl/33063/nw-18th-pl>
+- [NW 22nd St, Doral, FL 33172: Homes & Values](us-home-fl-33172-nw-22nd-st.md) — source: <https://www.aptologia.com/us/home/fl/33172/nw-22nd-st>
+- [NW 24th St, Margate, FL 33063: Homes & Values](us-home-fl-33063-nw-24th-st.md) — source: <https://www.aptologia.com/us/home/fl/33063/nw-24th-st>
+- [NW 33rd Pl, Sunrise, FL 33351: Homes & Values](us-home-fl-33351-nw-33rd-pl.md) — source: <https://www.aptologia.com/us/home/fl/33351/nw-33rd-pl>
+- [NW 35th Ave, Branford, FL 32008: Homes & Values](us-home-fl-32008-nw-35th-ave.md) — source: <https://www.aptologia.com/us/home/fl/32008/nw-35th-ave>
+- [NW 38th Ave, Branford, FL 32008: Homes & Values](us-home-fl-32008-nw-38th-ave.md) — source: <https://www.aptologia.com/us/home/fl/32008/nw-38th-ave>
+- [NW 38th Pl, Sunrise, FL 33351: Homes & Values](us-home-fl-33351-nw-38th-pl.md) — source: <https://www.aptologia.com/us/home/fl/33351/nw-38th-pl>
 - [NW 39th Ct, Sunrise, FL 33351: Homes & Values](us-home-fl-33351-nw-39th-ct.md) — source: <https://www.aptologia.com/us/home/fl/33351/nw-39th-ct>
+- [NW 3rd Ave, North Miami, FL 33168: Homes & Values](us-home-fl-33168-nw-3rd-ave.md) — source: <https://www.aptologia.com/us/home/fl/33168/nw-3rd-ave>
+- [NW 40th St, Pompano Beach, FL 33064: Homes & Values](us-home-fl-33064-nw-40th-st.md) — source: <https://www.aptologia.com/us/home/fl/33064/nw-40th-st>
+- [NW 41st Ct, Sunrise, FL 33351: Homes & Values](us-home-fl-33351-nw-41st-ct.md) — source: <https://www.aptologia.com/us/home/fl/33351/nw-41st-ct>
 - [NW 45th Pl, Sunrise, FL 33351: Homes & Values](us-home-fl-33351-nw-45th-pl.md) — source: <https://www.aptologia.com/us/home/fl/33351/nw-45th-pl>
+- [NW 7th Ct, Miami Gardens, FL 33169: Homes & Values](us-home-fl-33169-nw-7th-ct.md) — source: <https://www.aptologia.com/us/home/fl/33169/nw-7th-ct>
+- [NW 7th Ter, Doral, FL 33172: Homes & Values](us-home-fl-33172-nw-7th-ter.md) — source: <https://www.aptologia.com/us/home/fl/33172/nw-7th-ter>
+- [NW 98th Pl, Doral, FL 33172: Homes & Values](us-home-fl-33172-nw-98th-pl.md) — source: <https://www.aptologia.com/us/home/fl/33172/nw-98th-pl>
 - [NW Ave C, Carrabelle, FL 32322: Homes & Values](us-home-fl-32322-nw-ave-c.md) — source: <https://www.aptologia.com/us/home/fl/32322/nw-ave-c>
+- [NW Joe Red Shuler Rd, Bristol, FL 32321: Homes & Values](us-home-fl-32321-nw-joe-red-shuler-rd.md) — source: <https://www.aptologia.com/us/home/fl/32321/nw-joe-red-shuler-rd>
+- [Nan Dr, Ocoee, FL 34761: Homes & Values](us-home-fl-34761-nan-dr.md) — source: <https://www.aptologia.com/us/home/fl/34761/nan-dr>
 - [Nancy Ward Cv, Niceville, FL 32578: Homes & Values](us-home-fl-32578-nancy-ward-cv.md) — source: <https://www.aptologia.com/us/home/fl/32578/nancy-ward-cv>
+- [Nebraska St, Orlando, FL 32803: Homes & Values](us-home-fl-32803-nebraska-st.md) — source: <https://www.aptologia.com/us/home/fl/32803/nebraska-st>
+- [Nesaquake Trl, Ridge, NY 11961: Homes & Values](us-home-ny-11961-nesaquake-trl.md) — source: <https://www.aptologia.com/us/home/ny/11961/nesaquake-trl>
 - [New Forest Ln, Osprey, FL 34229: Homes & Values](us-home-fl-34229-new-forest-ln.md) — source: <https://www.aptologia.com/us/home/fl/34229/new-forest-ln>
 - [Nicholson Dr, Fair Lawn, NJ 07410: Homes & Values](us-home-nj-07410-nicholson-dr.md) — source: <https://www.aptologia.com/us/home/nj/07410/nicholson-dr>
 - [Nissen Dr, Fernandina Beach, FL 32034: Homes & Values](us-home-fl-32034-nissen-dr.md) — source: <https://www.aptologia.com/us/home/fl/32034/nissen-dr>
 - [Norma Ave, Fair Lawn, NJ 07410: Homes & Values](us-home-nj-07410-norma-ave.md) — source: <https://www.aptologia.com/us/home/nj/07410/norma-ave>
 - [Norseman Ave, Port Charlotte, FL 33948: Homes & Values](us-home-fl-33948-norseman-ave.md) — source: <https://www.aptologia.com/us/home/fl/33948/norseman-ave>
+- [North Ter Rd, Columbia, NJ 07832: Homes & Values](us-home-nj-07832-north-ter-rd.md) — source: <https://www.aptologia.com/us/home/nj/07832/north-ter-rd>
+- [Northbrook Ln, Ormond Beach, FL 32174: Homes & Values](us-home-fl-32174-northbrook-ln.md) — source: <https://www.aptologia.com/us/home/fl/32174/northbrook-ln>
 - [Northwind Ct, Spring Hill, FL 34608: Homes & Values](us-home-fl-34608-northwind-ct.md) — source: <https://www.aptologia.com/us/home/fl/34608/northwind-ct>
 - [Northwood Rd, Crawfordville, FL 32327: Homes & Values](us-home-fl-32327-northwood-rd.md) — source: <https://www.aptologia.com/us/home/fl/32327/northwood-rd>
 - [Nottingham Rd, Syracuse, NY 13224: Homes & Values](us-home-ny-13224-nottingham-rd.md) — source: <https://www.aptologia.com/us/home/ny/13224/nottingham-rd>
+- [Nutmeg Ave, Sarasota, FL 34231: Homes & Values](us-home-fl-34231-nutmeg-ave.md) — source: <https://www.aptologia.com/us/home/fl/34231/nutmeg-ave>
+- [Nys Rte 365, Barneveld, NY 13304: Homes & Values](us-home-ny-13304-nys-rte-365.md) — source: <https://www.aptologia.com/us/home/ny/13304/nys-rte-365>
 - [Oak Ave, Niceville, FL 32578: Homes & Values](us-home-fl-32578-oak-ave.md) — source: <https://www.aptologia.com/us/home/fl/32578/oak-ave>
+- [Oak Forest Dr, Milton, FL 32583: Homes & Values](us-home-fl-32583-oak-forest-dr.md) — source: <https://www.aptologia.com/us/home/fl/32583/oak-forest-dr>
+- [Oak Ln, Orlando, FL 32803: Homes & Values](us-home-fl-32803-oak-ln.md) — source: <https://www.aptologia.com/us/home/fl/32803/oak-ln>
+- [Oak Tree Rd, Rhinebeck, NY 12572: Homes & Values](us-home-ny-12572-oak-tree-rd.md) — source: <https://www.aptologia.com/us/home/ny/12572/oak-tree-rd>
 - [Oaklake Ln, Niceville, FL 32578: Homes & Values](us-home-fl-32578-oaklake-ln.md) — source: <https://www.aptologia.com/us/home/fl/32578/oaklake-ln>
+- [Oceanside Ln, Fernandina Beach, FL 32034: Homes & Values](us-home-fl-32034-oceanside-ln.md) — source: <https://www.aptologia.com/us/home/fl/32034/oceanside-ln>
 - [Off Campus Housing Near Methodist College: 44 Apartments for Rent](us-rent-near-methodist-college-il.md) — source: <https://www.aptologia.com/us/rent/near/methodist-college-il>
 - [Old Fish Cv Rd, Southampton, NY 11968: Homes & Values](us-home-ny-11968-old-fish-cv-rd.md) — source: <https://www.aptologia.com/us/home/ny/11968/old-fish-cv-rd>
 - [Old Forge Ln, Andover, NJ 07821: Homes & Values](us-home-nj-07821-old-forge-ln.md) — source: <https://www.aptologia.com/us/home/nj/07821/old-forge-ln>
+- [Old Post Rd, Rhinebeck, NY 12572: Homes & Values](us-home-ny-12572-old-post-rd.md) — source: <https://www.aptologia.com/us/home/ny/12572/old-post-rd>
 - [Old Post Rd, Staatsburg, NY 12580: Homes & Values](us-home-ny-12580-old-post-rd.md) — source: <https://www.aptologia.com/us/home/ny/12580/old-post-rd>
+- [Old Town Hammock Ln, Crawfordville, FL 32327: Homes & Values](us-home-fl-32327-old-town-hammock-ln.md) — source: <https://www.aptologia.com/us/home/fl/32327/old-town-hammock-ln>
+- [Old Woodville Rd, Crawfordville, FL 32327: Homes & Values](us-home-fl-32327-old-woodville-rd.md) — source: <https://www.aptologia.com/us/home/fl/32327/old-woodville-rd>
+- [Olmsted Ln, Fernandina Beach, FL 32034: Homes & Values](us-home-fl-32034-olmsted-ln.md) — source: <https://www.aptologia.com/us/home/fl/32034/olmsted-ln>
+- [Ontario Dr, North Tonawanda, NY 14120: Homes & Values](us-home-ny-14120-ontario-dr.md) — source: <https://www.aptologia.com/us/home/ny/14120/ontario-dr>
+- [Orange Ave, Sebastian, FL 32958: Homes & Values](us-home-fl-32958-orange-ave.md) — source: <https://www.aptologia.com/us/home/fl/32958/orange-ave>
 - [Orange Crest Cir, Lakeland, FL 33810: Homes & Values](us-home-fl-33810-orange-crest-cir.md) — source: <https://www.aptologia.com/us/home/fl/33810/orange-crest-cir>
+- [Orchard St, Elmwood Park, NJ 07407: Homes & Values](us-home-nj-07407-orchard-st.md) — source: <https://www.aptologia.com/us/home/nj/07407/orchard-st>
+- [Osborne Rd, Garden City, NY 11530: Homes & Values](us-home-ny-11530-osborne-rd.md) — source: <https://www.aptologia.com/us/home/ny/11530/osborne-rd>
+- [Osceola Ln, Southampton, NY 11968: Homes & Values](us-home-ny-11968-osceola-ln.md) — source: <https://www.aptologia.com/us/home/ny/11968/osceola-ln>
 - [Osprey Ct, Pawling, NY 12564: Homes & Values](us-home-ny-12564-osprey-ct.md) — source: <https://www.aptologia.com/us/home/ny/12564/osprey-ct>
 - [Otter Tail Ct, Ocoee, FL 34761: Homes & Values](us-home-fl-34761-otter-tail-ct.md) — source: <https://www.aptologia.com/us/home/fl/34761/otter-tail-ct>
 - [Overlook Ln, Sag Harbor, NY 11963: Homes & Values](us-home-ny-11963-overlook-ln.md) — source: <https://www.aptologia.com/us/home/ny/11963/overlook-ln>
+- [Oxford Ave, Port Charlotte, FL 33948: Homes & Values](us-home-fl-33948-oxford-ave.md) — source: <https://www.aptologia.com/us/home/fl/33948/oxford-ave>
 - [Oxford Blvd, Garden City, NY 11530: Homes & Values](us-home-ny-11530-oxford-blvd.md) — source: <https://www.aptologia.com/us/home/ny/11530/oxford-blvd>
+- [Oxford Rd, Cedarhurst, NY 11516: Homes & Values](us-home-ny-11516-oxford-rd.md) — source: <https://www.aptologia.com/us/home/ny/11516/oxford-rd>
 - [Pacific Ave, Weeki Wachee, FL 34607: Homes & Values](us-home-fl-34607-pacific-ave.md) — source: <https://www.aptologia.com/us/home/fl/34607/pacific-ave>
 - [Page St, Elmwood Park, NJ 07407: Homes & Values](us-home-nj-07407-page-st.md) — source: <https://www.aptologia.com/us/home/nj/07407/page-st>
 - [Palm Blvd S, Niceville, FL 32578: Homes & Values](us-home-fl-32578-palm-blvd-s.md) — source: <https://www.aptologia.com/us/home/fl/32578/palm-blvd-s>
+- [Palto Pl, Bryceville, FL 32009: Homes & Values](us-home-fl-32009-palto-pl.md) — source: <https://www.aptologia.com/us/home/fl/32009/palto-pl>
+- [Park Dr North, Staten Island, NY 10314: Homes & Values](us-home-ny-10314-park-dr-north.md) — source: <https://www.aptologia.com/us/home/ny/10314/park-dr-north>
+- [Park Lake Cir, Orlando, FL 32803: Homes & Values](us-home-fl-32803-park-lake-cir.md) — source: <https://www.aptologia.com/us/home/fl/32803/park-lake-cir>
 - [Park View St, Rochester, NY 14613: Homes & Values](us-home-ny-14613-park-view-st.md) — source: <https://www.aptologia.com/us/home/ny/14613/park-view-st>
+- [Parkside Dr, Ormond Beach, FL 32174: Homes & Values](us-home-fl-32174-parkside-dr.md) — source: <https://www.aptologia.com/us/home/fl/32174/parkside-dr>
+- [Partridge Dr, Blairstown, NJ 07825: Homes & Values](us-home-nj-07825-partridge-dr.md) — source: <https://www.aptologia.com/us/home/nj/07825/partridge-dr>
+- [Passamonte Dr, Winter Park, FL 32792: Homes & Values](us-home-fl-32792-passamonte-dr.md) — source: <https://www.aptologia.com/us/home/fl/32792/passamonte-dr>
+- [Paul St, Baldwin, NY 11510: Homes & Values](us-home-ny-11510-paul-st.md) — source: <https://www.aptologia.com/us/home/ny/11510/paul-st>
 - [Paula Michele Ct, Ocoee, FL 34761: Homes & Values](us-home-fl-34761-paula-michele-ct.md) — source: <https://www.aptologia.com/us/home/fl/34761/paula-michele-ct>
 - [Pebble Beach Dr, Shalimar, FL 32579: Homes & Values](us-home-fl-32579-pebble-beach-dr.md) — source: <https://www.aptologia.com/us/home/fl/32579/pebble-beach-dr>
+- [Pebble Ridge Dr, Milton, FL 32583: Homes & Values](us-home-fl-32583-pebble-ridge-dr.md) — source: <https://www.aptologia.com/us/home/fl/32583/pebble-ridge-dr>
+- [Pelham Ave, Port Washington, NY 11050: Homes & Values](us-home-ny-11050-pelham-ave.md) — source: <https://www.aptologia.com/us/home/ny/11050/pelham-ave>
+- [Pennbrook Rd, Brooksville, FL 34601: Homes & Values](us-home-fl-34601-pennbrook-rd.md) — source: <https://www.aptologia.com/us/home/fl/34601/pennbrook-rd>
 - [Pennsylvania Ave, Saint Cloud, FL 34769: Homes & Values](us-home-fl-34769-pennsylvania-ave.md) — source: <https://www.aptologia.com/us/home/fl/34769/pennsylvania-ave>
+- [Petrella Cir, Rochester, NY 14617: Homes & Values](us-home-ny-14617-petrella-cir.md) — source: <https://www.aptologia.com/us/home/ny/14617/petrella-cir>
+- [Phelps Rd, Franklin Lakes, NJ 07417: Homes & Values](us-home-nj-07417-phelps-rd.md) — source: <https://www.aptologia.com/us/home/nj/07417/phelps-rd>
+- [Phillips Rd, Brooksville, FL 34604: Homes & Values](us-home-fl-34604-phillips-rd.md) — source: <https://www.aptologia.com/us/home/fl/34604/phillips-rd>
 - [Pine Bluff Tr, Ormond Beach, FL 32174: Homes & Values](us-home-fl-32174-pine-bluff-tr.md) — source: <https://www.aptologia.com/us/home/fl/32174/pine-bluff-tr>
+- [Pine Lake Dr, Weston, FL 33332: Homes & Values](us-home-fl-33332-pine-lake-dr.md) — source: <https://www.aptologia.com/us/home/fl/33332/pine-lake-dr>
 - [Pine Ranch East Rd, Osprey, FL 34229: Homes & Values](us-home-fl-34229-pine-ranch-east-rd.md) — source: <https://www.aptologia.com/us/home/fl/34229/pine-ranch-east-rd>
+- [Pine St, Poughquag, NY 12570: Homes & Values](us-home-ny-12570-pine-st.md) — source: <https://www.aptologia.com/us/home/ny/12570/pine-st>
 - [Pine Tree Ln, Englewood, FL 34224: Homes & Values](us-home-fl-34224-pine-tree-ln.md) — source: <https://www.aptologia.com/us/home/fl/34224/pine-tree-ln>
 - [Pine Valley Cir, Ormond Beach, FL 32174: Homes & Values](us-home-fl-32174-pine-valley-cir.md) — source: <https://www.aptologia.com/us/home/fl/32174/pine-valley-cir>
+- [Pineland Tr, Ormond Beach, FL 32174: Homes & Values](us-home-fl-32174-pineland-tr.md) — source: <https://www.aptologia.com/us/home/fl/32174/pineland-tr>
 - [Pinewood Gardens Blvd, Saint Cloud, FL 34769: Homes & Values](us-home-fl-34769-pinewood-gardens-blvd.md) — source: <https://www.aptologia.com/us/home/fl/34769/pinewood-gardens-blvd>
 - [Pittman Rd, Callahan, FL 32011: Homes & Values](us-home-fl-32011-pittman-rd.md) — source: <https://www.aptologia.com/us/home/fl/32011/pittman-rd>
+- [Pohoy Ave, Sarasota, FL 34231: Homes & Values](us-home-fl-34231-pohoy-ave.md) — source: <https://www.aptologia.com/us/home/fl/34231/pohoy-ave>
+- [Poinciana Ct, Merritt Island, FL 32952: Homes & Values](us-home-fl-32952-poinciana-ct.md) — source: <https://www.aptologia.com/us/home/fl/32952/poinciana-ct>
+- [Pompano Ter, Punta Gorda, FL 33950: Homes & Values](us-home-fl-33950-pompano-ter.md) — source: <https://www.aptologia.com/us/home/fl/33950/pompano-ter>
+- [Porcupine Ln, Altmar, NY 13302: Homes & Values](us-home-ny-13302-porcupine-ln.md) — source: <https://www.aptologia.com/us/home/ny/13302/porcupine-ln>
 - [Port Washington Blvd, Port Washington, NY 11050: Homes & Values](us-home-ny-11050-port-washington-blvd.md) — source: <https://www.aptologia.com/us/home/ny/11050/port-washington-blvd>
 - [Pospisil Ave, The Villages, FL 34762: Homes & Values](us-home-fl-34762-pospisil-ave.md) — source: <https://www.aptologia.com/us/home/fl/34762/pospisil-ave>
+- [Powell Valley Dr, Port Charlotte, FL 33953: Homes & Values](us-home-fl-33953-powell-valley-dr.md) — source: <https://www.aptologia.com/us/home/fl/33953/powell-valley-dr>
 - [Price St, Fernandina Beach, FL 32034: Homes & Values](us-home-fl-32034-price-st.md) — source: <https://www.aptologia.com/us/home/fl/32034/price-st>
+- [Primrose Ln, Stormville, NY 12582: Homes & Values](us-home-ny-12582-primrose-ln.md) — source: <https://www.aptologia.com/us/home/ny/12582/primrose-ln>
 - [Prince Ave, Baldwin, NY 11510: Homes & Values](us-home-ny-11510-prince-ave.md) — source: <https://www.aptologia.com/us/home/ny/11510/prince-ave>
+- [Prince Oak Ct, Saint Cloud, FL 34769: Homes & Values](us-home-fl-34769-prince-oak-ct.md) — source: <https://www.aptologia.com/us/home/fl/34769/prince-oak-ct>
+- [Prospect Ave, Budd Lake, NJ 07828: Homes & Values](us-home-nj-07828-prospect-ave.md) — source: <https://www.aptologia.com/us/home/nj/07828/prospect-ave>
+- [Prospect Hill Rd Ext, Pine Plains, NY 12567: Homes & Values](us-home-ny-12567-prospect-hill-rd-ext.md) — source: <https://www.aptologia.com/us/home/ny/12567/prospect-hill-rd-ext>
 - [Prospect St, Pine Bush, NY 12566: Homes & Values](us-home-ny-12566-prospect-st.md) — source: <https://www.aptologia.com/us/home/ny/12566/prospect-st>
+- [Pryor Rd, Clinton, NY 13323: Homes & Values](us-home-ny-13323-pryor-rd.md) — source: <https://www.aptologia.com/us/home/ny/13323/pryor-rd>
 - [Pugh Chapel Rd, Molino, FL 32577: Homes & Values](us-home-fl-32577-pugh-chapel-rd.md) — source: <https://www.aptologia.com/us/home/fl/32577/pugh-chapel-rd>
+- [Pulaski St, Southampton, NY 11968: Homes & Values](us-home-ny-11968-pulaski-st.md) — source: <https://www.aptologia.com/us/home/ny/11968/pulaski-st>
 - [Purdue St, Staten Island, NY 10314: Homes & Values](us-home-ny-10314-purdue-st.md) — source: <https://www.aptologia.com/us/home/ny/10314/purdue-st>
 - [Puritan Dr, Shirley, NY 11967: Homes & Values](us-home-ny-11967-puritan-dr.md) — source: <https://www.aptologia.com/us/home/ny/11967/puritan-dr>
+- [Putnam Rd, Barneveld, NY 13304: Homes & Values](us-home-ny-13304-putnam-rd.md) — source: <https://www.aptologia.com/us/home/ny/13304/putnam-rd>
+- [Putnam St, Brooksville, FL 34604: Homes & Values](us-home-fl-34604-putnam-st.md) — source: <https://www.aptologia.com/us/home/fl/34604/putnam-st>
+- [Quail Hill Dr, Lakeland, FL 33810: Homes & Values](us-home-fl-33810-quail-hill-dr.md) — source: <https://www.aptologia.com/us/home/fl/33810/quail-hill-dr>
 - [Quail Ridge Dr, Callahan, FL 32011: Homes & Values](us-home-fl-32011-quail-ridge-dr.md) — source: <https://www.aptologia.com/us/home/fl/32011/quail-ridge-dr>
 - [Queens Pl, Orchard Park, NY 14127: Homes & Values](us-home-ny-14127-queens-pl.md) — source: <https://www.aptologia.com/us/home/ny/14127/queens-pl>
+- [Raff Ave, Carle Place, NY 11514: Homes & Values](us-home-ny-11514-raff-ave.md) — source: <https://www.aptologia.com/us/home/ny/11514/raff-ave>
+- [Recently Sold Homes in 32024, Lake City FL](us-home-fl-32024-sold.md) — source: <https://www.aptologia.com/us/home/fl/32024/sold>
 - [Recently Sold Homes in 32324, Chattahoochee FL](us-home-fl-32324-sold.md) — source: <https://www.aptologia.com/us/home/fl/32324/sold>
+- [Recently Sold Homes in 33330, Cooper City FL](us-home-fl-33330-sold.md) — source: <https://www.aptologia.com/us/home/fl/33330/sold>
+- [Redtail Hawk Ct, Hackettstown, NJ 07840: Homes & Values](us-home-nj-07840-redtail-hawk-ct.md) — source: <https://www.aptologia.com/us/home/nj/07840/redtail-hawk-ct>
+- [Reservoir Rd, Cassville, NY 13318: Homes & Values](us-home-ny-13318-reservoir-rd.md) — source: <https://www.aptologia.com/us/home/ny/13318/reservoir-rd>
+- [Riche Ave, Staten Island, NY 10314: Homes & Values](us-home-ny-10314-riche-ave.md) — source: <https://www.aptologia.com/us/home/ny/10314/riche-ave>
 - [Ridge Rd Ter, Butler, NJ 07405: Homes & Values](us-home-nj-07405-ridge-rd-ter.md) — source: <https://www.aptologia.com/us/home/nj/07405/ridge-rd-ter>
+- [Ridgewood Pkwy W, Denville, NJ 07834: Homes & Values](us-home-nj-07834-ridgewood-pkwy-w.md) — source: <https://www.aptologia.com/us/home/nj/07834/ridgewood-pkwy-w>
+- [Ring Neck Rd, Remsenburg, NY 11960: Homes & Values](us-home-ny-11960-ring-neck-rd.md) — source: <https://www.aptologia.com/us/home/ny/11960/ring-neck-rd>
 - [Ring Rd, Salt Point, NY 12578: Homes & Values](us-home-ny-12578-ring-rd.md) — source: <https://www.aptologia.com/us/home/ny/12578/ring-rd>
 - [River Pt Dr, Weeki Wachee, FL 34607: Homes & Values](us-home-fl-34607-river-pt-dr.md) — source: <https://www.aptologia.com/us/home/fl/34607/river-pt-dr>
+- [River Rd, Boonville, NY 13309: Homes & Values](us-home-ny-13309-river-rd.md) — source: <https://www.aptologia.com/us/home/ny/13309/river-rd>
 - [Roberts Ln, New Smyrna Beach, FL 32168: Homes & Values](us-home-fl-32168-roberts-ln.md) — source: <https://www.aptologia.com/us/home/fl/32168/roberts-ln>
+- [Rock Bridge Ln, Ellenton, FL 34222: Homes & Values](us-home-fl-34222-rock-bridge-ln.md) — source: <https://www.aptologia.com/us/home/fl/34222/rock-bridge-ln>
+- [Rockford Ave, Englewood, FL 34224: Homes & Values](us-home-fl-34224-rockford-ave.md) — source: <https://www.aptologia.com/us/home/fl/34224/rockford-ave>
+- [Rockywood Way, Niceville, FL 32578: Homes & Values](us-home-fl-32578-rockywood-way.md) — source: <https://www.aptologia.com/us/home/fl/32578/rockywood-way>
+- [Rose Ct, Shirley, NY 11967: Homes & Values](us-home-ny-11967-rose-ct.md) — source: <https://www.aptologia.com/us/home/ny/11967/rose-ct>
 - [Rose Ln, Molino, FL 32577: Homes & Values](us-home-fl-32577-rose-ln.md) — source: <https://www.aptologia.com/us/home/fl/32577/rose-ln>
 - [Route 20, Bridgewater, NY 13313: Homes & Values](us-home-ny-13313-route-20.md) — source: <https://www.aptologia.com/us/home/ny/13313/route-20>
 - [Route 206 S, Montague, NJ 07827: Homes & Values](us-home-nj-07827-route-206-s.md) — source: <https://www.aptologia.com/us/home/nj/07827/route-206-s>
 - [Royal Pointe Ln, Ormond Beach, FL 32174: Homes & Values](us-home-fl-32174-royal-pointe-ln.md) — source: <https://www.aptologia.com/us/home/fl/32174/royal-pointe-ln>
+- [Rt 8 N, Bridgewater, NY 13313: Homes & Values](us-home-ny-13313-rt-8-n.md) — source: <https://www.aptologia.com/us/home/ny/13313/rt-8-n>
 - [S 3rd St, Fernandina Beach, FL 32034: Homes & Values](us-home-fl-32034-s-3rd-st.md) — source: <https://www.aptologia.com/us/home/fl/32034/s-3rd-st>
+- [S Arbor Dr, Ormond Beach, FL 32174: Homes & Values](us-home-fl-32174-s-arbor-dr.md) — source: <https://www.aptologia.com/us/home/fl/32174/s-arbor-dr>
+- [S Cedar Ave, Niceville, FL 32578: Homes & Values](us-home-fl-32578-s-cedar-ave.md) — source: <https://www.aptologia.com/us/home/fl/32578/s-cedar-ave>
+- [S County Rd 13, Elkton, FL 32033: Homes & Values](us-home-fl-32033-s-county-rd-13.md) — source: <https://www.aptologia.com/us/home/fl/32033/s-county-rd-13>
 - [S Dewey Pl, Montauk, NY 11954: Homes & Values](us-home-ny-11954-s-dewey-pl.md) — source: <https://www.aptologia.com/us/home/ny/11954/s-dewey-pl>
+- [S Granada Plz, Englewood, FL 34223: Homes & Values](us-home-fl-34223-s-granada-plz.md) — source: <https://www.aptologia.com/us/home/fl/34223/s-granada-plz>
+- [S McCall Rd, Englewood, FL 34224: Homes & Values](us-home-fl-34224-s-mccall-rd.md) — source: <https://www.aptologia.com/us/home/fl/34224/s-mccall-rd>
 - [S Oakland Ave, Lakeland, FL 33803: Homes & Values](us-home-fl-33803-s-oakland-ave.md) — source: <https://www.aptologia.com/us/home/fl/33803/s-oakland-ave>
+- [S Paloma Pl, Tampa, FL 33609: Homes & Values](us-home-fl-33609-s-paloma-pl.md) — source: <https://www.aptologia.com/us/home/fl/33609/s-paloma-pl>
+- [S Park Ave, Titusville, FL 32796: Homes & Values](us-home-fl-32796-s-park-ave.md) — source: <https://www.aptologia.com/us/home/fl/32796/s-park-ave>
+- [S St Andrews Cv, Niceville, FL 32578: Homes & Values](us-home-fl-32578-s-st-andrews-cv.md) — source: <https://www.aptologia.com/us/home/fl/32578/s-st-andrews-cv>
 - [S Stonebrook Cir, Cooper City, FL 33330: Homes & Values](us-home-fl-33330-s-stonebrook-cir.md) — source: <https://www.aptologia.com/us/home/fl/33330/s-stonebrook-cir>
+- [S Summerwind Cir, Crawfordville, FL 32327: Homes & Values](us-home-fl-32327-s-summerwind-cir.md) — source: <https://www.aptologia.com/us/home/fl/32327/s-summerwind-cir>
+- [S Walker Dr, New Smyrna Beach, FL 32168: Homes & Values](us-home-fl-32168-s-walker-dr.md) — source: <https://www.aptologia.com/us/home/fl/32168/s-walker-dr>
+- [SE Arabian Rd, Branford, FL 32008: Homes & Values](us-home-fl-32008-se-arabian-rd.md) — source: <https://www.aptologia.com/us/home/fl/32008/se-arabian-rd>
+- [SE Arapahoe Ln, Lake City, FL 32025: Homes & Values](us-home-fl-32025-se-arapahoe-ln.md) — source: <https://www.aptologia.com/us/home/fl/32025/se-arapahoe-ln>
+- [SE Atkinson Gln, Lake City, FL 32025: Homes & Values](us-home-fl-32025-se-atkinson-gln.md) — source: <https://www.aptologia.com/us/home/fl/32025/se-atkinson-gln>
 - [SE Burns Dr, Lake City, FL 32025: Homes & Values](us-home-fl-32025-se-burns-dr.md) — source: <https://www.aptologia.com/us/home/fl/32025/se-burns-dr>
+- [SE Carob Gln, Lake City, FL 32025: Homes & Values](us-home-fl-32025-se-carob-gln.md) — source: <https://www.aptologia.com/us/home/fl/32025/se-carob-gln>
 - [SE Della Williams Gln, Lake City, FL 32025: Homes & Values](us-home-fl-32025-se-della-williams-gln.md) — source: <https://www.aptologia.com/us/home/fl/32025/se-della-williams-gln>
 - [SE Doug Moore Dr, Lake City, FL 32025: Homes & Values](us-home-fl-32025-se-doug-moore-dr.md) — source: <https://www.aptologia.com/us/home/fl/32025/se-doug-moore-dr>
+- [SE Ebenezer Rd, Lake City, FL 32025: Homes & Values](us-home-fl-32025-se-ebenezer-rd.md) — source: <https://www.aptologia.com/us/home/fl/32025/se-ebenezer-rd>
 - [SE Riverside East Dr, Branford, FL 32008: Homes & Values](us-home-fl-32008-se-riverside-east-dr.md) — source: <https://www.aptologia.com/us/home/fl/32008/se-riverside-east-dr>
+- [SE Vale Ct, Lake City, FL 32025: Homes & Values](us-home-fl-32025-se-vale-ct.md) — source: <https://www.aptologia.com/us/home/fl/32025/se-vale-ct>
+- [SW 103rd Pl, Miami-Dade, FL 33173: Homes & Values](us-home-fl-33173-sw-103rd-pl.md) — source: <https://www.aptologia.com/us/home/fl/33173/sw-103rd-pl>
+- [SW 109th Ave, Miami-Dade, FL 33173: Homes & Values](us-home-fl-33173-sw-109th-ave.md) — source: <https://www.aptologia.com/us/home/fl/33173/sw-109th-ave>
 - [SW 113th Path, Miami-Dade, FL 33170: Homes & Values](us-home-fl-33170-sw-113th-path.md) — source: <https://www.aptologia.com/us/home/fl/33170/sw-113th-path>
+- [SW 114th Pl, Miami-Dade, FL 33170: Homes & Values](us-home-fl-33170-sw-114th-pl.md) — source: <https://www.aptologia.com/us/home/fl/33170/sw-114th-pl>
+- [SW 139th Ter, Cooper City, FL 33330: Homes & Values](us-home-fl-33330-sw-139th-ter.md) — source: <https://www.aptologia.com/us/home/fl/33330/sw-139th-ter>
+- [SW 172nd Ave, Weston, FL 33331: Homes & Values](us-home-fl-33331-sw-172nd-ave.md) — source: <https://www.aptologia.com/us/home/fl/33331/sw-172nd-ave>
+- [SW 182nd Ave, Miami-Dade, FL 33170: Homes & Values](us-home-fl-33170-sw-182nd-ave.md) — source: <https://www.aptologia.com/us/home/fl/33170/sw-182nd-ave>
+- [SW 32nd St, Cooper City, FL 33330: Homes & Values](us-home-fl-33330-sw-32nd-st.md) — source: <https://www.aptologia.com/us/home/fl/33330/sw-32nd-st>
+- [SW 39th St, Cooper City, FL 33330: Homes & Values](us-home-fl-33330-sw-39th-st.md) — source: <https://www.aptologia.com/us/home/fl/33330/sw-39th-st>
+- [SW 39th St, Weston, FL 33331: Homes & Values](us-home-fl-33331-sw-39th-st.md) — source: <https://www.aptologia.com/us/home/fl/33331/sw-39th-st>
 - [SW 42nd St, Cooper City, FL 33330: Homes & Values](us-home-fl-33330-sw-42nd-st.md) — source: <https://www.aptologia.com/us/home/fl/33330/sw-42nd-st>
+- [SW 66th St, Miami-Dade, FL 33173: Homes & Values](us-home-fl-33173-sw-66th-st.md) — source: <https://www.aptologia.com/us/home/fl/33173/sw-66th-st>
+- [SW 68th Ter, Miami-Dade, FL 33173: Homes & Values](us-home-fl-33173-sw-68th-ter.md) — source: <https://www.aptologia.com/us/home/fl/33173/sw-68th-ter>
 - [SW 83rd Ter, Miami-Dade, FL 33173: Homes & Values](us-home-fl-33173-sw-83rd-ter.md) — source: <https://www.aptologia.com/us/home/fl/33173/sw-83rd-ter>
+- [SW 91st Ct, Miami-Dade, FL 33173: Homes & Values](us-home-fl-33173-sw-91st-ct.md) — source: <https://www.aptologia.com/us/home/fl/33173/sw-91st-ct>
+- [SW 96th Pl, Miami-Dade, FL 33173: Homes & Values](us-home-fl-33173-sw-96th-pl.md) — source: <https://www.aptologia.com/us/home/fl/33173/sw-96th-pl>
 - [SW Alamo Dr, Lake City, FL 32025: Homes & Values](us-home-fl-32025-sw-alamo-dr.md) — source: <https://www.aptologia.com/us/home/fl/32025/sw-alamo-dr>
+- [SW Alfalfa Ave, Lake City, FL 32024: Homes & Values](us-home-fl-32024-sw-alfalfa-ave.md) — source: <https://www.aptologia.com/us/home/fl/32024/sw-alfalfa-ave>
+- [SW Aviation Dr, Lake City, FL 32025: Homes & Values](us-home-fl-32025-sw-aviation-dr.md) — source: <https://www.aptologia.com/us/home/fl/32025/sw-aviation-dr>
 - [SW Colony Gln, Lake City, FL 32024: Homes & Values](us-home-fl-32024-sw-colony-gln.md) — source: <https://www.aptologia.com/us/home/fl/32024/sw-colony-gln>
 - [SW Dean Ct, Lake City, FL 32024: Homes & Values](us-home-fl-32024-sw-dean-ct.md) — source: <https://www.aptologia.com/us/home/fl/32024/sw-dean-ct>
+- [SW Flamingo Dr, Bristol, FL 32321: Homes & Values](us-home-fl-32321-sw-flamingo-dr.md) — source: <https://www.aptologia.com/us/home/fl/32321/sw-flamingo-dr>
+- [SW Grizzly Way, Lake City, FL 32024: Homes & Values](us-home-fl-32024-sw-grizzly-way.md) — source: <https://www.aptologia.com/us/home/fl/32024/sw-grizzly-way>
+- [SW High St, Lake City, FL 32025: Homes & Values](us-home-fl-32025-sw-high-st.md) — source: <https://www.aptologia.com/us/home/fl/32025/sw-high-st>
+- [SW Larkins St, Bristol, FL 32321: Homes & Values](us-home-fl-32321-sw-larkins-st.md) — source: <https://www.aptologia.com/us/home/fl/32321/sw-larkins-st>
 - [SW Magical Ter, Lake City, FL 32024: Homes & Values](us-home-fl-32024-sw-magical-ter.md) — source: <https://www.aptologia.com/us/home/fl/32024/sw-magical-ter>
+- [SW Marion Mann Ter, Lake City, FL 32024: Homes & Values](us-home-fl-32024-sw-marion-mann-ter.md) — source: <https://www.aptologia.com/us/home/fl/32024/sw-marion-mann-ter>
+- [SW McGriff Ln, Lake City, FL 32024: Homes & Values](us-home-fl-32024-sw-mcgriff-ln.md) — source: <https://www.aptologia.com/us/home/fl/32024/sw-mcgriff-ln>
+- [SW Precision Loop, Lake City, FL 32024: Homes & Values](us-home-fl-32024-sw-precision-loop.md) — source: <https://www.aptologia.com/us/home/fl/32024/sw-precision-loop>
 - [SW Rizzo Gln, Lake City, FL 32024: Homes & Values](us-home-fl-32024-sw-rizzo-gln.md) — source: <https://www.aptologia.com/us/home/fl/32024/sw-rizzo-gln>
 - [SW Royal Ct, Lake City, FL 32024: Homes & Values](us-home-fl-32024-sw-royal-ct.md) — source: <https://www.aptologia.com/us/home/fl/32024/sw-royal-ct>
+- [SW Sherri Cir, Lake City, FL 32024: Homes & Values](us-home-fl-32024-sw-sherri-cir.md) — source: <https://www.aptologia.com/us/home/fl/32024/sw-sherri-cir>
 - [SW Sisters Welcome Rd, Lake City, FL 32025: Homes & Values](us-home-fl-32025-sw-sisters-welcome-rd.md) — source: <https://www.aptologia.com/us/home/fl/32025/sw-sisters-welcome-rd>
+- [Sage Forest Ln, Pace, FL 32571: Homes & Values](us-home-fl-32571-sage-forest-ln.md) — source: <https://www.aptologia.com/us/home/fl/32571/sage-forest-ln>
+- [Saint Paul Rd, Red Hook, NY 12571: Homes & Values](us-home-ny-12571-saint-paul-rd.md) — source: <https://www.aptologia.com/us/home/ny/12571/saint-paul-rd>
+- [Salmon Run, Altmar, NY 13302: Homes & Values](us-home-ny-13302-salmon-run.md) — source: <https://www.aptologia.com/us/home/ny/13302/salmon-run>
+- [San Bernandino Ave, Englewood, FL 34224: Homes & Values](us-home-fl-34224-san-bernandino-ave.md) — source: <https://www.aptologia.com/us/home/fl/34224/san-bernandino-ave>
 - [Sandy Key Ct, Ocoee, FL 34761: Homes & Values](us-home-fl-34761-sandy-key-ct.md) — source: <https://www.aptologia.com/us/home/fl/34761/sandy-key-ct>
+- [Sandy Ln, Englewood, FL 34224: Homes & Values](us-home-fl-34224-sandy-ln.md) — source: <https://www.aptologia.com/us/home/fl/34224/sandy-ln>
 - [Satsuma Rd, Niceville, FL 32578: Homes & Values](us-home-fl-32578-satsuma-rd.md) — source: <https://www.aptologia.com/us/home/fl/32578/satsuma-rd>
+- [Saturn St, Merritt Island, FL 32953: Homes & Values](us-home-fl-32953-saturn-st.md) — source: <https://www.aptologia.com/us/home/fl/32953/saturn-st>
+- [Savage Rd, Denville, NJ 07834: Homes & Values](us-home-nj-07834-savage-rd.md) — source: <https://www.aptologia.com/us/home/nj/07834/savage-rd>
+- [Sawyer Ave, Merritt Island, FL 32953: Homes & Values](us-home-fl-32953-sawyer-ave.md) — source: <https://www.aptologia.com/us/home/fl/32953/sawyer-ave>
 - [Saxon Palm Ct, New Smyrna Beach, FL 32169: Homes & Values](us-home-fl-32169-saxon-palm-ct.md) — source: <https://www.aptologia.com/us/home/fl/32169/saxon-palm-ct>
+- [Scarborough Ct, Budd Lake, NJ 07828: Homes & Values](us-home-nj-07828-scarborough-ct.md) — source: <https://www.aptologia.com/us/home/nj/07828/scarborough-ct>
 - [Scenic View Bnd, Lakeland, FL 33810: Homes & Values](us-home-fl-33810-scenic-view-bnd.md) — source: <https://www.aptologia.com/us/home/fl/33810/scenic-view-bnd>
+- [Schuele Dr, Wappingers Falls, NY 12590: Homes & Values](us-home-ny-12590-schuele-dr.md) — source: <https://www.aptologia.com/us/home/ny/12590/schuele-dr>
+- [Schultz Hill Rd, Rhinebeck, NY 12572: Homes & Values](us-home-ny-12572-schultz-hill-rd.md) — source: <https://www.aptologia.com/us/home/ny/12572/schultz-hill-rd>
+- [Scooby Rd, Brooksville, FL 34604: Homes & Values](us-home-fl-34604-scooby-rd.md) — source: <https://www.aptologia.com/us/home/fl/34604/scooby-rd>
 - [Sea Coast Ln, Port Washington, NY 11050: Homes & Values](us-home-ny-11050-sea-coast-ln.md) — source: <https://www.aptologia.com/us/home/ny/11050/sea-coast-ln>
 - [Sea Grove Ln, Fernandina Beach, FL 32034: Homes & Values](us-home-fl-32034-sea-grove-ln.md) — source: <https://www.aptologia.com/us/home/fl/32034/sea-grove-ln>
+- [Seaford Rd, Mastic Beach, NY 11951: Homes & Values](us-home-ny-11951-seaford-rd.md) — source: <https://www.aptologia.com/us/home/ny/11951/seaford-rd>
+- [Seagrape Dr, Winter Park, FL 32792: Homes & Values](us-home-fl-32792-seagrape-dr.md) — source: <https://www.aptologia.com/us/home/fl/32792/seagrape-dr>
+- [Seidel St, Brooksville, FL 34602: Homes & Values](us-home-fl-34602-seidel-st.md) — source: <https://www.aptologia.com/us/home/fl/34602/seidel-st>
 - [Seward Pl, Staten Island, NY 10314: Homes & Values](us-home-ny-10314-seward-pl.md) — source: <https://www.aptologia.com/us/home/ny/10314/seward-pl>
+- [Shawnee Rd, North Tonawanda, NY 14120: Homes & Values](us-home-ny-14120-shawnee-rd.md) — source: <https://www.aptologia.com/us/home/ny/14120/shawnee-rd>
+- [Shenandoah Pl, Milton, FL 32583: Homes & Values](us-home-fl-32583-shenandoah-pl.md) — source: <https://www.aptologia.com/us/home/fl/32583/shenandoah-pl>
+- [Sherwood Ln, Cedarhurst, NY 11516: Homes & Values](us-home-ny-11516-sherwood-ln.md) — source: <https://www.aptologia.com/us/home/ny/11516/sherwood-ln>
+- [Shire Ridge Ct, Walden, NY 12586: Homes & Values](us-home-ny-12586-shire-ridge-ct.md) — source: <https://www.aptologia.com/us/home/ny/12586/shire-ridge-ct>
+- [Shore Dr, Merritt Island, FL 32952: Homes & Values](us-home-fl-32952-shore-dr.md) — source: <https://www.aptologia.com/us/home/fl/32952/shore-dr>
+- [Siebrecht Rd, Pleasant Valley, NY 12569: Homes & Values](us-home-ny-12569-siebrecht-rd.md) — source: <https://www.aptologia.com/us/home/ny/12569/siebrecht-rd>
+- [Sikes Cow Pen Rd, Brooksville, FL 34601: Homes & Values](us-home-fl-34601-sikes-cow-pen-rd.md) — source: <https://www.aptologia.com/us/home/fl/34601/sikes-cow-pen-rd>
 - [Silhouette Ct, Weeki Wachee, FL 34607: Homes & Values](us-home-fl-34607-silhouette-ct.md) — source: <https://www.aptologia.com/us/home/fl/34607/silhouette-ct>
+- [Simons Dr, Walden, NY 12586: Homes & Values](us-home-ny-12586-simons-dr.md) — source: <https://www.aptologia.com/us/home/ny/12586/simons-dr>
+- [Sioux Trl, Milton, FL 32583: Homes & Values](us-home-fl-32583-sioux-trl.md) — source: <https://www.aptologia.com/us/home/fl/32583/sioux-trl>
+- [Sleepy Hollow Rd, Shelter Island, NY 11964: Homes & Values](us-home-ny-11964-sleepy-hollow-rd.md) — source: <https://www.aptologia.com/us/home/ny/11964/sleepy-hollow-rd>
 - [Smith St, Pine Plains, NY 12567: Homes & Values](us-home-ny-12567-smith-st.md) — source: <https://www.aptologia.com/us/home/ny/12567/smith-st>
+- [Snowbell Pl, New Smyrna Beach, FL 32168: Homes & Values](us-home-fl-32168-snowbell-pl.md) — source: <https://www.aptologia.com/us/home/fl/32168/snowbell-pl>
+- [Snowden Dr, Walden, NY 12586: Homes & Values](us-home-ny-12586-snowden-dr.md) — source: <https://www.aptologia.com/us/home/ny/12586/snowden-dr>
+- [Solano Creek Rd, Elkton, FL 32033: Homes & Values](us-home-fl-32033-solano-creek-rd.md) — source: <https://www.aptologia.com/us/home/fl/32033/solano-creek-rd>
 - [Somerset Dr, Rockledge, FL 32955: Homes & Values](us-home-fl-32955-somerset-dr.md) — source: <https://www.aptologia.com/us/home/fl/32955/somerset-dr>
+- [Somerville Dr, Rockledge, FL 32955: Homes & Values](us-home-fl-32955-somerville-dr.md) — source: <https://www.aptologia.com/us/home/fl/32955/somerville-dr>
+- [Sonada Ct, Sarasota, FL 34231: Homes & Values](us-home-fl-34231-sonada-ct.md) — source: <https://www.aptologia.com/us/home/fl/34231/sonada-ct>
 - [Sorrel Dr, Shirley, NY 11967: Homes & Values](us-home-ny-11967-sorrel-dr.md) — source: <https://www.aptologia.com/us/home/ny/11967/sorrel-dr>
+- [South St, New Smyrna Beach, FL 32168: Homes & Values](us-home-fl-32168-south-st.md) — source: <https://www.aptologia.com/us/home/fl/32168/south-st>
+- [Southampton Dr, Rochester, NY 14616: Homes & Values](us-home-ny-14616-southampton-dr.md) — source: <https://www.aptologia.com/us/home/ny/14616/southampton-dr>
 - [Spencer Dr, Red Hook, NY 12571: Homes & Values](us-home-ny-12571-spencer-dr.md) — source: <https://www.aptologia.com/us/home/ny/12571/spencer-dr>
 - [Spicenut Ct, Ocoee, FL 34761: Homes & Values](us-home-fl-34761-spicenut-ct.md) — source: <https://www.aptologia.com/us/home/fl/34761/spicenut-ct>
+- [Spook Hill Rd, Wappingers Falls, NY 12590: Homes & Values](us-home-ny-12590-spook-hill-rd.md) — source: <https://www.aptologia.com/us/home/ny/12590/spook-hill-rd>
+- [Springfield Dr, Ocoee, FL 34761: Homes & Values](us-home-fl-34761-springfield-dr.md) — source: <https://www.aptologia.com/us/home/fl/34761/springfield-dr>
+- [Springhill Rd, Shalimar, FL 32579: Homes & Values](us-home-fl-32579-springhill-rd.md) — source: <https://www.aptologia.com/us/home/fl/32579/springhill-rd>
 - [Spruce St, Englewood, FL 34223: Homes & Values](us-home-fl-34223-spruce-st.md) — source: <https://www.aptologia.com/us/home/fl/34223/spruce-st>
 - [Spy Glass Ln, Staatsburg, NY 12580: Homes & Values](us-home-ny-12580-spy-glass-ln.md) — source: <https://www.aptologia.com/us/home/ny/12580/spy-glass-ln>
+- [St Florent Ct, Punta Gorda, FL 33950: Homes & Values](us-home-fl-33950-st-florent-ct.md) — source: <https://www.aptologia.com/us/home/fl/33950/st-florent-ct>
 - [Staghorn Ln, Fernandina Beach, FL 32034: Homes & Values](us-home-fl-32034-staghorn-ln.md) — source: <https://www.aptologia.com/us/home/fl/32034/staghorn-ln>
 - [Stairway Ln, Saint Cloud, FL 34769: Homes & Values](us-home-fl-34769-stairway-ln.md) — source: <https://www.aptologia.com/us/home/fl/34769/stairway-ln>
+- [Stalie Ct, Staten Island, NY 10309: Homes & Values](us-home-ny-10309-stalie-ct.md) — source: <https://www.aptologia.com/us/home/ny/10309/stalie-ct>
 - [Starling Dr, Sarasota, FL 34231: Homes & Values](us-home-fl-34231-starling-dr.md) — source: <https://www.aptologia.com/us/home/fl/34231/starling-dr>
+- [Stearns Rd, North Collins, NY 14111: Homes & Values](us-home-ny-14111-stearns-rd.md) — source: <https://www.aptologia.com/us/home/ny/14111/stearns-rd>
 - [Sterthaus Dr, Ormond Beach, FL 32174: Homes & Values](us-home-fl-32174-sterthaus-dr.md) — source: <https://www.aptologia.com/us/home/fl/32174/sterthaus-dr>
+- [Stirrup Trl, Pawling, NY 12564: Homes & Values](us-home-ny-12564-stirrup-trl.md) — source: <https://www.aptologia.com/us/home/ny/12564/stirrup-trl>
+- [Stock Ave, Rockledge, FL 32955: Homes & Values](us-home-fl-32955-stock-ave.md) — source: <https://www.aptologia.com/us/home/fl/32955/stock-ave>
+- [Stockton Rd, Port Charlotte, FL 33953: Homes & Values](us-home-fl-33953-stockton-rd.md) — source: <https://www.aptologia.com/us/home/fl/33953/stockton-rd>
+- [Stokes Farm Rd, Franklin Lakes, NJ 07417: Homes & Values](us-home-nj-07417-stokes-farm-rd.md) — source: <https://www.aptologia.com/us/home/nj/07417/stokes-farm-rd>
 - [Stonehurst Way, Tallahassee, FL 32312: Homes & Values](us-home-fl-32312-stonehurst-way.md) — source: <https://www.aptologia.com/us/home/fl/32312/stonehurst-way>
 - [Stonewald Rd, Budd Lake, NJ 07828: Homes & Values](us-home-nj-07828-stonewald-rd.md) — source: <https://www.aptologia.com/us/home/nj/07828/stonewald-rd>
+- [Stony Acres Trl, Salisbury Mills, NY 12577: Homes & Values](us-home-ny-12577-stony-acres-trl.md) — source: <https://www.aptologia.com/us/home/ny/12577/stony-acres-trl>
 - [Stonybrook Dr, Rochester, NY 14618: Homes & Values](us-home-ny-14618-stonybrook-dr.md) — source: <https://www.aptologia.com/us/home/ny/14618/stonybrook-dr>
+- [Strader Ave, Port Charlotte, FL 33953: Homes & Values](us-home-fl-33953-strader-ave.md) — source: <https://www.aptologia.com/us/home/fl/33953/strader-ave>
+- [Strawberry Hill Rd, Pawling, NY 12564: Homes & Values](us-home-ny-12564-strawberry-hill-rd.md) — source: <https://www.aptologia.com/us/home/ny/12564/strawberry-hill-rd>
+- [Struthers Ln, The Villages, FL 34762: Homes & Values](us-home-fl-34762-struthers-ln.md) — source: <https://www.aptologia.com/us/home/fl/34762/struthers-ln>
+- [Sumac St, Port Charlotte, FL 33948: Homes & Values](us-home-fl-33948-sumac-st.md) — source: <https://www.aptologia.com/us/home/fl/33948/sumac-st>
+- [Summer Ln, Pine Bush, NY 12566: Homes & Values](us-home-ny-12566-summer-ln.md) — source: <https://www.aptologia.com/us/home/ny/12566/summer-ln>
+- [Summer St, Milton, FL 32583: Homes & Values](us-home-fl-32583-summer-st.md) — source: <https://www.aptologia.com/us/home/fl/32583/summer-st>
+- [Summerset Dr, Wallkill, NY 12589: Homes & Values](us-home-ny-12589-summerset-dr.md) — source: <https://www.aptologia.com/us/home/ny/12589/summerset-dr>
 - [Sunrise Dr, Pace, FL 32571: Homes & Values](us-home-fl-32571-sunrise-dr.md) — source: <https://www.aptologia.com/us/home/fl/32571/sunrise-dr>
+- [Sunset View Ln, Molino, FL 32577: Homes & Values](us-home-fl-32577-sunset-view-ln.md) — source: <https://www.aptologia.com/us/home/fl/32577/sunset-view-ln>
+- [Suwannee Rd, Weeki Wachee, FL 34607: Homes & Values](us-home-fl-34607-suwannee-rd.md) — source: <https://www.aptologia.com/us/home/fl/34607/suwannee-rd>
+- [Swiss Pointe Ln, Rockledge, FL 32955: Homes & Values](us-home-fl-32955-swiss-pointe-ln.md) — source: <https://www.aptologia.com/us/home/fl/32955/swiss-pointe-ln>
+- [Sycamore Ln, Hewitt, NJ 07421: Homes & Values](us-home-nj-07421-sycamore-ln.md) — source: <https://www.aptologia.com/us/home/nj/07421/sycamore-ln>
+- [Sylvia Ln, Rochester, NY 14617: Homes & Values](us-home-ny-14617-sylvia-ln.md) — source: <https://www.aptologia.com/us/home/ny/14617/sylvia-ln>
+- [Tabor St, Punta Gorda, FL 33950: Homes & Values](us-home-fl-33950-tabor-st.md) — source: <https://www.aptologia.com/us/home/fl/33950/tabor-st>
+- [Tafflinger Rd, Crawfordville, FL 32327: Homes & Values](us-home-fl-32327-tafflinger-rd.md) — source: <https://www.aptologia.com/us/home/fl/32327/tafflinger-rd>
+- [Taormina St, Lake Worth, FL 33467: Homes & Values](us-home-fl-33467-taormina-st.md) — source: <https://www.aptologia.com/us/home/fl/33467/taormina-st>
+- [Tarpon Way, Englewood, FL 34224: Homes & Values](us-home-fl-34224-tarpon-way.md) — source: <https://www.aptologia.com/us/home/fl/34224/tarpon-way>
+- [Tarpon, Punta Gorda, FL 33950: Homes & Values](us-home-fl-33950-tarpon.md) — source: <https://www.aptologia.com/us/home/fl/33950/tarpon>
+- [Tea Cup St, Cold Brook, NY 13324: Homes & Values](us-home-ny-13324-tea-cup-st.md) — source: <https://www.aptologia.com/us/home/ny/13324/tea-cup-st>
+- [Teaberry Ln, Sebastian, FL 32958: Homes & Values](us-home-fl-32958-teaberry-ln.md) — source: <https://www.aptologia.com/us/home/fl/32958/teaberry-ln>
+- [Teakwood Rd, Lake Worth, FL 33467: Homes & Values](us-home-fl-33467-teakwood-rd.md) — source: <https://www.aptologia.com/us/home/fl/33467/teakwood-rd>
+- [Thompson Corners Rd, Camden, NY 13316: Homes & Values](us-home-ny-13316-thompson-corners-rd.md) — source: <https://www.aptologia.com/us/home/ny/13316/thompson-corners-rd>
+- [Thomson Ave, Long Island City, NY 11101: Homes & Values](us-home-ny-11101-thomson-ave.md) — source: <https://www.aptologia.com/us/home/ny/11101/thomson-ave>
+- [Timber Lodge Ln, Spring Hill, FL 34606: Homes & Values](us-home-fl-34606-timber-lodge-ln.md) — source: <https://www.aptologia.com/us/home/fl/34606/timber-lodge-ln>
 - [Timberlake Rd N, Lakeland, FL 33810: Homes & Values](us-home-fl-33810-timberlake-rd-n.md) — source: <https://www.aptologia.com/us/home/fl/33810/timberlake-rd-n>
 - [Timberline Rd, Budd Lake, NJ 07828: Homes & Values](us-home-nj-07828-timberline-rd.md) — source: <https://www.aptologia.com/us/home/nj/07828/timberline-rd>
+- [Tipton Ln, Spring Hill, FL 34606: Homes & Values](us-home-fl-34606-tipton-ln.md) — source: <https://www.aptologia.com/us/home/fl/34606/tipton-ln>
 - [Tivoli Rd, Patterson, NY 12563: Homes & Values](us-home-ny-12563-tivoli-rd.md) — source: <https://www.aptologia.com/us/home/ny/12563/tivoli-rd>
+- [Tomoka Ridge Way, Ormond Beach, FL 32174: Homes & Values](us-home-fl-32174-tomoka-ridge-way.md) — source: <https://www.aptologia.com/us/home/fl/32174/tomoka-ridge-way>
 - [Tompkins Ct, Staten Island, NY 10310: Homes & Values](us-home-ny-10310-tompkins-ct.md) — source: <https://www.aptologia.com/us/home/ny/10310/tompkins-ct>
 - [Totem Trl, Tallahassee, FL 32317: Homes & Values](us-home-fl-32317-totem-trl.md) — source: <https://www.aptologia.com/us/home/fl/32317/totem-trl>
+- [Town Line Rd, Sag Harbor, NY 11963: Homes & Values](us-home-ny-11963-town-line-rd.md) — source: <https://www.aptologia.com/us/home/ny/11963/town-line-rd>
 - [Townline Rd, North Tonawanda, NY 14120: Homes & Values](us-home-ny-14120-townline-rd.md) — source: <https://www.aptologia.com/us/home/ny/14120/townline-rd>
+- [Townsend Blvd, Brooksville, FL 34601: Homes & Values](us-home-fl-34601-townsend-blvd.md) — source: <https://www.aptologia.com/us/home/fl/34601/townsend-blvd>
+- [Tripoli Blvd, Punta Gorda, FL 33950: Homes & Values](us-home-fl-33950-tripoli-blvd.md) — source: <https://www.aptologia.com/us/home/fl/33950/tripoli-blvd>
+- [Tunison Ln, Sebastian, FL 32958: Homes & Values](us-home-fl-32958-tunison-ln.md) — source: <https://www.aptologia.com/us/home/fl/32958/tunison-ln>
+- [Turnbull Bay Rd, New Smyrna Beach, FL 32168: Homes & Values](us-home-fl-32168-turnbull-bay-rd.md) — source: <https://www.aptologia.com/us/home/fl/32168/turnbull-bay-rd>
+- [Turnpike Blvd, Middle Island, NY 11953: Homes & Values](us-home-ny-11953-turnpike-blvd.md) — source: <https://www.aptologia.com/us/home/ny/11953/turnpike-blvd>
+- [Tuscany Dr, Wappingers Falls, NY 12590: Homes & Values](us-home-ny-12590-tuscany-dr.md) — source: <https://www.aptologia.com/us/home/ny/12590/tuscany-dr>
+- [Twin Cedar Dr, Milton, FL 32583: Homes & Values](us-home-fl-32583-twin-cedar-dr.md) — source: <https://www.aptologia.com/us/home/fl/32583/twin-cedar-dr>
 - [Uhl Ln, Orient, NY 11957: Homes & Values](us-home-ny-11957-uhl-ln.md) — source: <https://www.aptologia.com/us/home/ny/11957/uhl-ln>
+- [Underhill Dr, Orlando, FL 32803: Homes & Values](us-home-fl-32803-underhill-dr.md) — source: <https://www.aptologia.com/us/home/fl/32803/underhill-dr>
+- [University Dr, Clark Mills, NY 13321: Homes & Values](us-home-ny-13321-university-dr.md) — source: <https://www.aptologia.com/us/home/ny/13321/university-dr>
+- [Upper Beechwood Ave, Sarasota, FL 34231: Homes & Values](us-home-fl-34231-upper-beechwood-ave.md) — source: <https://www.aptologia.com/us/home/fl/34231/upper-beechwood-ave>
 - [Usher St, Spring Hill, FL 34608: Homes & Values](us-home-fl-34608-usher-st.md) — source: <https://www.aptologia.com/us/home/fl/34608/usher-st>
 - [Vaca Key Way, Lake Worth, FL 33467: Homes & Values](us-home-fl-33467-vaca-key-way.md) — source: <https://www.aptologia.com/us/home/fl/33467/vaca-key-way>
+- [Valencia St W, Lakeland, FL 33805: Homes & Values](us-home-fl-33805-valencia-st-w.md) — source: <https://www.aptologia.com/us/home/fl/33805/valencia-st-w>
+- [Van Dam St, Long Island City, NY 11101: Homes & Values](us-home-ny-11101-van-dam-st.md) — source: <https://www.aptologia.com/us/home/ny/11101/van-dam-st>
+- [Vassar St, Garden City, NY 11530: Homes & Values](us-home-ny-11530-vassar-st.md) — source: <https://www.aptologia.com/us/home/ny/11530/vassar-st>
+- [Venetian Way, Winter Park, FL 32789: Homes & Values](us-home-fl-32789-venetian-way.md) — source: <https://www.aptologia.com/us/home/fl/32789/venetian-way>
+- [Via Paloma Dr, Punta Gorda, FL 33950: Homes & Values](us-home-fl-33950-via-paloma-dr.md) — source: <https://www.aptologia.com/us/home/fl/33950/via-paloma-dr>
+- [Via Santiago Ct, Spring Hill, FL 34608: Homes & Values](us-home-fl-34608-via-santiago-ct.md) — source: <https://www.aptologia.com/us/home/fl/34608/via-santiago-ct>
 - [Vineyard Ct, Tivoli, NY 12583: Homes & Values](us-home-ny-12583-vineyard-ct.md) — source: <https://www.aptologia.com/us/home/ny/12583/vineyard-ct>
 - [Vista Landings Ct, Port Charlotte, FL 33953: Homes & Values](us-home-fl-33953-vista-landings-ct.md) — source: <https://www.aptologia.com/us/home/fl/33953/vista-landings-ct>
+- [Voss Ave, East Rockaway, NY 11518: Homes & Values](us-home-ny-11518-voss-ave.md) — source: <https://www.aptologia.com/us/home/ny/11518/voss-ave>
+- [W Beach Pl, Tampa, FL 33606: Homes & Values](us-home-fl-33606-w-beach-pl.md) — source: <https://www.aptologia.com/us/home/fl/33606/w-beach-pl>
+- [W Castlewood Ln, New Smyrna Beach, FL 32168: Homes & Values](us-home-fl-32168-w-castlewood-ln.md) — source: <https://www.aptologia.com/us/home/fl/32168/w-castlewood-ln>
 - [W Lemon St, Tampa, FL 33606: Homes & Values](us-home-fl-33606-w-lemon-st.md) — source: <https://www.aptologia.com/us/home/fl/33606/w-lemon-st>
+- [W Lindenwood Cir, Ormond Beach, FL 32174: Homes & Values](us-home-fl-32174-w-lindenwood-cir.md) — source: <https://www.aptologia.com/us/home/fl/32174/w-lindenwood-cir>
 - [W Marion St, Chattahoochee, FL 32324: Homes & Values](us-home-fl-32324-w-marion-st.md) — source: <https://www.aptologia.com/us/home/fl/32324/w-marion-st>
+- [W Rockwood Way, Winter Park, FL 32789: Homes & Values](us-home-fl-32789-w-rockwood-way.md) — source: <https://www.aptologia.com/us/home/fl/32789/w-rockwood-way>
 - [W Valley Brook Rd, Califon, NJ 07830: Homes & Values](us-home-nj-07830-w-valley-brook-rd.md) — source: <https://www.aptologia.com/us/home/nj/07830/w-valley-brook-rd>
 - [Wagon Wheel Rd, Montague, NJ 07827: Homes & Values](us-home-nj-07827-wagon-wheel-rd.md) — source: <https://www.aptologia.com/us/home/nj/07827/wagon-wheel-rd>
 - [Wakefield Ter, Titusville, FL 32796: Homes & Values](us-home-fl-32796-wakefield-ter.md) — source: <https://www.aptologia.com/us/home/fl/32796/wakefield-ter>
 - [Wantage Ave, Branchville, NJ 07826: Homes & Values](us-home-nj-07826-wantage-ave.md) — source: <https://www.aptologia.com/us/home/nj/07826/wantage-ave>
+- [Washington St, Middleport, NY 14105: Homes & Values](us-home-ny-14105-washington-st.md) — source: <https://www.aptologia.com/us/home/ny/14105/washington-st>
+- [Water St, Ellenton, FL 34222: Homes & Values](us-home-fl-34222-water-st.md) — source: <https://www.aptologia.com/us/home/fl/34222/water-st>
+- [Wax Myrtle Ct, Port Charlotte, FL 33953: Homes & Values](us-home-fl-33953-wax-myrtle-ct.md) — source: <https://www.aptologia.com/us/home/fl/33953/wax-myrtle-ct>
+- [Wedgewood Ter, Syracuse, NY 13214: Homes & Values](us-home-ny-13214-wedgewood-ter.md) — source: <https://www.aptologia.com/us/home/ny/13214/wedgewood-ter>
 - [West 1st St, Brooklyn, NY 11204: Homes & Values](us-home-ny-11204-west-1st-st.md) — source: <https://www.aptologia.com/us/home/ny/11204/west-1st-st>
+- [West 4th St, Freeport, NY 11520: Homes & Values](us-home-ny-11520-west-4th-st.md) — source: <https://www.aptologia.com/us/home/ny/11520/west-4th-st>
 - [West Pine St, Lanark, FL 32323: Homes & Values](us-home-fl-32323-west-pine-st.md) — source: <https://www.aptologia.com/us/home/fl/32323/west-pine-st>
+- [West Virginia Dr, Titusville, FL 32796: Homes & Values](us-home-fl-32796-west-virginia-dr.md) — source: <https://www.aptologia.com/us/home/fl/32796/west-virginia-dr>
+- [Westland Ave, Rochester, NY 14618: Homes & Values](us-home-ny-14618-westland-ave.md) — source: <https://www.aptologia.com/us/home/ny/14618/westland-ave>
 - [Wettstein Way, The Villages, FL 34762: Homes & Values](us-home-fl-34762-wettstein-way.md) — source: <https://www.aptologia.com/us/home/fl/34762/wettstein-way>
 - [Whistler Pl, Haskell, NJ 07420: Homes & Values](us-home-nj-07420-whistler-pl.md) — source: <https://www.aptologia.com/us/home/nj/07420/whistler-pl>
+- [White Oak Trl, Port Charlotte, FL 33948: Homes & Values](us-home-fl-33948-white-oak-trl.md) — source: <https://www.aptologia.com/us/home/fl/33948/white-oak-trl>
 - [Wichita Trl, Franklin Lakes, NJ 07417: Homes & Values](us-home-nj-07417-wichita-trl.md) — source: <https://www.aptologia.com/us/home/nj/07417/wichita-trl>
+- [Willet Ct, Punta Gorda, FL 33950: Homes & Values](us-home-fl-33950-willet-ct.md) — source: <https://www.aptologia.com/us/home/fl/33950/willet-ct>
+- [Williams Rd, Cooperstown, NY 13326: Homes & Values](us-home-ny-13326-williams-rd.md) — source: <https://www.aptologia.com/us/home/ny/13326/williams-rd>
+- [Williams St, Albertson, NY 11507: Homes & Values](us-home-ny-11507-williams-st.md) — source: <https://www.aptologia.com/us/home/ny/11507/williams-st>
 - [Willis Ave, Rochester, NY 14616: Homes & Values](us-home-ny-14616-willis-ave.md) — source: <https://www.aptologia.com/us/home/ny/14616/willis-ave>
 - [Willow Sound Dr, Lake Worth, FL 33467: Homes & Values](us-home-fl-33467-willow-sound-dr.md) — source: <https://www.aptologia.com/us/home/fl/33467/willow-sound-dr>
+- [Windlake Dr, Niceville, FL 32578: Homes & Values](us-home-fl-32578-windlake-dr.md) — source: <https://www.aptologia.com/us/home/fl/32578/windlake-dr>
+- [Windmill Blvd, Punta Gorda, FL 33950: Homes & Values](us-home-fl-33950-windmill-blvd.md) — source: <https://www.aptologia.com/us/home/fl/33950/windmill-blvd>
 - [Windswept Ave, Spring Hill, FL 34606: Homes & Values](us-home-fl-34606-windswept-ave.md) — source: <https://www.aptologia.com/us/home/fl/34606/windswept-ave>
 - [Winstan Ave, Englewood, FL 34223: Homes & Values](us-home-fl-34223-winstan-ave.md) — source: <https://www.aptologia.com/us/home/fl/34223/winstan-ave>
+- [Wisconsin Ave, Englewood, FL 34224: Homes & Values](us-home-fl-34224-wisconsin-ave.md) — source: <https://www.aptologia.com/us/home/fl/34224/wisconsin-ave>
 - [Wood Duck Way, Tallahassee, FL 32312: Homes & Values](us-home-fl-32312-wood-duck-way.md) — source: <https://www.aptologia.com/us/home/fl/32312/wood-duck-way>
+- [Woodglenn Ln, Pace, FL 32571: Homes & Values](us-home-fl-32571-woodglenn-ln.md) — source: <https://www.aptologia.com/us/home/fl/32571/woodglenn-ln>
 - [Woodward Ave, North Tonawanda, NY 14120: Homes & Values](us-home-ny-14120-woodward-ave.md) — source: <https://www.aptologia.com/us/home/ny/14120/woodward-ave>
 - [Wren Dr, Fernandina Beach, FL 32034: Homes & Values](us-home-fl-32034-wren-dr.md) — source: <https://www.aptologia.com/us/home/fl/32034/wren-dr>
 - [Wuester Ln, Haskell, NJ 07420: Homes & Values](us-home-nj-07420-wuester-ln.md) — source: <https://www.aptologia.com/us/home/nj/07420/wuester-ln>
@@ -1202,3 +1800,5 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [Wyndclyffe Ct, Rhinebeck, NY 12572: Homes & Values](us-home-ny-12572-wyndclyffe-ct.md) — source: <https://www.aptologia.com/us/home/ny/12572/wyndclyffe-ct>
 - [Wyndi Way, Pace, FL 32571: Homes & Values](us-home-fl-32571-wyndi-way.md) — source: <https://www.aptologia.com/us/home/fl/32571/wyndi-way>
 - [Yellow Creek Ct, Ellenton, FL 34222: Homes & Values](us-home-fl-34222-yellow-creek-ct.md) — source: <https://www.aptologia.com/us/home/fl/34222/yellow-creek-ct>
+- [York St, Brooklyn, NY 11201: Homes & Values](us-home-ny-11201-york-st.md) — source: <https://www.aptologia.com/us/home/ny/11201/york-st>
+- [Zazversky Rd, Pine Bush, NY 12566: Homes & Values](us-home-ny-12566-zazversky-rd.md) — source: <https://www.aptologia.com/us/home/ny/12566/zazversky-rd>
