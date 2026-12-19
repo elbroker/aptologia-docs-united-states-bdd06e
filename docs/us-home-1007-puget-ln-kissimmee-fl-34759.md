@@ -1,0 +1,14 @@
+# 1007 Puget Ln, Kissimmee, FL 34759: Home Value & Facts
+
+> 1007 Puget Ln, Kissimmee, FL 34759 is a 2,450 sq ft single-family home built in 2005. Its assessed value is $272,000.
+
+## At a glance
+
+1. 1007 Puget Ln, Kissimmee, FL 34759 is a 2,450 sq ft single-family home built in 2005. Its assessed value is $272,000.
+2. How much is 1007 Puget Ln worth? Its assessed value is $272,000. The price it sells for can be different.
+3. When was 1007 Puget Ln built? It was built in 2005.
+4. What ZIP code is 1007 Puget Ln in? ZIP code 34759, in Polk County.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/home/1007-puget-ln-kissimmee-fl-34759](https://www.aptologia.com/us/home/1007-puget-ln-kissimmee-fl-34759)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
